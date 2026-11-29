@@ -118,6 +118,15 @@ nav.tabs button.highlight-tab[aria-selected="true"]{color:var(--accent-ink)}
 nav.tabs button.collection-tab{color:var(--good)}
 nav.tabs button.collection-tab[aria-selected="true"]{color:var(--accent-ink)}
 nav.tabs .divider{height:1px;background:var(--line);margin:8px 10px}
+nav.tabs .tab-left{display:flex;align-items:center;gap:7px;min-width:0;overflow:hidden}
+nav.tabs .tab-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+nav.tabs .star-btn{
+  flex:none;cursor:pointer;font-size:.92rem;line-height:1;color:var(--muted);
+  padding:2px;border-radius:4px;
+}
+nav.tabs .star-btn:hover{color:var(--accent)}
+nav.tabs .star-btn.active{color:#c7a86b}
+nav.tabs button[aria-selected="true"] .star-btn{opacity:.9}
 
 /* ---- conteudo principal ---- */
 main{flex:1;min-width:0;padding:22px 24px 48px}
@@ -470,6 +479,7 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
   var FX_KEY = "hammond_fx_usd_brl_v1";
   var ACTIVE_TAB_KEY = "hammond_active_tab_v1";
   var TARGETS_KEY = "hammond_price_targets_v1";
+  var FAVORITES_KEY = "hammond_favorite_categories_v1";
   var TARGET_NEAR_RATIO = 1.15; // ate 15% acima do alvo conta como "perto"
 
   var savedTab = null;
@@ -481,6 +491,7 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
   var packages = loadPackages();
   var fx = loadFx();
   var targets = loadTargets();
+  var favorites = loadFavorites();
   var editingId = null;
 
   function loadTargets(){
@@ -491,6 +502,22 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
   }
   function saveTargets(){
     try{ localStorage.setItem(TARGETS_KEY, JSON.stringify(targets)); }catch(e){}
+  }
+
+  function loadFavorites(){
+    try{
+      var raw = localStorage.getItem(FAVORITES_KEY);
+      return raw ? JSON.parse(raw) : {};
+    }catch(e){ return {}; }
+  }
+  function saveFavorites(){
+    try{ localStorage.setItem(FAVORITES_KEY, JSON.stringify(favorites)); }catch(e){}
+  }
+  function toggleFavorite(name){
+    if (favorites[name]) delete favorites[name];
+    else favorites[name] = true;
+    saveFavorites();
+    renderTabs();
   }
 
   var tabsEl = document.getElementById("tabs");
@@ -613,14 +640,40 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
     div.className = "divider";
     tabsEl.appendChild(div);
 
-    state.categories.forEach(function(cat){
+    function renderCatBtn(cat){
       var btn = document.createElement("button");
       btn.type = "button";
       btn.setAttribute("aria-selected", String(cat.name === state.activeTab));
-      btn.innerHTML = cat.name + '<span class="count">' + cat.items.length + "</span>";
+      var isFav = !!favorites[cat.name];
+      var safeName = cat.name.replace(/"/g,"&quot;");
+      btn.innerHTML =
+        '<span class="tab-left">' +
+          '<span class="star-btn' + (isFav ? ' active' : '') + '" data-cat="' + safeName + '" title="' +
+            (isFav ? "Remover dos favoritos" : "Adicionar aos favoritos") + '">' + (isFav ? "★" : "☆") + '</span>' +
+          '<span class="tab-label">' + cat.name.replace(/</g,"&lt;") + '</span>' +
+        '</span>' +
+        '<span class="count">' + cat.items.length + '</span>';
       btn.addEventListener("click", function(){ setActiveTab(cat.name); });
       tabsEl.appendChild(btn);
-    });
+      btn.querySelector(".star-btn").addEventListener("click", function(ev){
+        ev.stopPropagation();
+        toggleFavorite(cat.name);
+      });
+    }
+
+    // favoritos primeiro (na ordem que foram favoritados fica igual a ordem
+    // original, so manda pra frente), depois o resto das categorias, com um
+    // separador fino entre os dois grupos quando os dois existem.
+    var favCats = state.categories.filter(function(c){ return !!favorites[c.name]; });
+    var otherCats = state.categories.filter(function(c){ return !favorites[c.name]; });
+
+    favCats.forEach(renderCatBtn);
+    if (favCats.length && otherCats.length){
+      var favDiv = document.createElement("div");
+      favDiv.className = "divider";
+      tabsEl.appendChild(favDiv);
+    }
+    otherCats.forEach(renderCatBtn);
   }
 
   function cardHtml(item, opts){
