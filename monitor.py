@@ -59,6 +59,17 @@ BROAD_SEARCH_QUERIES = [
     "Jurassic Park Brachiosaurus True FX",
     "Jurassic World Hammond Brachiosaurus",
     "Mattel Hammond Collection Brachiosaurus",
+    # Buscas mais genericas adicionadas pra pegar anuncios que o vendedor
+    # descreve so como "True FX" / "Mattel Creations" / so o nome do bicho,
+    # sem escrever "Hammond Collection" no titulo. Como nao mencionam
+    # "Hammond", o BROAD_CONFIRM_PATTERN abaixo e quem garante que so entra
+    # o que realmente e da linha (filtra lixo de outras linhas da Mattel).
+    "Jurassic Park True FX Mattel",
+    "Jurassic World True FX dinosaur",
+    "Mattel Creations Jurassic dinosaur",
+    "Mattel Creations Jurassic Park",
+    "Jurassic World Mattel dinosaur figure",
+    "Jurassic Park Mattel dinosaur figure",
 ]
 SEARCH_QUERIES = STRICT_SEARCH_QUERIES + BROAD_SEARCH_QUERIES
 
@@ -66,10 +77,11 @@ SEARCH_QUERIES = STRICT_SEARCH_QUERIES + BROAD_SEARCH_QUERIES
 # (e nao Legacy, Camp Cretaceous, Dino Trackers, pelucia, Rebirth etc. que
 # por acaso citam o mesmo nome de dinossauro/personagem).
 BROAD_CONFIRM_PATTERN = re.compile(
-    r"hammond\s*collection|true\s*fx|convention\s*crasher", re.I
+    r"hammond\s*collection|true\s*fx|convention\s*crasher|mattel\s*creations",
+    re.I,
 )
 MARKETPLACE_ID = "EBAY_US"
-RESULTS_LIMIT = 200          # max por chamada na Browse API
+RESULTS_LIMIT = 1000         # teto de seguranca (nao mais um corte cedo da paginacao)
 SORT = "newlyListed"
 # CEP de destino usado pra pedir ao eBay o frete ja calculado (quando o
 # vendedor usa frete "calculado", que depende de pra onde vai) em vez de
@@ -318,6 +330,17 @@ def save_price_history(history: dict) -> None:
     )
 
 
+def _hist_min(day_val) -> float:
+    """Le o minimo do dia, aceitando tanto o formato antigo (so um numero)
+    quanto o novo (dict com min/avg/count)."""
+    return day_val["min"] if isinstance(day_val, dict) else day_val
+
+
+def _hist_avg(day_val):
+    """Le a media do dia, se existir (formato antigo nao tinha media)."""
+    return day_val.get("avg") if isinstance(day_val, dict) else None
+
+
 def update_price_history(history: dict, groups: dict[str, list[dict]]) -> dict:
     today = time.strftime("%Y-%m-%d", time.gmtime())
     cutoff_date = time.strftime(
@@ -330,8 +353,15 @@ def update_price_history(history: dict, groups: dict[str, list[dict]]) -> dict:
         if not prices:
             continue
         today_min = min(prices)
+        today_avg = statistics.mean(prices)
         cat_hist = history.setdefault(category, {})
-        cat_hist[today] = min(cat_hist.get(today, today_min), today_min)
+        existing = cat_hist.get(today)
+        new_min = min(_hist_min(existing), today_min) if existing is not None else today_min
+        # Media do dia: como cada execucao reflete o estado atual de TODOS os
+        # anuncios ativos da categoria (nao so os novos), a ultima execucao do
+        # dia e a que fica valendo (nao da pra fazer media das medias sem
+        # saber o peso de cada run).
+        cat_hist[today] = {"min": new_min, "avg": today_avg, "count": len(prices)}
         for day in list(cat_hist.keys()):
             if day < cutoff_date:
                 del cat_hist[day]
@@ -578,9 +608,18 @@ def main() -> int:
 
     price_history = update_price_history(load_price_history(), groups)
     min_price_30d = {
-        cat: (min(price_history[cat].values()) if price_history.get(cat) else None)
+        cat: (
+            min(_hist_min(v) for v in price_history[cat].values())
+            if price_history.get(cat)
+            else None
+        )
         for cat in ordered_categories
     }
+    avg_price_30d = {}
+    for cat in ordered_categories:
+        cat_hist = price_history.get(cat) or {}
+        avgs = [_hist_avg(v) for v in cat_hist.values() if _hist_avg(v) is not None]
+        avg_price_30d[cat] = (sum(avgs) / len(avgs)) if avgs else None
 
     output = {
         "updated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
@@ -591,6 +630,7 @@ def main() -> int:
                 "name": cat,
                 "items": groups[cat],
                 "minPrice30d": min_price_30d.get(cat),
+                "avgPrice30d": avg_price_30d.get(cat),
             }
             for cat in ordered_categories
         ],

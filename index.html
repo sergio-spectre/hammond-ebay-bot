@@ -127,6 +127,12 @@ nav.tabs .star-btn{
 nav.tabs .star-btn:hover{color:var(--accent)}
 nav.tabs .star-btn.active{color:#c7a86b}
 nav.tabs button[aria-selected="true"] .star-btn{opacity:.9}
+nav.tabs .tab-thumb{
+  flex:none;width:18px;height:18px;border-radius:5px;object-fit:cover;
+  background:var(--surface-2);display:flex;align-items:center;justify-content:center;font-size:.7rem;
+}
+nav.tabs button{transition:background-color .15s ease, color .15s ease}
+.owned-dot{color:var(--good);font-size:.78em}
 
 /* ---- conteudo principal ---- */
 main{flex:1;min-width:0;padding:22px 24px 48px}
@@ -146,7 +152,13 @@ main{flex:1;min-width:0;padding:22px 24px 48px}
 
 .grid{
   display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;
+  animation:fadeIn .25s ease;
 }
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(4px)}
+  to{opacity:1;transform:translateY(0)}
+}
+button, a.card, .coll-stat, .pkg-card{transition:border-color .15s ease, background-color .15s ease, color .15s ease, transform .15s ease}
 
 a.card{
   display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);
@@ -186,6 +198,10 @@ a.card.deal{border-color:var(--good)}
 a.card.target{border-color:var(--good)}
 .low30-badge{
   font-size:.64rem;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);
+  border:1px solid currentColor;border-radius:4px;padding:1px 5px;
+}
+.owned-badge{
+  font-size:.64rem;text-transform:uppercase;letter-spacing:.04em;color:var(--good);
   border:1px solid currentColor;border-radius:4px;padding:1px 5px;
 }
 .seller-rep{
@@ -468,11 +484,9 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
   function boot(){
 
   var DATA_URL = "data/listings.json";
-  var LANCER_DATA_URL = "data/lancer.json";
   var POLL_MS = 120000; // reconsulta a cada 2 min (o arquivo em si muda a cada 10 min)
   var HIGHLIGHTS_ID = "__highlights__";
   var COLLECTION_ID = "__collection__";
-  var LANCER_ID = "__lancer__";
   var HIGHLIGHTS_COUNT = 14;
   var COLL_KEY = "hammond_minha_colecao_v1";
   var PACKAGES_KEY = "hammond_pacotes_v1";
@@ -486,7 +500,6 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
   try{ savedTab = localStorage.getItem(ACTIVE_TAB_KEY); }catch(e){}
 
   var state = { categories: [], updatedAt: null, activeTab: savedTab || HIGHLIGHTS_ID };
-  var lancerState = { items: [], updatedAt: null };
   var collection = loadCollection();
   var packages = loadPackages();
   var fx = loadFx();
@@ -518,6 +531,14 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
     else favorites[name] = true;
     saveFavorites();
     renderTabs();
+  }
+
+  // quais categorias ja tem pelo menos 1 item registrado na Minha Colecao
+  // (inclui uso pessoal -- se ja tem um, nao precisa comprar outro).
+  function ownedCategoriesSet(){
+    var s = {};
+    collection.forEach(function(e){ if (e.category) s[e.category] = true; });
+    return s;
   }
 
   var tabsEl = document.getElementById("tabs");
@@ -628,29 +649,29 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
     cBtn.addEventListener("click", function(){ setActiveTab(COLLECTION_ID); });
     tabsEl.appendChild(cBtn);
 
-    var lBtn = document.createElement("button");
-    lBtn.type = "button";
-    lBtn.className = "collection-tab";
-    lBtn.setAttribute("aria-selected", String(state.activeTab === LANCER_ID));
-    lBtn.innerHTML = "🔧 Cambio Lancer" + '<span class="count">' + lancerState.items.length + "</span>";
-    lBtn.addEventListener("click", function(){ setActiveTab(LANCER_ID); });
-    tabsEl.appendChild(lBtn);
-
     var div = document.createElement("div");
     div.className = "divider";
     tabsEl.appendChild(div);
+
+    var ownedCats = ownedCategoriesSet();
 
     function renderCatBtn(cat){
       var btn = document.createElement("button");
       btn.type = "button";
       btn.setAttribute("aria-selected", String(cat.name === state.activeTab));
       var isFav = !!favorites[cat.name];
+      var isOwned = !!ownedCats[cat.name];
       var safeName = cat.name.replace(/"/g,"&quot;");
+      var thumbUrl = (cat.items[0] && cat.items[0].image) ? cat.items[0].image.replace(/"/g,"&quot;") : "";
+      var thumbHtml = thumbUrl
+        ? '<img class="tab-thumb" src="' + thumbUrl + '" alt="" loading="lazy">'
+        : '<span class="tab-thumb ph">🦴</span>';
       btn.innerHTML =
         '<span class="tab-left">' +
           '<span class="star-btn' + (isFav ? ' active' : '') + '" data-cat="' + safeName + '" title="' +
             (isFav ? "Remover dos favoritos" : "Adicionar aos favoritos") + '">' + (isFav ? "★" : "☆") + '</span>' +
-          '<span class="tab-label">' + cat.name.replace(/</g,"&lt;") + '</span>' +
+          thumbHtml +
+          '<span class="tab-label">' + cat.name.replace(/</g,"&lt;") + (isOwned ? ' <span class="owned-dot" title="Voce ja tem">✓</span>' : '') + '</span>' +
         '</span>' +
         '<span class="count">' + cat.items.length + '</span>';
       btn.addEventListener("click", function(){ setActiveTab(cat.name); });
@@ -687,6 +708,7 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
     var isRare = opts.rare === true;
     var isTargetHit = opts.targetHit === true;
     var isTargetNear = !isTargetHit && opts.targetNear === true;
+    var isOwned = opts.owned === true;
     var title = (item.title || "").replace(/</g,"&lt;");
     var seller = item.seller ? item.seller.replace(/</g,"&lt;") : "vendedor desconhecido";
     var cond = item.condition ? item.condition.replace(/</g,"&lt;") : "";
@@ -738,6 +760,7 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
             (isOffer ? '<span class="offer-badge">Aceita oferta</span>' : '') +
             (isAuction ? '<span class="badge">Leilao</span>' : '') +
             (isLow30d ? '<span class="low30-badge">📉 Menor em 30 dias</span>' : '') +
+            (isOwned ? '<span class="owned-badge">✓ Voce ja tem</span>' : '') +
           '</div>' +
           '<div class="ship-line' + (shipFree ? ' free' : '') + '">' + shipLine + '</div>' +
           '<div class="ctitle">' + title + '</div>' +
@@ -808,6 +831,7 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
       mainEl.innerHTML = '<div class="empty"><strong>Nenhum anuncio ainda</strong>Assim que o robo encontrar anuncios, os melhores achados aparecem aqui.</div>';
       return;
     }
+    var ownedCats = ownedCategoriesSet();
 
     // ---- secao de alvos: anuncios que bateram o preco que voce definiu
     // (definido na propria pagina de cada categoria). So aparece se houver
@@ -824,7 +848,7 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
         return (landedCost(a) / targets[a.__cat]) - (landedCost(b) / targets[b.__cat]);
       });
       var hitCards = targetHits.map(function(it){
-        return cardHtml(it, { targetHit: true });
+        return cardHtml(it, { targetHit: true, owned: !!ownedCats[it.__cat] });
       }).join("");
       targetSection =
         '<div class="target-hits-section">' +
@@ -856,6 +880,7 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
         deal: it.__ratio <= 1,
         rare: it.__catCount <= 5,
         targetNear: target != null && landedCost(it) != null && landedCost(it) <= target * TARGET_NEAR_RATIO,
+        owned: !!ownedCats[it.__cat],
       });
     }).join("");
     mainEl.innerHTML =
@@ -898,7 +923,13 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
     var isLot = cat.name === "Lotes e Leilao";
     var threshold = isLot ? null : dealThreshold(cat.items);
     var target = isLot ? null : targets[cat.name];
-    var cards = cat.items.map(function(it0){
+    var isOwned = !!ownedCategoriesSet()[cat.name];
+    var offerOnly = false;
+    try{ offerOnly = sessionStorage.getItem("hammond_offer_filter_" + cat.name) === "1"; }catch(e){}
+    var visibleItems = offerOnly
+      ? cat.items.filter(function(it){ return (it.buyingOptions || []).indexOf("BEST_OFFER") !== -1; })
+      : cat.items;
+    var cards = visibleItems.map(function(it0){
       var it = Object.assign({ __minPrice30d: cat.minPrice30d }, it0);
       var lc = landedCost(it);
       var isHit = target != null && lc != null && lc <= target;
@@ -907,13 +938,32 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
         deal: threshold != null && lc != null && lc <= threshold,
         targetHit: isHit,
         targetNear: isNear,
+        owned: isOwned,
       });
     }).join("");
+    var avgLine = cat.avgPrice30d != null
+      ? ' &middot; Media de preco (30 dias): ' + fmtUSD(cat.avgPrice30d)
+      : '';
+    var offerCount = cat.items.filter(function(it){ return (it.buyingOptions || []).indexOf("BEST_OFFER") !== -1; }).length;
+    var offerFilterHtml = offerCount
+      ? '<label class="chk-label" style="margin-top:8px;font-size:.8rem"><input type="checkbox" id="offerOnlyChk"' +
+        (offerOnly ? " checked" : "") + '> Mostrar so quem aceita oferta (' + offerCount + ')</label>'
+      : '';
     mainEl.innerHTML =
-      '<div class="main-head"><h2>' + cat.name + '</h2><div class="sub">' + cat.items.length + ' anuncio(s), do menor pro maior preco.' +
+      '<div class="main-head"><h2>' + cat.name + (isOwned ? ' <span class="owned-dot" title="Voce ja tem">✓</span>' : '') + '</h2><div class="sub">' +
+      visibleItems.length + ' anuncio(s), do menor pro maior preco.' + avgLine +
       (isLot ? "" : targetControlHtml(cat.name)) +
+      offerFilterHtml +
       '</div></div>' +
       '<div class="grid">' + cards + '</div>';
+
+    var offerChk = document.getElementById("offerOnlyChk");
+    if (offerChk){
+      offerChk.addEventListener("change", function(ev){
+        try{ sessionStorage.setItem("hammond_offer_filter_" + cat.name, ev.target.checked ? "1" : "0"); }catch(e){}
+        renderMain();
+      });
+    }
 
     if (!isLot){
       document.getElementById("targetSaveBtn").addEventListener("click", function(){
@@ -934,57 +984,6 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
         });
       }
     }
-  }
-
-  // ---- Cambio Lancer: anuncios do Mercado Livre e OLX ---------------------
-
-  function lancerCardHtml(item){
-    var img = item.image
-      ? '<img src="' + item.image.replace(/"/g,"&quot;") + '" alt="" loading="lazy">'
-      : '<span class="ph">🔧</span>';
-    var title = (item.title || "").replace(/</g,"&lt;");
-    var loc = item.location ? item.location.replace(/</g,"&lt;") : "local nao informado";
-    var source = item.source || "—";
-    return (
-      '<a class="card" href="' + (item.url||"#") + '" target="_blank" rel="noopener">' +
-        '<div class="thumb">' + img + '</div>' +
-        '<div class="card-body">' +
-          '<span class="cat-pill">' + source + '</span>' +
-          '<div class="price-row"><span class="price">' + fmtPrice(item.price, item.currency || "BRL") + '</span></div>' +
-          '<div class="ctitle">' + title + '</div>' +
-          '<div class="meta"><span>' + loc + '</span></div>' +
-        '</div>' +
-      '</a>'
-    );
-  }
-
-  function renderLancer(){
-    if (!lancerState.items.length){
-      mainEl.innerHTML =
-        '<div class="main-head"><h2>Cambio Lancer MIVEC</h2><div class="sub">' +
-          'Cambio manual, motor 2.0 MIVEC, 2008-2019. Mercado Livre + OLX, sem limite de preco.' +
-        '</div></div>' +
-        '<div class="empty"><strong>Nenhum anuncio ainda</strong>Assim que o robo encontrar um anuncio, ele aparece aqui. Roda a cada 30 minutos.</div>';
-      return;
-    }
-    var cards = lancerState.items.map(lancerCardHtml).join("");
-    mainEl.innerHTML =
-      '<div class="main-head"><h2>Cambio Lancer MIVEC</h2><div class="sub">' +
-        lancerState.items.length + ' anuncio(s) no Mercado Livre e OLX, do menor pro maior preco. Cambio manual, motor 2.0 MIVEC, 2008-2019, sem limite de preco.' +
-      '</div></div>' +
-      '<div class="grid">' + cards + '</div>';
-  }
-
-  function loadLancer(){
-    fetch(LANCER_DATA_URL, { cache: "no-store" })
-      .then(function(r){ return r.ok ? r.json() : Promise.reject(new Error("status " + r.status)); })
-      .then(function(json){
-        lancerState.items = json.items || [];
-        lancerState.updatedAt = json.updated_at || null;
-        if (state.activeTab === LANCER_ID) renderMain();
-        renderTabs();
-      })
-      .catch(function(){ /* aba de cambio e opcional; falha aqui nao derruba o resto do site */ });
   }
 
   // ---- Minha Colecao: registro manual de compras + lucro -----------------
@@ -1564,8 +1563,6 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
       renderHighlights();
     } else if (state.activeTab === COLLECTION_ID){
       renderCollection();
-    } else if (state.activeTab === LANCER_ID){
-      renderLancer();
     } else {
       renderCategory();
     }
@@ -1582,7 +1579,7 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
     dotEl.classList.remove("stale");
 
     renderTabs();
-    if (!state.categories.length && state.activeTab !== COLLECTION_ID && state.activeTab !== LANCER_ID){
+    if (!state.categories.length && state.activeTab !== COLLECTION_ID){
       renderEmptyState("Nenhum anuncio encontrado ainda", "Assim que o robo rodar e encontrar anuncios, eles aparecem aqui.");
       return;
     }
@@ -1609,10 +1606,9 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
       });
   }
 
-  refreshBtn.addEventListener("click", function(){ load(); loadLancer(); });
+  refreshBtn.addEventListener("click", function(){ load(); });
   load();
-  loadLancer();
-  setInterval(function(){ load(); loadLancer(); }, POLL_MS);
+  setInterval(function(){ load(); }, POLL_MS);
 
   // busca a cotacao atual uma vez por carregamento, se nao for manual
   if (!fx.manual) fetchFx();

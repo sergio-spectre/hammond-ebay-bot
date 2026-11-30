@@ -1,8 +1,8 @@
 name: Monitor Cambio Lancer MIVEC
 
+# Agendamento automatico desativado: o usuario ja adquiriu a peca, entao o
+# robo so roda se for disparado manualmente (aba Actions -> Run workflow).
 on:
-  schedule:
-    - cron: "*/30 * * * *"
   workflow_dispatch: {}
 
 permissions:
