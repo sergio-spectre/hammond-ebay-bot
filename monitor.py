@@ -108,6 +108,12 @@ OTHER_LINE_PATTERN = re.compile(
 )
 HAMMOND_PATTERN = re.compile(r"hammond\s*collection", re.I)
 
+# Usado pra separar a media de preco entre "novo" e "usado": qualquer
+# variacao de condicao que contenha "new" (New, New with tags, New other,
+# New with defects etc.) conta como novo; o resto (Used, Pre-owned, For
+# parts, Open box, Seller refurbished etc.) conta como usado.
+NEW_CONDITION_PATTERN = re.compile(r"new", re.I)
+
 ROOT = Path(__file__).parent
 STATE_FILE = ROOT / "seen_items.json"
 DATA_FILE = ROOT / "data" / "listings.json"
@@ -336,9 +342,17 @@ def _hist_min(day_val) -> float:
     return day_val["min"] if isinstance(day_val, dict) else day_val
 
 
-def _hist_avg(day_val):
-    """Le a media do dia, se existir (formato antigo nao tinha media)."""
-    return day_val.get("avg") if isinstance(day_val, dict) else None
+def _hist_bucket_avg(day_val, bucket: str):
+    """Le a media (preco + frete) do dia pra um bucket ('novo'/'usado'), se
+    existir (formatos antigos nao tinham isso ainda)."""
+    if not isinstance(day_val, dict):
+        return None
+    sub = day_val.get(bucket)
+    return sub.get("avgLanded") if isinstance(sub, dict) else None
+
+
+def condition_bucket(condition) -> str:
+    return "novo" if condition and NEW_CONDITION_PATTERN.search(condition) else "usado"
 
 
 def update_price_history(history: dict, groups: dict[str, list[dict]]) -> dict:
@@ -349,19 +363,28 @@ def update_price_history(history: dict, groups: dict[str, list[dict]]) -> dict:
     for category, entries in groups.items():
         if category == "Lotes e Leilao":
             continue  # preco de lote nao e comparavel ao de uma figura avulsa
-        prices = [e["price"] for e in entries if e["price"] is not None]
-        if not prices:
+        priced = [e for e in entries if e["price"] is not None]
+        if not priced:
             continue
-        today_min = min(prices)
-        today_avg = statistics.mean(prices)
+        today_min = min(e["price"] for e in priced)
         cat_hist = history.setdefault(category, {})
         existing = cat_hist.get(today)
         new_min = min(_hist_min(existing), today_min) if existing is not None else today_min
-        # Media do dia: como cada execucao reflete o estado atual de TODOS os
-        # anuncios ativos da categoria (nao so os novos), a ultima execucao do
-        # dia e a que fica valendo (nao da pra fazer media das medias sem
-        # saber o peso de cada run).
-        cat_hist[today] = {"min": new_min, "avg": today_avg, "count": len(prices)}
+        day_entry = {"min": new_min}
+        # Media do dia (preco + frete, quando o frete e conhecido), separada
+        # por novo/usado. Como cada execucao reflete o estado atual de TODOS
+        # os anuncios ativos (nao so os novos), a ultima execucao do dia e a
+        # que fica valendo (nao da pra fazer media das medias sem saber o
+        # peso de cada run).
+        for bucket in ("novo", "usado"):
+            bucket_items = [e for e in priced if condition_bucket(e.get("condition")) == bucket]
+            if bucket_items:
+                landed = [e["price"] + (e.get("shippingCost") or 0) for e in bucket_items]
+                day_entry[bucket] = {
+                    "avgLanded": statistics.mean(landed),
+                    "count": len(bucket_items),
+                }
+        cat_hist[today] = day_entry
         for day in list(cat_hist.keys()):
             if day < cutoff_date:
                 del cat_hist[day]
@@ -599,12 +622,15 @@ def main() -> int:
     for cat in groups:
         groups[cat].sort(key=lambda e: (e["price"] is None, e["price"]))
 
-    # ordem fixa das abas: especies na ordem definida, "Outros" e "Lotes e
-    # Leilao" por ultimo
-    ordered_categories = [name for name, _ in SPECIES if name in groups]
-    for extra in ("Outros", "Lotes e Leilao"):
-        if extra in groups:
-            ordered_categories.append(extra)
+    # ordem das abas: alfabetica (a-z, ignorando maiusculas/acentos simples)
+    # entre os nomes de dino/figura, com "Outros" e "Lotes e Leilao" sempre
+    # por ultimo (nao fazem sentido misturados no alfabeto).
+    special_last = [c for c in ("Outros", "Lotes e Leilao") if c in groups]
+    alpha_categories = sorted(
+        (c for c in groups if c not in ("Outros", "Lotes e Leilao")),
+        key=lambda n: n.lower(),
+    )
+    ordered_categories = alpha_categories + special_last
 
     price_history = update_price_history(load_price_history(), groups)
     min_price_30d = {
@@ -618,8 +644,15 @@ def main() -> int:
     avg_price_30d = {}
     for cat in ordered_categories:
         cat_hist = price_history.get(cat) or {}
-        avgs = [_hist_avg(v) for v in cat_hist.values() if _hist_avg(v) is not None]
-        avg_price_30d[cat] = (sum(avgs) / len(avgs)) if avgs else None
+        bucket_result = {}
+        for bucket in ("novo", "usado"):
+            vals = [
+                _hist_bucket_avg(v, bucket)
+                for v in cat_hist.values()
+                if _hist_bucket_avg(v, bucket) is not None
+            ]
+            bucket_result[bucket] = (sum(vals) / len(vals)) if vals else None
+        avg_price_30d[cat] = bucket_result
 
     output = {
         "updated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
@@ -630,7 +663,8 @@ def main() -> int:
                 "name": cat,
                 "items": groups[cat],
                 "minPrice30d": min_price_30d.get(cat),
-                "avgPrice30d": avg_price_30d.get(cat),
+                "avgPrice30dNovo": avg_price_30d.get(cat, {}).get("novo"),
+                "avgPrice30dUsado": avg_price_30d.get(cat, {}).get("usado"),
             }
             for cat in ordered_categories
         ],

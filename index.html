@@ -128,17 +128,40 @@ nav.tabs .star-btn:hover{color:var(--accent)}
 nav.tabs .star-btn.active{color:#c7a86b}
 nav.tabs button[aria-selected="true"] .star-btn{opacity:.9}
 nav.tabs .tab-thumb{
-  flex:none;width:18px;height:18px;border-radius:5px;object-fit:cover;
+  flex:none;width:20px;height:20px;border-radius:6px;object-fit:cover;
   background:var(--surface-2);display:flex;align-items:center;justify-content:center;font-size:.7rem;
+  box-shadow:0 0 0 1px rgba(255,255,255,.04);
 }
 nav.tabs button{transition:background-color .15s ease, color .15s ease}
 .owned-dot{color:var(--good);font-size:.78em}
+nav.tabs .tab-right{display:flex;align-items:center;gap:6px;flex:none}
+nav.tabs .hide-btn{
+  flex:none;cursor:pointer;font-size:.68rem;line-height:1;color:var(--muted);
+  padding:3px 4px;border-radius:4px;opacity:0;transition:opacity .12s ease, color .12s ease;
+}
+nav.tabs button:hover .hide-btn{opacity:.6}
+nav.tabs .hide-btn:hover{opacity:1!important;color:var(--bad)}
+nav.tabs button.hidden-toggle{
+  color:var(--muted);font-size:.74rem;justify-content:flex-start;
+}
+nav.tabs button.hidden-toggle:hover{color:var(--ink)}
+nav.tabs button.hidden-row{opacity:.6}
+nav.tabs button.hidden-row:hover{opacity:1;background:var(--surface-2)}
+nav.tabs .unhide-btn{
+  flex:none;font-size:.68rem;color:var(--good);border:1px solid currentColor;border-radius:4px;
+  padding:1px 6px;
+}
 
 /* ---- conteudo principal ---- */
 main{flex:1;min-width:0;padding:22px 24px 48px}
 .main-head{margin-bottom:16px}
 .main-head h2{font-size:1.3rem;font-weight:600}
 .main-head .sub{color:var(--muted);font-size:.82rem;margin-top:3px}
+.main-head.cat-head{display:flex;align-items:flex-start;gap:14px}
+.cat-hero{
+  flex:none;width:56px;height:56px;border-radius:12px;object-fit:cover;
+  background:var(--surface-2);border:1px solid var(--line);
+}
 
 .empty{
   border:1px dashed var(--line);border-radius:12px;padding:40px 20px;text-align:center;
@@ -162,10 +185,10 @@ button, a.card, .coll-stat, .pkg-card{transition:border-color .15s ease, backgro
 
 a.card{
   display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);
-  border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;min-width:0;
-  transition:border-color .15s ease, transform .15s ease;
+  border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;min-width:0;
+  transition:border-color .15s ease, transform .15s ease, box-shadow .15s ease;
 }
-a.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+a.card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 8px 20px -10px rgba(0,0,0,.55)}
 a.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 a.card.deal{border-color:var(--good)}
 
@@ -494,7 +517,76 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
   var ACTIVE_TAB_KEY = "hammond_active_tab_v1";
   var TARGETS_KEY = "hammond_price_targets_v1";
   var FAVORITES_KEY = "hammond_favorite_categories_v1";
+  var HIDDEN_KEY = "hammond_hidden_categories_v1";
   var TARGET_NEAR_RATIO = 1.15; // ate 15% acima do alvo conta como "perto"
+
+  // Fotos oficiais de cada figura (caixa/embalagem oficial da Mattel),
+  // usadas so como icone/identificacao visual (na aba lateral e no topo da
+  // categoria) -- NAO substitui a foto do anuncio em si nos cards, que
+  // continua mostrando a foto real de quem esta vendendo (importante pra
+  // ver o estado/embalagem do item que voce vai comprar). Curado a partir
+  // da wiki da Jurassic Park Wiki (Fandom): https://jurassicpark.fandom.com/wiki/Jurassic_World:_Hammond_Collection
+  var REFERENCE_IMAGES = {
+    "T-Rex": "https://static.wikia.nocookie.net/jurassicpark/images/1/19/2022HCRex.jpg/revision/latest/scale-to-width-down/300?cb=20220507013956",
+    "Raptor": "https://static.wikia.nocookie.net/jurassicpark/images/0/05/2022hcraptor.jpg/revision/latest/scale-to-width-down/300?cb=20230311003622",
+    "Gallimimus": "https://static.wikia.nocookie.net/jurassicpark/images/d/dc/2022HCGalli.jpg/revision/latest/scale-to-width-down/300?cb=20220507013956",
+    "Dilophosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/5/50/2022_HC_Dilo.jpg/revision/latest/scale-to-width-down/300?cb=20230311003706",
+    "Triceratops": "https://static.wikia.nocookie.net/jurassicpark/images/9/96/2022HCTrike.jpg/revision/latest/scale-to-width-down/300?cb=20220507013956",
+    "Metriacanthosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/a/a6/2023hcmetri.jpg/revision/latest/scale-to-width-down/300?cb=20230315031344",
+    "Brachiosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/8/81/2023hcbrachi.jpg/revision/latest/scale-to-width-down/300?cb=20230807020919",
+    "Parasaurolophus": "https://static.wikia.nocookie.net/jurassicpark/images/4/4b/2022_HammondCollection_Para.jpg/revision/latest/scale-to-width-down/300?cb=20220418033911",
+    "Pachycephalosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/f/f6/2023_HC_Pachy.jpg/revision/latest/scale-to-width-down/300?cb=20220925222538",
+    "Geosternbergia": "https://static.wikia.nocookie.net/jurassicpark/images/3/37/HCGeoinbox.jpg/revision/latest/scale-to-width-down/300?cb=20230311002638",
+    "Young Stegosaurus (The Lost World)": "https://static.wikia.nocookie.net/jurassicpark/images/6/62/2023hcyoungstego.jpg/revision/latest/scale-to-width-down/300?cb=20230429191759",
+    "Young T-Rex (The Lost World)": "https://static.wikia.nocookie.net/jurassicpark/images/9/9c/2023hcyoungrex.jpg/revision/latest/scale-to-width-down/300?cb=20230429191759",
+    "Velociraptor The Lost World": "https://static.wikia.nocookie.net/jurassicpark/images/9/90/Jurassic_World-_Hammond_Collection_tiger_raptor.png/revision/latest/scale-to-width-down/300?cb=20250501155637",
+    "Stegosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/4/44/HC_Stego_in_box_%28higher_quality%29.png/revision/latest/scale-to-width-down/300?cb=20250810034743",
+    "Ceratosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/5/52/2022HCCera.jpg/revision/latest/scale-to-width-down/300?cb=20220507013954",
+    "Ankylosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/0/0b/HCAnkyloinbox.jpg/revision/latest/scale-to-width-down/300?cb=20230311002542",
+    "Corythosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/f/f3/2023hccory.jpg/revision/latest/scale-to-width-down/300?cb=20230315031216",
+    "Spinosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/c/ca/HC_Spinosaurus_inbox.png/revision/latest/scale-to-width-down/300?cb=20250810042529",
+    "Blue": "https://static.wikia.nocookie.net/jurassicpark/images/1/14/2024hcblue.jpg/revision/latest/scale-to-width-down/300?cb=20230920233444",
+    "Delta": "https://static.wikia.nocookie.net/jurassicpark/images/b/b8/HC_Delta_Box.webp/revision/latest/scale-to-width-down/300?cb=20240608132259",
+    "Juvenile Triceratops": "https://static.wikia.nocookie.net/jurassicpark/images/1/1c/HC_Juvenile_Triceratops.png/revision/latest/scale-to-width-down/300?cb=20241225163827",
+    "Indominus Rex": "https://static.wikia.nocookie.net/jurassicpark/images/7/7c/JWHC_Indominus_rex.jpg/revision/latest/scale-to-width-down/300?cb=20260824221241",
+    "Baryonyx": "https://static.wikia.nocookie.net/jurassicpark/images/7/74/2022_HammondCollection_Bary.jpg/revision/latest/scale-to-width-down/300?cb=20220418033913",
+    "Concavenator": "https://static.wikia.nocookie.net/jurassicpark/images/3/30/2023_HC_Conca.jpg/revision/latest/scale-to-width-down/300?cb=20221022211340",
+    "Carnotaurus": "https://static.wikia.nocookie.net/jurassicpark/images/7/7d/HammondCollectionCarnotaurusPackage.jpg/revision/latest/scale-to-width-down/300?cb=20231213031303",
+    "Stygimoloch": "https://static.wikia.nocookie.net/jurassicpark/images/9/98/Jurassic_world_hammond_collection_stygimoloch_in_box.png/revision/latest/scale-to-width-down/300?cb=20250501155948",
+    "Sinoceratops": "https://static.wikia.nocookie.net/jurassicpark/images/b/b1/HC_Sino.png/revision/latest/scale-to-width-down/300?cb=20250904201451",
+    "Allosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/5/5d/2025hcallo.jpg/revision/latest/scale-to-width-down/300?cb=20241112035910",
+    "Scorpios Rex": "https://static.wikia.nocookie.net/jurassicpark/images/2/22/JWHC_Scorpios_rex.jpg/revision/latest/scale-to-width-down/300?cb=20260824221130",
+    "Dimetrodon": "https://static.wikia.nocookie.net/jurassicpark/images/5/57/2024hcdime.jpg/revision/latest/scale-to-width-down/300?cb=20231107013228",
+    "Therizinosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/d/d6/2024_HC_Theri.jpg/revision/latest/scale-to-width-down/300?cb=20240504174343",
+    "Giganotosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/c/cd/2024_HC_Giga.jpg/revision/latest/scale-to-width-down/300?cb=20240504174343",
+    "Pyroraptor": "https://static.wikia.nocookie.net/jurassicpark/images/8/8b/2024_HC_Pyro.jpg/revision/latest/scale-to-width-down/300?cb=20240522222441",
+    "Ghost (Atrociraptor)": "https://static.wikia.nocookie.net/jurassicpark/images/c/c9/HC_Atrociraptor_Ghost_%28IN_BOX%29.png/revision/latest/scale-to-width-down/300?cb=20241225164019",
+    "Release 'n Rampage (Ghost + Cage)": "https://static.wikia.nocookie.net/jurassicpark/images/c/c9/HC_Atrociraptor_Ghost_%28IN_BOX%29.png/revision/latest/scale-to-width-down/300?cb=20241225164019",
+    "Mutadon": "https://static.wikia.nocookie.net/jurassicpark/images/3/36/JWHC_Mutadon.webp/revision/latest/scale-to-width-down/300?cb=20260824221732",
+    "Dolores (Aquilops)": "https://static.wikia.nocookie.net/jurassicpark/images/3/37/JWHC_Aquilops_Dolores.jpg/revision/latest/scale-to-width-down/300?cb=20260824221642",
+    "Dryosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/4/4d/Jurassic-world-hammond-collection-dryosaurus.webp/revision/latest/scale-to-width-down/300?cb=20251219174743",
+    "Mussaurus": "https://static.wikia.nocookie.net/jurassicpark/images/5/5e/Jurassic-world-hammond-collection-mussaurus.jpg/revision/latest/scale-to-width-down/300?cb=20251219174839",
+    "Ornitholestes": "https://static.wikia.nocookie.net/jurassicpark/images/3/30/Jurassic-world-hammond-collection-ornitholestes.jpg/revision/latest/scale-to-width-down/300?cb=20251219174903",
+    "Hypsilophodon": "https://static.wikia.nocookie.net/jurassicpark/images/3/3f/JWHC_Hypsilophodon.webp/revision/latest/scale-to-width-down/300?cb=20260824221310",
+    "Irritator": "https://static.wikia.nocookie.net/jurassicpark/images/7/78/2023hcirri.jpg/revision/latest/scale-to-width-down/300?cb=20230315031345",
+    "Scutosaurus": "https://static.wikia.nocookie.net/jurassicpark/images/a/a6/2025hcscuto.jpg/revision/latest/scale-to-width-down/300?cb=20241112035909",
+    "Troodon": "https://static.wikia.nocookie.net/jurassicpark/images/e/e7/Jurassic_World_Hammond_Collection_Troodon.png/revision/latest/scale-to-width-down/300?cb=20250501160115",
+    "Dr. Alan Grant": "https://static.wikia.nocookie.net/jurassicpark/images/b/b2/2022HCGrant.jpg/revision/latest/scale-to-width-down/300?cb=20220507013956",
+    "Dr. Ellie Sattler": "https://static.wikia.nocookie.net/jurassicpark/images/f/fc/2022hcellie.jpg/revision/latest/scale-to-width-down/300?cb=20220925222537",
+    "Dr. Ian Malcolm": "https://static.wikia.nocookie.net/jurassicpark/images/6/63/2022hcmalcolm.jpg/revision/latest/scale-to-width-down/300?cb=20230311003106",
+    "Robert Muldoon": "https://static.wikia.nocookie.net/jurassicpark/images/4/40/2023hcmuldoon.jpg/revision/latest/scale-to-width-down/300?cb=20221231032217",
+    "Ray Arnold": "https://static.wikia.nocookie.net/jurassicpark/images/3/31/2023hcray.jpg/revision/latest/scale-to-width-down/300?cb=20221231032218",
+    "Dennis Nedry": "https://static.wikia.nocookie.net/jurassicpark/images/c/ca/2023hcnedry.jpg/revision/latest/scale-to-width-down/300?cb=20230429191800",
+    "Dr. John Hammond": "https://static.wikia.nocookie.net/jurassicpark/images/8/82/2023hchammond.jpg/revision/latest/scale-to-width-down/300?cb=20230429191800",
+    "Owen Grady": "https://static.wikia.nocookie.net/jurassicpark/images/c/ca/2024hcowen.jpg/revision/latest/scale-to-width-down/300?cb=20230920233445",
+    "Claire Dearing": "https://static.wikia.nocookie.net/jurassicpark/images/9/94/2024hcclaire.jpg/revision/latest/scale-to-width-down/300?cb=20240725011320",
+    "Isla Sorna Velociraptor Encounter Pack": "https://static.wikia.nocookie.net/jurassicpark/images/4/40/2023hcgrantraptor.jpg/revision/latest/scale-to-width-down/300?cb=20220928012057",
+    "Outhouse Chaos Set": "https://static.wikia.nocookie.net/jurassicpark/images/9/9b/2022outhouse.jpg/revision/latest/scale-to-width-down/300?cb=20220731033023",
+    "Steven Spielberg": "https://static.wikia.nocookie.net/jurassicpark/images/5/58/2023sdcc.jpg/revision/latest/scale-to-width-down/300?cb=20230722120041",
+    "Dr. Henry Wu": "https://static.wikia.nocookie.net/jurassicpark/images/5/56/Jurassic_World_Hammond_Collection_Lab_Tour_Dr._Henry_Wu.png/revision/latest/scale-to-width-down/300?cb=20240717032503",
+    "Buck (T-Rex Convention Crasher)": "https://static.wikia.nocookie.net/jurassicpark/images/b/bb/SDCC_2025_T-Rex_Convention_Crasher.jpg/revision/latest/scale-to-width-down/300?cb=20250627010556",
+    "Jimmy Buffett ‘Bubbles Up’ (SDCC)": "https://static.wikia.nocookie.net/jurassicpark/images/7/71/Jurassic_World_Hammond_Collection_Bubbles_Up_Jimmy_Buffett_Figure.png/revision/latest/scale-to-width-down/300?cb=20240717032635"
+  };
 
   var savedTab = null;
   try{ savedTab = localStorage.getItem(ACTIVE_TAB_KEY); }catch(e){}
@@ -505,6 +597,7 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
   var fx = loadFx();
   var targets = loadTargets();
   var favorites = loadFavorites();
+  var hidden = loadHidden();
   var editingId = null;
 
   function loadTargets(){
@@ -531,6 +624,26 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
     else favorites[name] = true;
     saveFavorites();
     renderTabs();
+  }
+
+  var showHidden = false; // so dura a sessao -- controla se a lista de "ocultas" aparece expandida
+
+  function loadHidden(){
+    try{
+      var raw = localStorage.getItem(HIDDEN_KEY);
+      return raw ? JSON.parse(raw) : {};
+    }catch(e){ return {}; }
+  }
+  function saveHidden(){
+    try{ localStorage.setItem(HIDDEN_KEY, JSON.stringify(hidden)); }catch(e){}
+  }
+  function toggleHidden(name){
+    if (hidden[name]) delete hidden[name];
+    else hidden[name] = true;
+    saveHidden();
+    // se voce estava vendo a aba que acabou de esconder, volta pros Destaques
+    if (hidden[name] && state.activeTab === name) setActiveTab(HIGHLIGHTS_ID);
+    else renderTabs();
   }
 
   // quais categorias ja tem pelo menos 1 item registrado na Minha Colecao
@@ -655,6 +768,18 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
 
     var ownedCats = ownedCategoriesSet();
 
+    function tabThumbHtml(cat){
+      // prefere a foto oficial da caixa/embalagem (curada da wiki) pra
+      // identificar a figura de relance; cai pra foto do anuncio mais
+      // recente so quando nao tem foto oficial catalogada ainda.
+      var ref = REFERENCE_IMAGES[cat.name];
+      var liveImg = (cat.items[0] && cat.items[0].image) ? cat.items[0].image : "";
+      var url = (ref || liveImg || "").replace(/"/g,"&quot;");
+      return url
+        ? '<img class="tab-thumb" src="' + url + '" alt="" loading="lazy">'
+        : '<span class="tab-thumb ph">🦴</span>';
+    }
+
     function renderCatBtn(cat){
       var btn = document.createElement("button");
       btn.type = "button";
@@ -662,31 +787,37 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
       var isFav = !!favorites[cat.name];
       var isOwned = !!ownedCats[cat.name];
       var safeName = cat.name.replace(/"/g,"&quot;");
-      var thumbUrl = (cat.items[0] && cat.items[0].image) ? cat.items[0].image.replace(/"/g,"&quot;") : "";
-      var thumbHtml = thumbUrl
-        ? '<img class="tab-thumb" src="' + thumbUrl + '" alt="" loading="lazy">'
-        : '<span class="tab-thumb ph">🦴</span>';
       btn.innerHTML =
         '<span class="tab-left">' +
           '<span class="star-btn' + (isFav ? ' active' : '') + '" data-cat="' + safeName + '" title="' +
             (isFav ? "Remover dos favoritos" : "Adicionar aos favoritos") + '">' + (isFav ? "★" : "☆") + '</span>' +
-          thumbHtml +
+          tabThumbHtml(cat) +
           '<span class="tab-label">' + cat.name.replace(/</g,"&lt;") + (isOwned ? ' <span class="owned-dot" title="Voce ja tem">✓</span>' : '') + '</span>' +
         '</span>' +
-        '<span class="count">' + cat.items.length + '</span>';
+        '<span class="tab-right">' +
+          '<span class="count">' + cat.items.length + '</span>' +
+          '<span class="hide-btn" data-cat="' + safeName + '" title="Esconder esta aba">✕</span>' +
+        '</span>';
       btn.addEventListener("click", function(){ setActiveTab(cat.name); });
       tabsEl.appendChild(btn);
       btn.querySelector(".star-btn").addEventListener("click", function(ev){
         ev.stopPropagation();
         toggleFavorite(cat.name);
       });
+      btn.querySelector(".hide-btn").addEventListener("click", function(ev){
+        ev.stopPropagation();
+        toggleHidden(cat.name);
+      });
     }
 
     // favoritos primeiro (na ordem que foram favoritados fica igual a ordem
-    // original, so manda pra frente), depois o resto das categorias, com um
-    // separador fino entre os dois grupos quando os dois existem.
-    var favCats = state.categories.filter(function(c){ return !!favorites[c.name]; });
-    var otherCats = state.categories.filter(function(c){ return !favorites[c.name]; });
+    // original, so manda pra frente), depois o resto das categorias visiveis,
+    // com um separador fino entre os dois grupos quando os dois existem.
+    // Categorias escondidas ficam de fora da lista principal.
+    var visibleCats = state.categories.filter(function(c){ return !hidden[c.name]; });
+    var hiddenCats = state.categories.filter(function(c){ return !!hidden[c.name]; });
+    var favCats = visibleCats.filter(function(c){ return !!favorites[c.name]; });
+    var otherCats = visibleCats.filter(function(c){ return !favorites[c.name]; });
 
     favCats.forEach(renderCatBtn);
     if (favCats.length && otherCats.length){
@@ -695,6 +826,39 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
       tabsEl.appendChild(favDiv);
     }
     otherCats.forEach(renderCatBtn);
+
+    // abas escondidas: link discreto no rodape pra expandir e poder
+    // desesconder alguma, sem poluir a lista principal.
+    if (hiddenCats.length){
+      var hiddenDiv = document.createElement("div");
+      hiddenDiv.className = "divider";
+      tabsEl.appendChild(hiddenDiv);
+
+      var toggleBtn = document.createElement("button");
+      toggleBtn.type = "button";
+      toggleBtn.className = "hidden-toggle";
+      toggleBtn.innerHTML = (showHidden ? "▾ " : "▸ ") + hiddenCats.length + " aba(s) escondida(s)";
+      toggleBtn.addEventListener("click", function(){ showHidden = !showHidden; renderTabs(); });
+      tabsEl.appendChild(toggleBtn);
+
+      if (showHidden){
+        hiddenCats.forEach(function(cat){
+          var row = document.createElement("button");
+          row.type = "button";
+          row.className = "hidden-row";
+          var safeName = cat.name.replace(/"/g,"&quot;");
+          row.innerHTML =
+            '<span class="tab-left">' + tabThumbHtml(cat) +
+              '<span class="tab-label">' + cat.name.replace(/</g,"&lt;") + '</span></span>' +
+            '<span class="unhide-btn" data-cat="' + safeName + '">Mostrar</span>';
+          row.querySelector(".unhide-btn").addEventListener("click", function(ev){
+            ev.stopPropagation();
+            toggleHidden(cat.name);
+          });
+          tabsEl.appendChild(row);
+        });
+      }
+    }
   }
 
   function cardHtml(item, opts){
@@ -941,20 +1105,33 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
         owned: isOwned,
       });
     }).join("");
-    var avgLine = cat.avgPrice30d != null
-      ? ' &middot; Media de preco (30 dias): ' + fmtUSD(cat.avgPrice30d)
+    // media de 30 dias (preco + frete), separada por novo/usado -- cada
+    // condicao tem sua propria dinamica de preco, misturar as duas dava
+    // uma media que nao representava bem nenhuma das duas.
+    var avgBits = [];
+    if (cat.avgPrice30dNovo != null) avgBits.push("novo " + fmtUSD(cat.avgPrice30dNovo));
+    if (cat.avgPrice30dUsado != null) avgBits.push("usado " + fmtUSD(cat.avgPrice30dUsado));
+    var avgLine = avgBits.length
+      ? ' &middot; Media (30 dias, preco + frete): ' + avgBits.join(" &middot; ")
       : '';
     var offerCount = cat.items.filter(function(it){ return (it.buyingOptions || []).indexOf("BEST_OFFER") !== -1; }).length;
     var offerFilterHtml = offerCount
       ? '<label class="chk-label" style="margin-top:8px;font-size:.8rem"><input type="checkbox" id="offerOnlyChk"' +
         (offerOnly ? " checked" : "") + '> Mostrar so quem aceita oferta (' + offerCount + ')</label>'
       : '';
+    var refImg = REFERENCE_IMAGES[cat.name];
+    var heroHtml = refImg
+      ? '<img class="cat-hero" src="' + refImg.replace(/"/g,"&quot;") + '" alt="">'
+      : '';
     mainEl.innerHTML =
-      '<div class="main-head"><h2>' + cat.name + (isOwned ? ' <span class="owned-dot" title="Voce ja tem">✓</span>' : '') + '</h2><div class="sub">' +
-      visibleItems.length + ' anuncio(s), do menor pro maior preco.' + avgLine +
-      (isLot ? "" : targetControlHtml(cat.name)) +
-      offerFilterHtml +
-      '</div></div>' +
+      '<div class="main-head cat-head">' +
+        heroHtml +
+        '<div><h2>' + cat.name + (isOwned ? ' <span class="owned-dot" title="Voce ja tem">✓</span>' : '') + '</h2><div class="sub">' +
+        visibleItems.length + ' anuncio(s), do menor pro maior preco.' + avgLine +
+        (isLot ? "" : targetControlHtml(cat.name)) +
+        offerFilterHtml +
+        '</div></div>' +
+      '</div>' +
       '<div class="grid">' + cards + '</div>';
 
     var offerChk = document.getElementById("offerOnlyChk");
