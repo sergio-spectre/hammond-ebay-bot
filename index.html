@@ -10,23 +10,32 @@
    horizontal no topo no celular), e uma secao de "Destaques" com os
    melhores precos relativos de cada categoria, selecionada por padrao. */
 :root{
-  --bg:#0a0a0a;
-  --surface:#141414;
-  --surface-2:#1c1c1c;
-  --ink:#ededed;
-  --muted:#8a8a8a;
-  --line:#2a2a2a;
-  --accent:#d6d6d6;
-  --accent-ink:#141414;
-  --good:#7a9a86;
-  --warn:#a3807a;
-  --bad:#b06a6a;
+  /* paleta "ambar fossilizado + selva": fundo escuro esverdeado, destaque
+     dourado/ambar (tipo o inseto preso em ambar do filme) e um verde de
+     selva mais vivo pra "bom preco"/favoritos -- substitui o cinza puro de
+     antes por algo com mais personalidade, mantendo contraste alto. */
+  --bg:#0d100d;
+  --bg-2:#14130d;
+  --surface:#181c17;
+  --surface-2:#222820;
+  --ink:#f2ede1;
+  --muted:#96a08f;
+  --line:#2d352a;
+  --accent:#e3a94e;
+  --accent-2:#f0c178;
+  --accent-ink:#241a08;
+  --good:#5fb389;
+  --warn:#dba054;
+  --bad:#d6705a;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;height:100%}
 body{
-  background:var(--bg);
+  background:
+    radial-gradient(ellipse 900px 500px at 15% -10%, rgba(227,169,78,.08), transparent 60%),
+    radial-gradient(ellipse 700px 600px at 100% 0%, rgba(95,179,137,.06), transparent 55%),
+    var(--bg);
   color:var(--ink);
   font-family:"Source Sans 3", system-ui, -apple-system, Segoe UI, sans-serif;
 }
@@ -67,23 +76,24 @@ input,select,textarea,button{font-family:inherit}
 /* ---- sidebar (vira tira horizontal no celular) ---- */
 aside.sidebar{
   flex:none;
-  width:230px;
+  width:272px;
   background:var(--surface);
   border-right:1px solid var(--line);
   position:sticky;
   top:0;
   height:100vh;
   overflow-y:auto;
-  padding:18px 0 24px;
+  padding:0 0 24px;
 }
 .brand{
-  padding:0 18px 16px;
+  padding:20px 20px 18px;
   border-bottom:1px solid var(--line);
   margin-bottom:10px;
+  background:linear-gradient(160deg, rgba(227,169,78,.14), rgba(95,179,137,.05) 60%, transparent);
 }
-.brand h1{font-size:1.15rem;font-weight:600;line-height:1.25}
+.brand h1{font-size:1.3rem;font-weight:700;line-height:1.2;letter-spacing:-.01em}
 .brand h1 em{font-style:normal;color:var(--accent)}
-.brand .sub{color:var(--muted);font-size:.74rem;margin-top:4px}
+.brand .sub{color:var(--muted);font-size:.76rem;margin-top:5px}
 
 .status{
   display:flex;align-items:center;gap:7px;font-size:.72rem;color:var(--muted);
@@ -98,41 +108,42 @@ button.refresh{
 }
 button.refresh:hover{border-color:var(--accent)}
 
-nav.tabs{display:flex;flex-direction:column;gap:2px;padding:4px 10px}
+nav.tabs{display:flex;flex-direction:column;gap:3px;padding:6px 12px}
 nav.tabs button{
   display:flex;align-items:center;justify-content:space-between;gap:8px;
   border:none;background:transparent;color:var(--muted);
-  padding:9px 10px;border-radius:8px;font-size:.87rem;cursor:pointer;text-align:left;
+  padding:11px 12px;border-radius:10px;font-size:.93rem;cursor:pointer;text-align:left;
   font-family:inherit;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 nav.tabs button .count{
-  color:var(--muted);font-variant-numeric:tabular-nums;font-size:.72rem;flex:none;
+  color:var(--muted);font-variant-numeric:tabular-nums;font-size:.74rem;flex:none;
 }
 nav.tabs button:hover{background:var(--surface-2);color:var(--ink)}
 nav.tabs button[aria-selected="true"]{
-  background:var(--accent);color:var(--accent-ink);font-weight:600;
+  background:linear-gradient(135deg, var(--accent), var(--accent-2));color:var(--accent-ink);font-weight:700;
+  box-shadow:0 2px 10px -4px rgba(227,169,78,.5);
 }
 nav.tabs button[aria-selected="true"] .count{color:var(--accent-ink);opacity:.75}
 nav.tabs button.highlight-tab{color:var(--accent)}
 nav.tabs button.highlight-tab[aria-selected="true"]{color:var(--accent-ink)}
 nav.tabs button.collection-tab{color:var(--good)}
 nav.tabs button.collection-tab[aria-selected="true"]{color:var(--accent-ink)}
-nav.tabs .divider{height:1px;background:var(--line);margin:8px 10px}
-nav.tabs .tab-left{display:flex;align-items:center;gap:7px;min-width:0;overflow:hidden}
+nav.tabs .divider{height:1px;background:var(--line);margin:9px 12px}
+nav.tabs .tab-left{display:flex;align-items:center;gap:9px;min-width:0;overflow:hidden}
 nav.tabs .tab-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 nav.tabs .star-btn{
-  flex:none;cursor:pointer;font-size:.92rem;line-height:1;color:var(--muted);
+  flex:none;cursor:pointer;font-size:1rem;line-height:1;color:var(--muted);
   padding:2px;border-radius:4px;
 }
 nav.tabs .star-btn:hover{color:var(--accent)}
-nav.tabs .star-btn.active{color:#c7a86b}
+nav.tabs .star-btn.active{color:var(--accent-2)}
 nav.tabs button[aria-selected="true"] .star-btn{opacity:.9}
 nav.tabs .tab-thumb{
-  flex:none;width:20px;height:20px;border-radius:6px;object-fit:cover;
-  background:var(--surface-2);display:flex;align-items:center;justify-content:center;font-size:.7rem;
-  box-shadow:0 0 0 1px rgba(255,255,255,.04);
+  flex:none;width:28px;height:28px;border-radius:8px;object-fit:cover;
+  background:var(--surface-2);display:flex;align-items:center;justify-content:center;font-size:.85rem;
+  box-shadow:0 0 0 1px rgba(255,255,255,.05);
 }
-nav.tabs button{transition:background-color .15s ease, color .15s ease}
+nav.tabs button{transition:background-color .15s ease, color .15s ease, box-shadow .15s ease}
 .owned-dot{color:var(--good);font-size:.78em}
 nav.tabs .tab-right{display:flex;align-items:center;gap:6px;flex:none}
 nav.tabs .hide-btn{
@@ -206,7 +217,7 @@ a.card.deal{border-color:var(--good)}
   border:1px solid currentColor;border-radius:4px;padding:1px 5px;
 }
 .rare-badge{
-  font-size:.64rem;text-transform:uppercase;letter-spacing:.04em;color:#c7a86b;
+  font-size:.64rem;text-transform:uppercase;letter-spacing:.04em;color:var(--accent-2);
   border:1px solid currentColor;border-radius:4px;padding:1px 5px;
 }
 .target-badge{
@@ -347,6 +358,37 @@ table.coll-table td.actions button:hover{border-color:var(--accent);color:var(--
   font-size:.62rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;
   padding:1px 7px;margin-left:5px;white-space:nowrap;vertical-align:middle;
 }
+.sold-badge{
+  font-size:.62rem;color:var(--good);border:1px solid var(--good);border-radius:999px;
+  padding:1px 7px;margin-left:5px;white-space:nowrap;vertical-align:middle;
+}
+.stock-badge{
+  font-size:.62rem;color:var(--accent-2);border:1px solid var(--accent-2);border-radius:999px;
+  padding:1px 7px;margin-left:5px;white-space:nowrap;vertical-align:middle;
+}
+.cell-sub{font-size:.62rem;color:var(--muted);font-weight:400;white-space:nowrap}
+.sold-field{}
+
+.status-filter{display:flex;gap:8px;margin:12px 0}
+.filterBtn{
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;
+  padding:6px 14px;font-size:.78rem;cursor:pointer;font-weight:600;
+}
+.filterBtn:hover{border-color:var(--accent)}
+.filterBtn.active{background:linear-gradient(135deg, var(--accent), var(--accent-2));color:var(--accent-ink);border-color:transparent}
+
+.rank-list{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:8px;
+  display:flex;flex-direction:column;gap:10px;
+}
+.rank-row{display:grid;grid-template-columns:minmax(120px,180px) 1fr minmax(110px,auto);gap:10px;align-items:center}
+.rank-name{font-size:.82rem;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rank-n{color:var(--muted);font-size:.72rem}
+.rank-bar-wrap{background:var(--surface-2);border-radius:6px;height:10px;overflow:hidden}
+.rank-bar{height:100%;border-radius:6px}
+.rank-bar.pos{background:linear-gradient(90deg, var(--good), var(--accent-2))}
+.rank-bar.neg{background:var(--bad)}
+.rank-vals{font-size:.76rem;color:var(--muted);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 
 /* ---- calculadora de pacote (frete + alfandega rateados por dino) ---- */
 .pkg-section{margin-top:8px}
@@ -514,6 +556,7 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
   var COLL_KEY = "hammond_minha_colecao_v1";
   var PACKAGES_KEY = "hammond_pacotes_v1";
   var FX_KEY = "hammond_fx_usd_brl_v1";
+  var BALANCE_KEY = "hammond_saldo_irl_v1";
   var ACTIVE_TAB_KEY = "hammond_active_tab_v1";
   var TARGETS_KEY = "hammond_price_targets_v1";
   var FAVORITES_KEY = "hammond_favorite_categories_v1";
@@ -595,10 +638,12 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
   var collection = loadCollection();
   var packages = loadPackages();
   var fx = loadFx();
+  var balanceBrl = loadBalance();
   var targets = loadTargets();
   var favorites = loadFavorites();
   var hidden = loadHidden();
   var editingId = null;
+  var collStatusFilter = "todos"; // "todos" | "estoque" | "vendidos"
 
   function loadTargets(){
     try{
@@ -1252,6 +1297,18 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
     try{ localStorage.setItem(FX_KEY, JSON.stringify(fx)); }catch(e){}
   }
 
+  function loadBalance(){
+    try{
+      var raw = localStorage.getItem(BALANCE_KEY);
+      var v = raw != null ? parseFloat(raw) : 0;
+      return isNaN(v) ? 0 : v;
+    }catch(e){ return 0; }
+  }
+
+  function saveBalance(){
+    try{ localStorage.setItem(BALANCE_KEY, String(balanceBrl)); }catch(e){}
+  }
+
   function fetchFx(){
     fetch("https://api.frankfurter.app/latest?from=USD&to=BRL", { cache: "no-store" })
       .then(function(r){ return r.ok ? r.json() : Promise.reject(new Error("status " + r.status)); })
@@ -1273,11 +1330,47 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
     return paid + ship + fees;
   }
 
+  // valor de revenda a considerar: se ja foi vendido de verdade, usa o
+  // preco de venda real (soldPriceBrl); enquanto ainda esta em estoque,
+  // usa a estimativa (resaleBrl) -- assim o lucro "realizado" reflete o
+  // que entrou de verdade, e o "nao realizado" continua uma projecao.
+  function collEntryRevenue(e){
+    if (e.sold) return Number(e.soldPriceBrl) || 0;
+    return Number(e.resaleBrl) || 0;
+  }
+
   function collEntryProfit(e){
     var costUsd = collEntryCost(e);
     var costBrl = costUsd * (fx.rate || 0);
-    var resaleBrl = Number(e.resaleBrl) || 0;
-    return resaleBrl - costBrl;
+    return collEntryRevenue(e) - costBrl;
+  }
+
+  function collEntryRoiPct(e){
+    var costUsd = collEntryCost(e);
+    var costBrl = costUsd * (fx.rate || 0);
+    if (!costBrl) return null;
+    return (collEntryProfit(e) / costBrl) * 100;
+  }
+
+  // dias entre a compra e a venda (so faz sentido quando os dois estao
+  // preenchidos). Usado pra "tempo medio de venda" e "velocidade de retorno".
+  function collEntryDaysToSell(e){
+    if (!e.sold || !e.purchaseDate || !e.soldDate) return null;
+    var a = new Date(e.purchaseDate + "T00:00:00");
+    var b = new Date(e.soldDate + "T00:00:00");
+    if (isNaN(a.getTime()) || isNaN(b.getTime())) return null;
+    var days = Math.round((b.getTime() - a.getTime()) / 86400000);
+    return days >= 0 ? days : null;
+  }
+
+  // R$ de lucro por dia que o dinheiro ficou parado nesse item -- uma forma
+  // simples de comparar "qual investimento compensa mais": nao basta ter
+  // lucro alto se o dinheiro ficou preso 6 meses pra isso.
+  function collEntryVelocity(e){
+    var days = collEntryDaysToSell(e);
+    if (days == null) return null;
+    var profit = collEntryProfit(e);
+    return profit / Math.max(days, 1);
   }
 
   function uid(){
@@ -1294,7 +1387,8 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
   }
 
   function collFormHtml(entry){
-    entry = entry || { id:null, category:"", title:"", purchaseDate:"", paidUsd:"", shipUsd:"", feesUsd:"", resaleBrl:"", notes:"", notForSale:false };
+    entry = entry || { id:null, category:"", title:"", purchaseDate:"", paidUsd:"", shipUsd:"", feesUsd:"", resaleBrl:"", notes:"", notForSale:false, sold:false, soldDate:"", soldPriceBrl:"" };
+    var soldDisplay = entry.sold ? "" : "display:none";
     return (
       '<form class="coll-form" id="collForm">' +
         '<div class="field"><label>Categoria</label>' +
@@ -1314,6 +1408,12 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
           '<input type="number" step="0.01" min="0" name="resaleBrl" value="' + (entry.resaleBrl ?? "") + '"></div>' +
         '<div class="field"><label>Para mim</label>' +
           '<label class="chk-label"><input type="checkbox" name="notForSale"' + (entry.notForSale ? " checked" : "") + '> Uso pessoal, nao vou revender</label></div>' +
+        '<div class="field"><label>Status</label>' +
+          '<label class="chk-label"><input type="checkbox" name="sold" id="soldChk"' + (entry.sold ? " checked" : "") + '> Ja vendi este item</label></div>' +
+        '<div class="field sold-field" id="soldDateField" style="' + soldDisplay + '"><label>Data da venda</label>' +
+          '<input type="date" name="soldDate" value="' + (entry.soldDate||"") + '"></div>' +
+        '<div class="field sold-field" id="soldPriceField" style="' + soldDisplay + '"><label>Preco de venda real (R$)</label>' +
+          '<input type="number" step="0.01" min="0" name="soldPriceBrl" value="' + (entry.soldPriceBrl ?? "") + '"></div>' +
         '<div class="field wide"><label>Notas</label>' +
           '<input type="text" name="notes" value="' + (entry.notes||"").replace(/"/g,"&quot;") + '" placeholder="Opcional"></div>' +
         '<div class="actions-row">' +
@@ -1436,28 +1536,96 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
   }
 
   function renderCollection(){
-    var totalCostUsd = 0, totalResaleBrl = 0, totalProfitBrl = 0, personalCount = 0;
+    var totalCostUsd = 0, totalResaleBrl = 0, personalCount = 0;
+    var realizedProfitBrl = 0, unrealizedProfitBrl = 0;
+    var soldCount = 0, daysSum = 0, daysCount = 0, velSum = 0, velCount = 0;
+    var catStats = {}; // categoria -> { roiSum, roiCount, velSum, velCount, n }
+
     collection.forEach(function(e){
       totalCostUsd += collEntryCost(e);
       if (e.notForSale){
         personalCount++;
+        return;
+      }
+      totalResaleBrl += Number(collEntryRevenue(e)) || 0;
+      var profit = collEntryProfit(e);
+      if (e.sold){
+        soldCount++;
+        realizedProfitBrl += profit;
+        var days = collEntryDaysToSell(e);
+        var vel = collEntryVelocity(e);
+        var roi = collEntryRoiPct(e);
+        if (days != null){ daysSum += days; daysCount++; }
+        if (vel != null){ velSum += vel; velCount++; }
+        var cat = e.category || "Outros";
+        var cs = catStats[cat] || { roiSum: 0, roiCount: 0, velSum: 0, velCount: 0, n: 0 };
+        cs.n++;
+        if (roi != null){ cs.roiSum += roi; cs.roiCount++; }
+        if (vel != null){ cs.velSum += vel; cs.velCount++; }
+        catStats[cat] = cs;
       } else {
-        totalResaleBrl += Number(e.resaleBrl) || 0;
-        totalProfitBrl += collEntryProfit(e);
+        unrealizedProfitBrl += profit;
       }
     });
     var totalCostBrl = totalCostUsd * (fx.rate || 0);
+    var avgDaysToSell = daysCount ? (daysSum / daysCount) : null;
+    var avgVelocity = velCount ? (velSum / velCount) : null;
+    var patrimonioLiquido = balanceBrl + realizedProfitBrl;
 
-    var rowsHtml = collection.length ? collection.map(function(e){
+    // ranking "onde compensa investir": categorias com item(ns) vendido(s),
+    // ordenadas por velocidade media de retorno (R$/dia) -- combina lucro e
+    // rapidez, que e o que realmente importa pra saber se vale reinvestir.
+    var ranking = Object.keys(catStats).map(function(cat){
+      var cs = catStats[cat];
+      return {
+        cat: cat,
+        avgRoi: cs.roiCount ? (cs.roiSum / cs.roiCount) : null,
+        avgVel: cs.velCount ? (cs.velSum / cs.velCount) : null,
+        n: cs.n,
+      };
+    }).sort(function(a, b){
+      var av = a.avgVel == null ? -Infinity : a.avgVel;
+      var bv = b.avgVel == null ? -Infinity : b.avgVel;
+      return bv - av;
+    });
+    var maxAbsVel = ranking.reduce(function(m, r){ return Math.max(m, Math.abs(r.avgVel || 0)); }, 0) || 1;
+
+    var rankingHtml = ranking.length ? ranking.slice(0, 8).map(function(r){
+      var pct = Math.min(100, Math.abs(r.avgVel || 0) / maxAbsVel * 100);
+      var barClass = (r.avgVel || 0) >= 0 ? "pos" : "neg";
+      return (
+        '<div class="rank-row">' +
+          '<div class="rank-name">' + r.cat.replace(/</g,"&lt;") + ' <span class="rank-n">(' + r.n + ')</span></div>' +
+          '<div class="rank-bar-wrap"><div class="rank-bar ' + barClass + '" style="width:' + pct.toFixed(1) + '%"></div></div>' +
+          '<div class="rank-vals">' +
+            (r.avgVel != null ? fmtBRL(r.avgVel) + '/dia' : '—') +
+            (r.avgRoi != null ? ' · ROI ' + r.avgRoi.toFixed(1) + '%' : '') +
+          '</div>' +
+        '</div>'
+      );
+    }).join("") : '<div class="empty" style="padding:16px">Marque itens como vendidos pra ver aqui qual categoria compensa mais reinvestir.</div>';
+
+    var filtered = collection.filter(function(e){
+      if (collStatusFilter === "estoque") return !e.sold;
+      if (collStatusFilter === "vendidos") return !!e.sold;
+      return true;
+    });
+
+    var rowsHtml = filtered.length ? filtered.map(function(e){
       var cost = collEntryCost(e);
       var costBrl = cost * (fx.rate || 0);
       var profit = collEntryProfit(e);
       var profitClass = profit > 0 ? "pos" : (profit < 0 ? "neg" : "");
-      var titleCell = (e.title || "—").replace(/</g,"&lt;") +
+      var days = collEntryDaysToSell(e);
+      var statusBadge = e.sold
+        ? '<span class="sold-badge">Vendido' + (days != null ? ' · ' + days + 'd' : '') + '</span>'
+        : '<span class="stock-badge">Em estoque</span>';
+      var titleCell = (e.title || "—").replace(/</g,"&lt;") + ' ' + statusBadge +
         (e.notForSale ? ' <span class="personal-badge">uso pessoal</span>' : '');
+      var revenueLabel = e.sold ? "venda real" : "estimada";
       var resaleCell = e.notForSale
         ? '<td class="num" style="color:var(--muted)">—</td>'
-        : '<td class="num">' + fmtBRL(Number(e.resaleBrl) || 0) + '</td>';
+        : '<td class="num">' + fmtBRL(Number(collEntryRevenue(e)) || 0) + '<div class="cell-sub">' + revenueLabel + '</div></td>';
       var profitCell = e.notForSale
         ? '<td class="num" style="color:var(--muted)">Uso pessoal</td>'
         : '<td class="num profit ' + profitClass + '">' + fmtBRL(profit) + '</td>';
@@ -1476,10 +1644,10 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
           '</td>' +
         '</tr>'
       );
-    }).join("") : '<tr><td colspan="8" style="color:var(--muted);text-align:center;padding:24px">Nenhum item registrado ainda.</td></tr>';
+    }).join("") : '<tr><td colspan="8" style="color:var(--muted);text-align:center;padding:24px">Nenhum item nesse filtro.</td></tr>';
 
     mainEl.innerHTML =
-      '<div class="main-head"><h2>Minha Colecao</h2><div class="sub">Registro manual de compras, custo total e valor de revenda estimado no Brasil. Fica salvo so neste navegador — use Exportar pra fazer backup.</div></div>' +
+      '<div class="main-head"><h2>Minha Colecao</h2><div class="sub">Registro manual de compras, custo total, vendas e analise de qual categoria compensa mais investir. Fica salvo so neste navegador — use Exportar pra fazer backup.</div></div>' +
       '<div class="coll-toolbar">' +
         '<button type="button" id="addEntryBtn">+ Registrar compra</button>' +
         '<button type="button" id="exportBtn">Exportar JSON</button>' +
@@ -1488,14 +1656,29 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
           'Cotacao US$→R$ <input type="number" step="0.01" min="0" id="fxInput" value="' + (fx.rate || "") + '">' +
           '<button type="button" id="fxRefreshBtn" title="Buscar cotacao atual">↻</button>' +
         '</div>' +
+        '<div class="fx">' +
+          'Saldo real (R$) <input type="number" step="0.01" id="balanceInput" value="' + (balanceBrl || "") + '">' +
+        '</div>' +
       '</div>' +
       '<div id="collFormWrap"></div>' +
       '<div class="coll-summary">' +
         '<div class="coll-stat"><div class="k">Itens registrados</div><div class="v">' + collection.length +
           (personalCount ? ' <span class="personal-badge">' + personalCount + ' uso pessoal</span>' : '') + '</div></div>' +
         '<div class="coll-stat"><div class="k">Custo total</div><div class="v">' + fmtBRL(totalCostBrl) + '</div></div>' +
-        '<div class="coll-stat"><div class="k">Revenda estimada</div><div class="v">' + fmtBRL(totalResaleBrl) + '</div></div>' +
-        '<div class="coll-stat"><div class="k">Lucro estimado</div><div class="v ' + (totalProfitBrl > 0 ? "pos" : (totalProfitBrl < 0 ? "neg" : "")) + '">' + fmtBRL(totalProfitBrl) + '</div></div>' +
+        '<div class="coll-stat"><div class="k">Revenda (real + estimada)</div><div class="v">' + fmtBRL(totalResaleBrl) + '</div></div>' +
+        '<div class="coll-stat"><div class="k">Lucro realizado (vendidos)</div><div class="v ' + (realizedProfitBrl > 0 ? "pos" : (realizedProfitBrl < 0 ? "neg" : "")) + '">' + fmtBRL(realizedProfitBrl) + '</div></div>' +
+        '<div class="coll-stat"><div class="k">Lucro projetado (em estoque)</div><div class="v ' + (unrealizedProfitBrl > 0 ? "pos" : (unrealizedProfitBrl < 0 ? "neg" : "")) + '">' + fmtBRL(unrealizedProfitBrl) + '</div></div>' +
+        '<div class="coll-stat"><div class="k">Patrimonio liquido (saldo + lucro realizado)</div><div class="v">' + fmtBRL(patrimonioLiquido) + '</div></div>' +
+        '<div class="coll-stat"><div class="k">Tempo medio de venda</div><div class="v">' + (avgDaysToSell != null ? avgDaysToSell.toFixed(0) + ' dias' : '—') + '</div></div>' +
+        '<div class="coll-stat"><div class="k">Velocidade media de retorno</div><div class="v">' + (avgVelocity != null ? fmtBRL(avgVelocity) + '/dia' : '—') + '</div></div>' +
+      '</div>' +
+      '<div class="main-head" style="margin-top:28px"><h2>&#128202; Onde compensa investir</h2><div class="sub">Categorias ordenadas pela velocidade media de retorno (lucro por dia de item vendido parado) — o que vale mais a pena reinvestir, nao so o que da mais lucro.</div></div>' +
+      '<div class="rank-list">' + rankingHtml + '</div>' +
+      '<div class="main-head" style="margin-top:28px"><h2>Itens registrados</h2></div>' +
+      '<div class="status-filter">' +
+        '<button type="button" class="filterBtn' + (collStatusFilter === "todos" ? " active" : "") + '" data-filter="todos">Todos</button>' +
+        '<button type="button" class="filterBtn' + (collStatusFilter === "estoque" ? " active" : "") + '" data-filter="estoque">Em estoque</button>' +
+        '<button type="button" class="filterBtn' + (collStatusFilter === "vendidos" ? " active" : "") + '" data-filter="vendidos">Vendidos</button>' +
       '</div>' +
       '<div class="coll-table-wrap"><table class="coll-table">' +
         '<thead><tr>' +
@@ -1521,6 +1704,18 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
       }
     });
     document.getElementById("fxRefreshBtn").addEventListener("click", fetchFx);
+    document.getElementById("balanceInput").addEventListener("change", function(ev){
+      var v = parseFloat(ev.target.value);
+      balanceBrl = isNaN(v) ? 0 : v;
+      saveBalance();
+      renderCollection();
+    });
+    mainEl.querySelectorAll(".filterBtn").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        collStatusFilter = btn.dataset.filter;
+        renderCollection();
+      });
+    });
 
     mainEl.querySelectorAll(".editBtn").forEach(function(btn){
       btn.addEventListener("click", function(){
@@ -1670,9 +1865,24 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
       editingId = null;
       wrap.innerHTML = "";
     });
+    var soldChk = document.getElementById("soldChk");
+    if (soldChk){
+      soldChk.addEventListener("change", function(){
+        var disp = soldChk.checked ? "" : "none";
+        var df = document.getElementById("soldDateField");
+        var pf = document.getElementById("soldPriceField");
+        if (df) df.style.display = disp;
+        if (pf) pf.style.display = disp;
+        if (soldChk.checked){
+          var dIn = df && df.querySelector("input");
+          if (dIn && !dIn.value) dIn.value = new Date().toISOString().slice(0, 10);
+        }
+      });
+    }
     document.getElementById("collForm").addEventListener("submit", function(ev){
       ev.preventDefault();
       var fd = new FormData(ev.target);
+      var sold = !!fd.get("sold");
       var data = {
         id: editingId || uid(),
         category: fd.get("category") || "",
@@ -1683,6 +1893,9 @@ table.coll-table tfoot td{border-bottom:none;border-top:1px solid var(--line);ba
         feesUsd: fd.get("feesUsd") || 0,
         resaleBrl: fd.get("resaleBrl") || 0,
         notForSale: !!fd.get("notForSale"),
+        sold: sold,
+        soldDate: sold ? (fd.get("soldDate") || "") : "",
+        soldPriceBrl: sold ? (fd.get("soldPriceBrl") || 0) : "",
         notes: fd.get("notes") || "",
       };
       if (editingId){
