@@ -37,12 +37,12 @@
     "2026-12-01": {
       "min": 38.6,
       "novo": {
-        "avgLanded": 84.17021739130435,
+        "avgLanded": 85.45891304347826,
         "count": 46
       },
       "usado": {
-        "avgLanded": 71.5,
-        "count": 13
+        "avgLanded": 76.48928571428571,
+        "count": 14
       }
     }
   },
@@ -88,7 +88,7 @@
         "count": 2
       },
       "usado": {
-        "avgLanded": 271.7557142857143,
+        "avgLanded": 271.5414285714286,
         "count": 7
       }
     }
@@ -153,11 +153,11 @@
     "2026-12-01": {
       "min": 79.99,
       "novo": {
-        "avgLanded": 174.5525,
-        "count": 8
+        "avgLanded": 167.30714285714285,
+        "count": 7
       },
       "usado": {
-        "avgLanded": 112.875,
+        "avgLanded": 111.01875,
         "count": 8
       }
     }
@@ -197,7 +197,7 @@
     "2026-12-01": {
       "min": 31.99,
       "novo": {
-        "avgLanded": 76.537,
+        "avgLanded": 77.457,
         "count": 10
       },
       "usado": {
@@ -244,11 +244,11 @@
     "2026-12-01": {
       "min": 80.0,
       "novo": {
-        "avgLanded": 480.505,
-        "count": 8
+        "avgLanded": 485.0833333333333,
+        "count": 9
       },
       "usado": {
-        "avgLanded": 304.68916666666667,
+        "avgLanded": 304.45916666666665,
         "count": 12
       }
     }
@@ -336,14 +336,14 @@
       "min": 126.34
     },
     "2026-12-01": {
-      "min": 139.68,
+      "min": 139.39,
       "novo": {
-        "avgLanded": 307.8283333333333,
+        "avgLanded": 303.66333333333336,
         "count": 6
       },
       "usado": {
-        "avgLanded": 220.89000000000001,
-        "count": 3
+        "avgLanded": 200.206,
+        "count": 5
       }
     }
   },
@@ -383,14 +383,14 @@
       "min": 120.0
     },
     "2026-12-01": {
-      "min": 120.0,
+      "min": 110.0,
       "novo": {
-        "avgLanded": 311.33,
-        "count": 6
+        "avgLanded": 316.596,
+        "count": 5
       },
       "usado": {
-        "avgLanded": 196.4077777777778,
-        "count": 9
+        "avgLanded": 197.85,
+        "count": 8
       }
     }
   },
@@ -423,7 +423,7 @@
     "2026-12-01": {
       "min": 55.0,
       "novo": {
-        "avgLanded": 112.80499999999999,
+        "avgLanded": 111.235,
         "count": 4
       },
       "usado": {
@@ -470,8 +470,8 @@
     "2026-12-01": {
       "min": 24.99,
       "novo": {
-        "avgLanded": 49.959809523809525,
-        "count": 105
+        "avgLanded": 49.91103773584906,
+        "count": 106
       }
     }
   },
@@ -517,7 +517,7 @@
         "count": 1
       },
       "usado": {
-        "avgLanded": 57.261428571428574,
+        "avgLanded": 58.753571428571426,
         "count": 14
       }
     }
@@ -596,7 +596,7 @@
         "count": 3
       },
       "usado": {
-        "avgLanded": 52.43125,
+        "avgLanded": 53.18125,
         "count": 8
       }
     }
@@ -683,7 +683,7 @@
     "2026-12-01": {
       "min": 14.95,
       "novo": {
-        "avgLanded": 29.61057142857143,
+        "avgLanded": 29.261142857142858,
         "count": 70
       },
       "usado": {
@@ -727,10 +727,10 @@
       "min": 75.99
     },
     "2026-12-01": {
-      "min": 89.5,
+      "min": 74.99,
       "novo": {
-        "avgLanded": 114.83,
-        "count": 3
+        "avgLanded": 98.996,
+        "count": 5
       }
     }
   },
@@ -815,12 +815,12 @@
     "2026-12-01": {
       "min": 23.0,
       "novo": {
-        "avgLanded": 98.68666666666667,
+        "avgLanded": 99.9375,
         "count": 12
       },
       "usado": {
-        "avgLanded": 32.99,
-        "count": 2
+        "avgLanded": 23.0,
+        "count": 1
       }
     }
   },
@@ -859,7 +859,7 @@
     "2026-12-01": {
       "min": 17.49,
       "novo": {
-        "avgLanded": 27.25125,
+        "avgLanded": 27.557499999999997,
         "count": 8
       },
       "usado": {
@@ -949,8 +949,8 @@
     "2026-12-01": {
       "min": 6.29,
       "novo": {
-        "avgLanded": 32.2965625,
-        "count": 32
+        "avgLanded": 31.84483870967742,
+        "count": 31
       },
       "usado": {
         "avgLanded": 34.594,
@@ -996,11 +996,11 @@
     "2026-12-01": {
       "min": 3.99,
       "novo": {
-        "avgLanded": 26.208333333333332,
+        "avgLanded": 27.076666666666664,
         "count": 6
       },
       "usado": {
-        "avgLanded": 21.027692307692305,
+        "avgLanded": 21.009999999999998,
         "count": 13
       }
     }
@@ -1043,11 +1043,11 @@
     "2026-12-01": {
       "min": 17.95,
       "novo": {
-        "avgLanded": 41.404117647058825,
+        "avgLanded": 41.66294117647059,
         "count": 17
       },
       "usado": {
-        "avgLanded": 33.025,
+        "avgLanded": 35.5,
         "count": 2
       }
     }
@@ -1145,7 +1145,7 @@
         "count": 6
       },
       "usado": {
-        "avgLanded": 75.63499999999999,
+        "avgLanded": 75.41499999999999,
         "count": 2
       }
     }
@@ -1188,12 +1188,12 @@
     "2026-12-01": {
       "min": 71.0,
       "novo": {
-        "avgLanded": 88.22749999999999,
+        "avgLanded": 87.1525,
         "count": 4
       },
       "usado": {
-        "avgLanded": 87.88499999999999,
-        "count": 2
+        "avgLanded": 71.0,
+        "count": 1
       }
     }
   },
@@ -1233,13 +1233,13 @@
       "min": 66.68
     },
     "2026-12-01": {
-      "min": 66.68,
+      "min": 66.54,
       "novo": {
-        "avgLanded": 186.531,
-        "count": 10
+        "avgLanded": 163.40857142857143,
+        "count": 7
       },
       "usado": {
-        "avgLanded": 116.40846153846154,
+        "avgLanded": 116.39769230769231,
         "count": 13
       }
     }
@@ -1280,13 +1280,13 @@
       "min": 16.61
     },
     "2026-12-01": {
-      "min": 16.61,
+      "min": 16.53,
       "novo": {
-        "avgLanded": 30.16923076923077,
-        "count": 39
+        "avgLanded": 30.428,
+        "count": 40
       },
       "usado": {
-        "avgLanded": 68.865,
+        "avgLanded": 68.535,
         "count": 2
       }
     }
@@ -1329,12 +1329,12 @@
     "2026-12-01": {
       "min": 45.0,
       "novo": {
-        "avgLanded": 99.87597222222222,
-        "count": 72
+        "avgLanded": 103.88323943661972,
+        "count": 71
       },
       "usado": {
-        "avgLanded": 105.97500000000001,
-        "count": 8
+        "avgLanded": 120.353,
+        "count": 10
       }
     }
   },
@@ -1402,9 +1402,9 @@
       "min": 77.89
     },
     "2026-12-01": {
-      "min": 77.89,
+      "min": 77.73,
       "novo": {
-        "avgLanded": 106.384,
+        "avgLanded": 106.346,
         "count": 5
       }
     }
@@ -1491,8 +1491,8 @@
     "2026-12-01": {
       "min": 30.0,
       "novo": {
-        "avgLanded": 54.315,
-        "count": 6
+        "avgLanded": 53.58,
+        "count": 5
       },
       "usado": {
         "avgLanded": 34.25,
@@ -1542,7 +1542,7 @@
         "count": 4
       },
       "usado": {
-        "avgLanded": 90.29777777777778,
+        "avgLanded": 92.69333333333333,
         "count": 9
       }
     }
@@ -1585,12 +1585,12 @@
     "2026-12-01": {
       "min": 15.49,
       "novo": {
-        "avgLanded": 30.070999999999998,
-        "count": 30
+        "avgLanded": 30.44516129032258,
+        "count": 31
       },
       "usado": {
-        "avgLanded": 25.1,
-        "count": 2
+        "avgLanded": 22.396666666666665,
+        "count": 3
       }
     }
   },
@@ -1632,8 +1632,8 @@
     "2026-12-01": {
       "min": 17.99,
       "novo": {
-        "avgLanded": 32.7058904109589,
-        "count": 73
+        "avgLanded": 32.623285714285714,
+        "count": 70
       },
       "usado": {
         "avgLanded": 30.0,
@@ -1679,11 +1679,11 @@
     "2026-12-01": {
       "min": 10.0,
       "novo": {
-        "avgLanded": 23.462682926829267,
-        "count": 41
+        "avgLanded": 24.047619047619047,
+        "count": 42
       },
       "usado": {
-        "avgLanded": 23.463333333333335,
+        "avgLanded": 24.23,
         "count": 3
       }
     }
@@ -1722,7 +1722,7 @@
     "2026-12-01": {
       "min": 99.99,
       "novo": {
-        "avgLanded": 503.8933333333333,
+        "avgLanded": 503.84083333333336,
         "count": 12
       },
       "usado": {
@@ -1769,7 +1769,7 @@
     "2026-12-01": {
       "min": 8.99,
       "novo": {
-        "avgLanded": 60.778260869565216,
+        "avgLanded": 61.530869565217394,
         "count": 46
       },
       "usado": {
@@ -1815,7 +1815,7 @@
     "2026-12-01": {
       "min": 39.95,
       "novo": {
-        "avgLanded": 95.4325,
+        "avgLanded": 95.32,
         "count": 4
       },
       "usado": {
@@ -1863,7 +1863,7 @@
         "count": 2
       },
       "usado": {
-        "avgLanded": 54.181000000000004,
+        "avgLanded": 56.047000000000004,
         "count": 10
       }
     }
@@ -1906,11 +1906,11 @@
     "2026-12-01": {
       "min": 30.0,
       "novo": {
-        "avgLanded": 92.0176923076923,
-        "count": 13
+        "avgLanded": 92.845,
+        "count": 14
       },
       "usado": {
-        "avgLanded": 50.745625000000004,
+        "avgLanded": 50.456875000000004,
         "count": 16
       }
     }
@@ -1961,11 +1961,11 @@
     "2026-12-01": {
       "min": 20.0,
       "novo": {
-        "avgLanded": 52.06389830508475,
-        "count": 59
+        "avgLanded": 52.569,
+        "count": 60
       },
       "usado": {
-        "avgLanded": 51.58384615384615,
+        "avgLanded": 51.35307692307692,
         "count": 26
       }
     }
@@ -2008,8 +2008,8 @@
     "2026-12-01": {
       "min": 14.0,
       "novo": {
-        "avgLanded": 34.472500000000004,
-        "count": 12
+        "avgLanded": 37.59,
+        "count": 13
       },
       "usado": {
         "avgLanded": 14.0,
@@ -2059,7 +2059,7 @@
         "count": 7
       },
       "usado": {
-        "avgLanded": 44.99,
+        "avgLanded": 49.99,
         "count": 2
       }
     }
@@ -2100,13 +2100,13 @@
       "min": 39.0
     },
     "2026-12-01": {
-      "min": 39.0,
+      "min": 35.0,
       "novo": {
-        "avgLanded": 76.34507246376812,
-        "count": 69
+        "avgLanded": 76.58132352941176,
+        "count": 68
       },
       "usado": {
-        "avgLanded": 71.85333333333334,
+        "avgLanded": 71.66666666666667,
         "count": 3
       }
     }
@@ -2149,12 +2149,12 @@
     "2026-12-01": {
       "min": 21.99,
       "novo": {
-        "avgLanded": 39.78875,
+        "avgLanded": 39.55375,
         "count": 8
       },
       "usado": {
-        "avgLanded": 29.794,
-        "count": 5
+        "avgLanded": 28.9975,
+        "count": 4
       }
     }
   },
@@ -2196,12 +2196,12 @@
     "2026-12-01": {
       "min": 19.99,
       "novo": {
-        "avgLanded": 38.94,
+        "avgLanded": 40.124,
         "count": 45
       },
       "usado": {
-        "avgLanded": 33.6075,
-        "count": 4
+        "avgLanded": 35.013999999999996,
+        "count": 5
       }
     }
   },
@@ -2243,8 +2243,8 @@
     "2026-12-01": {
       "min": 15.0,
       "novo": {
-        "avgLanded": 193.14095238095237,
-        "count": 42
+        "avgLanded": 191.88575,
+        "count": 40
       },
       "usado": {
         "avgLanded": 156.309,
@@ -2290,12 +2290,12 @@
     "2026-12-01": {
       "min": 34.99,
       "novo": {
-        "avgLanded": 59.50363636363636,
-        "count": 33
+        "avgLanded": 59.817058823529415,
+        "count": 34
       },
       "usado": {
-        "avgLanded": 54.399,
-        "count": 10
+        "avgLanded": 57.164545454545454,
+        "count": 11
       }
     }
   },
@@ -2337,7 +2337,7 @@
     "2026-12-01": {
       "min": 100.0,
       "novo": {
-        "avgLanded": 143.09666666666666,
+        "avgLanded": 142.8188888888889,
         "count": 9
       }
     }
@@ -2380,7 +2380,7 @@
     "2026-12-01": {
       "min": 25.0,
       "novo": {
-        "avgLanded": 45.185,
+        "avgLanded": 45.02,
         "count": 20
       },
       "usado": {
@@ -2427,11 +2427,11 @@
     "2026-12-01": {
       "min": 50.0,
       "novo": {
-        "avgLanded": 345.38,
+        "avgLanded": 323.198,
         "count": 5
       },
       "usado": {
-        "avgLanded": 259.394375,
+        "avgLanded": 248.358125,
         "count": 16
       }
     }
@@ -2474,12 +2474,12 @@
     "2026-12-01": {
       "min": 50.0,
       "novo": {
-        "avgLanded": 174.68266666666668,
-        "count": 15
+        "avgLanded": 176.8007142857143,
+        "count": 14
       },
       "usado": {
-        "avgLanded": 114.59666666666666,
-        "count": 12
+        "avgLanded": 111.56769230769231,
+        "count": 13
       }
     }
   },
@@ -2521,11 +2521,11 @@
     "2026-12-01": {
       "min": 15.0,
       "novo": {
-        "avgLanded": 44.1275,
-        "count": 12
+        "avgLanded": 44.96888888888889,
+        "count": 9
       },
       "usado": {
-        "avgLanded": 79.265,
+        "avgLanded": 79.6105,
         "count": 20
       }
     }
@@ -2566,9 +2566,9 @@
       "min": 19.16
     },
     "2026-12-01": {
-      "min": 19.16,
+      "min": 19.06,
       "novo": {
-        "avgLanded": 35.26736842105263,
+        "avgLanded": 35.36631578947369,
         "count": 19
       },
       "usado": {
@@ -2619,7 +2619,7 @@
         "count": 2
       },
       "usado": {
-        "avgLanded": 44.99,
+        "avgLanded": 49.99,
         "count": 1
       }
     }
@@ -2661,7 +2661,7 @@
     "2026-12-01": {
       "min": 149.99,
       "novo": {
-        "avgLanded": 242.95000000000002,
+        "avgLanded": 242.48333333333332,
         "count": 3
       },
       "usado": {
