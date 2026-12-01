@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T01:58:50Z",
+  "updated_at": "2026-12-01T02:00:07Z",
   "median_price": 59.99,
   "total_items": 1506,
   "categories": [
@@ -1029,29 +1029,11 @@
           ],
           "shippingCost": 0.0,
           "shippingCurrency": "USD"
-        },
-        {
-          "id": "v1|307191129822|0",
-          "title": "Custom Hammond Collection Allosaurus (Jurassic World Alive)",
-          "price": 120.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/307191129822?_skw=Jurassic+World+Hammond+Collection&hash=item478604a6de:g:4nwAAeSwchBqsVYe",
-          "image": "https://i.ebayimg.com/images/g/4nwAAeSwchBqsVYe/s-l225.jpg",
-          "condition": "Used",
-          "seller": "indora_32",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 62,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": 10.0,
-          "shippingCurrency": "USD"
         }
       ],
       "minPrice30d": 35.0,
       "avgPrice30dNovo": 84.17021739130435,
-      "avgPrice30dUsado": 75.67857142857143
+      "avgPrice30dUsado": 71.5
     },
     {
       "name": "Ankylosaurus",
@@ -4867,7 +4849,7 @@
           "condition": "Used",
           "seller": "kingcreole74",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 978,
+          "sellerFeedbackScore": 979,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -5908,6 +5890,23 @@
           "shippingCurrency": null
         },
         {
+          "id": "v1|137725720838|0",
+          "title": "Mattel Jurassic World Hammond Collection Dilophosaurus Action Figure Ages 8+",
+          "price": 28.0,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/137725720838?_skw=Jurassic+World+Hammond+Collection&hash=item201117b906:g:DsMAAeSwgQFqpD9S",
+          "image": "https://i.ebayimg.com/images/g/DsMAAeSwgQFqpD9S/s-l225.jpg",
+          "condition": "New",
+          "seller": "adambruce04",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 308,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": null,
+          "shippingCurrency": null
+        },
+        {
           "id": "v1|236964735123|0",
           "title": "Mattel | Jurassic World Hammond Collection | Dilophosaurus | Dinosaur Figure",
           "price": 28.99,
@@ -6480,7 +6479,7 @@
         }
       ],
       "minPrice30d": 12.99,
-      "avgPrice30dNovo": 29.63391304347826,
+      "avgPrice30dNovo": 29.61057142857143,
       "avgPrice30dUsado": 34.095
     },
     {
@@ -6513,7 +6512,7 @@
           "condition": "New",
           "seller": "velociraptorken",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 713,
+          "sellerFeedbackScore": 714,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -6856,23 +6855,6 @@
           "shippingCurrency": null
         },
         {
-          "id": "v1|227503583501|0",
-          "title": "Jurassic Park Hammond Collection Dr. Alan Grant & Velociraptor Set",
-          "price": 100.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/227503583501?_skw=Hammond+Collection+Jurassic+Park&hash=item34f845310d:g:kgcAAeSwyIRqmSsA",
-          "image": "https://i.ebayimg.com/images/g/kgcAAeSwyIRqmSsA/s-l225.jpg",
-          "condition": "New",
-          "seller": "losangeleselitesales",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 94,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
           "id": "v1|920036077373|0",
           "title": "Jurassic World Park DR ALAN GRANT Hammond Collection 2021 RARE NEW",
           "price": 109.95,
@@ -6944,7 +6926,7 @@
         }
       ],
       "minPrice30d": 19.95,
-      "avgPrice30dNovo": 98.78769230769231,
+      "avgPrice30dNovo": 98.68666666666667,
       "avgPrice30dUsado": 32.99
     },
     {
@@ -7065,7 +7047,7 @@
           "condition": "New",
           "seller": "velociraptorken",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 713,
+          "sellerFeedbackScore": 714,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7311,7 +7293,7 @@
           "condition": "New",
           "seller": "velociraptorken",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 713,
+          "sellerFeedbackScore": 714,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7346,7 +7328,7 @@
           "condition": "New",
           "seller": "velociraptorken",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 713,
+          "sellerFeedbackScore": 714,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8803,7 +8785,7 @@
           "condition": "New",
           "seller": "velociraptorken",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 713,
+          "sellerFeedbackScore": 714,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -10005,6 +9987,24 @@
           "shippingCurrency": null
         },
         {
+          "id": "v1|178390544274|0",
+          "title": "Jurassic World Hammond Collection Indominus Rex",
+          "price": 50.0,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/178390544274?_skw=Mattel+Hammond+Collection+dinosaur&hash=item2988e7af92:g:1ZQAAeSwDzRqeNDN",
+          "image": "https://i.ebayimg.com/images/g/1ZQAAeSwDzRqeNDN/s-l225.jpg",
+          "condition": "New",
+          "seller": "dinodamage86",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 134,
+          "buyingOptions": [
+            "FIXED_PRICE",
+            "BEST_OFFER"
+          ],
+          "shippingCost": null,
+          "shippingCurrency": null
+        },
+        {
           "id": "v1|377654150265|0",
           "title": "Mattel Jurassic World Hammond Collection Indominus Rex Figure READ DESC‼️",
           "price": 59.99,
@@ -10625,7 +10625,7 @@
           "condition": "New",
           "seller": "wertoys-us",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 46011,
+          "sellerFeedbackScore": 46013,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -10854,7 +10854,7 @@
           "condition": "New",
           "seller": "velociraptorken",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 713,
+          "sellerFeedbackScore": 714,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -11368,7 +11368,7 @@
         }
       ],
       "minPrice30d": 45.0,
-      "avgPrice30dNovo": 100.57845070422535,
+      "avgPrice30dNovo": 99.87597222222222,
       "avgPrice30dUsado": 105.97500000000001
     },
     {
@@ -12453,7 +12453,7 @@
           "condition": "New",
           "seller": "velociraptorken",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 713,
+          "sellerFeedbackScore": 714,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -19185,7 +19185,7 @@
           "condition": "New",
           "seller": "velociraptorken",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 713,
+          "sellerFeedbackScore": 714,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -20793,7 +20793,7 @@
           "condition": "New",
           "seller": "hewhofinds",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 17,
+          "sellerFeedbackScore": 18,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
