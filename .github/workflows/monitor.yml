@@ -2,8 +2,11 @@ name: Monitor Hammond Collection no eBay
 
 on:
   schedule:
-    # roda a cada 10 minutos (horario UTC)
-    - cron: "*/10 * * * *"
+    # roda de hora em hora (horario UTC) -- intervalos muito curtos (tipo a
+    # cada 10 min) sao atrasados com frequencia pelo agendador do GitHub
+    # Actions em repositorios com pouco trafego; de hora em hora tende a ser
+    # mais confiavel na pratica, mesmo rodando com menos frequencia no total.
+    - cron: "0 * * * *"
   workflow_dispatch: {}   # permite rodar manualmente pela aba Actions
 
 permissions:
