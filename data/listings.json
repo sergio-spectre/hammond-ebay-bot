@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T11:30:35Z",
-  "median_price": 59.95,
-  "total_items": 1471,
+  "updated_at": "2026-12-20T16:42:55Z",
+  "median_price": 59.99,
+  "total_items": 1463,
   "categories": [
     {
       "name": "Allosaurus",
@@ -51,7 +51,7 @@
           "condition": "New",
           "seller": "t09028_93",
           "sellerFeedbackPct": "99.2",
-          "sellerFeedbackScore": 5822,
+          "sellerFeedbackScore": 5823,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -103,7 +103,7 @@
           "condition": "Used",
           "seller": "cheapodepo23",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 415,
+          "sellerFeedbackScore": 416,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -157,7 +157,7 @@
           "condition": "New",
           "seller": "ruu_japan",
           "sellerFeedbackPct": "99.4",
-          "sellerFeedbackScore": 35632,
+          "sellerFeedbackScore": 35633,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -209,7 +209,7 @@
           "condition": "Used",
           "seller": "allisondiane99",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 63,
+          "sellerFeedbackScore": 64,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -262,7 +262,7 @@
           "condition": "New",
           "seller": "lotsoftoys.813",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 69352,
+          "sellerFeedbackScore": 69364,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -279,7 +279,7 @@
           "condition": "New",
           "seller": "lotsoftoys.813",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 69352,
+          "sellerFeedbackScore": 69364,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -296,7 +296,7 @@
           "condition": "New",
           "seller": "lotsoftoys.813",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 69352,
+          "sellerFeedbackScore": 69364,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -313,7 +313,7 @@
           "condition": "New",
           "seller": "lotsoftoys.813",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 69352,
+          "sellerFeedbackScore": 69364,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -365,7 +365,7 @@
           "condition": "New",
           "seller": "take1016",
           "sellerFeedbackPct": "99.4",
-          "sellerFeedbackScore": 5648,
+          "sellerFeedbackScore": 5649,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -479,6 +479,23 @@
           "shippingCurrency": null
         },
         {
+          "id": "v1|307344547524|0",
+          "title": "Mattel JURASSIC WORLD Hammond Collection Allosaurus Figure Dinosaur Toy Moving",
+          "price": 78.92,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/307344547524?_skw=Mattel+Hammond+Collection+dinosaur&hash=item478f299ec4:g:4BIAAeSw4NtrJ6EA",
+          "image": "https://i.ebayimg.com/images/g/4BIAAeSw4NtrJ6EA/s-l225.jpg",
+          "condition": "New",
+          "seller": "yama-9582",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 664,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 47.0,
+          "shippingCurrency": "USD"
+        },
+        {
           "id": "v1|900093938009|0",
           "title": "Jurassic World Hammond Collection Allosaurus Dinosaur Action Figure New",
           "price": 79.99,
@@ -534,14 +551,14 @@
         {
           "id": "v1|128258126036|0",
           "title": "​ Jurassic World Hammond Collection Allosaurus Dinosaur Figure",
-          "price": 87.66,
+          "price": 86.51,
           "currency": "USD",
           "url": "https://www.ebay.com/itm/128258126036?_skw=Jurassic+World+Hammond+Collection&hash=item1ddcc7b0d4:g:NkcAAeSwelVrEF-3",
           "image": "https://i.ebayimg.com/images/g/NkcAAeSwelVrEF-3/s-l225.jpg",
           "condition": "New",
           "seller": "rjsmartfinds",
           "sellerFeedbackPct": "99.3",
-          "sellerFeedbackScore": 380,
+          "sellerFeedbackScore": 375,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -575,7 +592,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -604,14 +621,31 @@
         {
           "id": "v1|377517273466|0",
           "title": "​ Jurassic World Hammond Collection Dinosaur Figure | Premium Design Allosaurus",
-          "price": 93.95,
+          "price": 93.53,
           "currency": "USD",
           "url": "https://www.ebay.com/itm/377517273466?_skw=Mattel+Hammond+Collection+dinosaur&hash=item57e5c8717a:g:qIsAAeSwIRlqs7I2",
           "image": "https://i.ebayimg.com/images/g/qIsAAeSwIRlqs7I2/s-l225.jpg",
           "condition": "New",
           "seller": "elouaidha0",
-          "sellerFeedbackPct": "99.2",
-          "sellerFeedbackScore": 2419,
+          "sellerFeedbackPct": "99.3",
+          "sellerFeedbackScore": 2710,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 0.0,
+          "shippingCurrency": "USD"
+        },
+        {
+          "id": "v1|800928228636|0",
+          "title": "​ Jurassic World Hammond Collection Allosaurus Dinosaur Figure",
+          "price": 93.7,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/800928228636?_skw=Jurassic+World+Hammond+Collection&hash=itemba7b0ae51c:g:xQIAAeSwST9q-~JG",
+          "image": "https://i.ebayimg.com/images/g/xQIAAeSwST9q-~JG/s-l225.jpg",
+          "condition": "New",
+          "seller": "primepick-90",
+          "sellerFeedbackPct": "98.4",
+          "sellerFeedbackScore": 1584,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -636,33 +670,16 @@
           "shippingCurrency": "USD"
         },
         {
-          "id": "v1|800928228636|0",
-          "title": "​ Jurassic World Hammond Collection Allosaurus Dinosaur Figure",
-          "price": 94.93,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/800928228636?_skw=Jurassic+World+Hammond+Collection&hash=itemba7b0ae51c:g:xQIAAeSwST9q-~JG",
-          "image": "https://i.ebayimg.com/images/g/xQIAAeSwST9q-~JG/s-l225.jpg",
-          "condition": "New",
-          "seller": "primepick-90",
-          "sellerFeedbackPct": "98.4",
-          "sellerFeedbackScore": 1584,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
-        },
-        {
           "id": "v1|336933887376|0",
           "title": "​ Jurassic World Hammond Collection Allosaurus Dinosaur Figure",
-          "price": 94.99,
+          "price": 93.99,
           "currency": "USD",
           "url": "https://www.ebay.com/itm/336933887376?_skw=Jurassic+World+Hammond+Collection&hash=item4e72d31d90:g:YLEAAeSwA0ZrF9mv",
           "image": "https://i.ebayimg.com/images/g/YLEAAeSwA0ZrF9mv/s-l225.jpg",
           "condition": "New",
           "seller": "justonedealz",
-          "sellerFeedbackPct": "98.8",
-          "sellerFeedbackScore": 4397,
+          "sellerFeedbackPct": "98.9",
+          "sellerFeedbackScore": 4292,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -708,7 +725,7 @@
         {
           "id": "v1|137980414770|0",
           "title": "​Mattel Jurassic World Hammond Collection Allosaurus 21 inches, Multicolor",
-          "price": 103.39,
+          "price": 102.76,
           "currency": "USD",
           "url": "https://www.ebay.com/itm/137980414770?_skw=Mattel+Hammond+Collection+dinosaur&hash=item2020460b32:g:VvsAAeSwr85rD683",
           "image": "https://i.ebayimg.com/images/g/VvsAAeSwr85rD683/s-l225.jpg",
@@ -760,14 +777,14 @@
         {
           "id": "v1|940160064764|0",
           "title": "​ Jurassic World Hammond Collection Allosaurus Dinosaur Figure",
-          "price": 106.59,
+          "price": 105.17,
           "currency": "USD",
           "url": "https://www.ebay.com/itm/940160064764?_skw=Jurassic+World+Hammond+Collection&hash=itemdae5e81cfc:g:Pv0AAeSwX25rG2gS",
           "image": "https://i.ebayimg.com/images/g/Pv0AAeSwX25rG2gS/s-l225.jpg",
           "condition": "New",
           "seller": "carproducts",
           "sellerFeedbackPct": "99.7",
-          "sellerFeedbackScore": 2432,
+          "sellerFeedbackScore": 2433,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -877,27 +894,10 @@
           ],
           "shippingCost": 0.0,
           "shippingCurrency": "USD"
-        },
-        {
-          "id": "v1|940080396511|2561062784180",
-          "title": "​ Jurassic World Hammond Collection Allosaurus Dinosaur Figure",
-          "price": 124.52,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/940080396511?_skw=Jurassic+World+Hammond+Collection&hash=itemdae12878df:g:IJgAAeSwzitq8uAW",
-          "image": "https://i.ebayimg.com/images/g/IJgAAeSwzitq8uAW/s-l225.jpg",
-          "condition": "New",
-          "seller": "slippers4ukk",
-          "sellerFeedbackPct": "99.2",
-          "sellerFeedbackScore": 15546,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
         }
       ],
       "minPrice30d": 35.0,
-      "avgPrice30dNovo": 88.50992178306467,
+      "avgPrice30dNovo": 88.50374122750911,
       "avgPrice30dUsado": 75.15394423076923
     },
     {
@@ -949,7 +949,7 @@
           "condition": "Used",
           "seller": "toyfederationshop",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9173,
+          "sellerFeedbackScore": 9295,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -1071,7 +1071,7 @@
           "condition": "Used",
           "seller": "masa_osaka_510",
           "sellerFeedbackPct": "99.4",
-          "sellerFeedbackScore": 1053,
+          "sellerFeedbackScore": 1038,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -1089,7 +1089,7 @@
           "condition": "New",
           "seller": "handpicks0412",
           "sellerFeedbackPct": "99.6",
-          "sellerFeedbackScore": 2428,
+          "sellerFeedbackScore": 2429,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -1184,7 +1184,7 @@
           "condition": "New",
           "seller": "ocsob77991",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 467,
+          "sellerFeedbackScore": 441,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -1225,8 +1225,8 @@
           "image": "https://i.ebayimg.com/images/g/s3AAAeSwFZlrJ0FO/s-l225.jpg",
           "condition": "Used",
           "seller": "theuncannykarloff",
-          "sellerFeedbackPct": "99.4",
-          "sellerFeedbackScore": 2950,
+          "sellerFeedbackPct": "99.3",
+          "sellerFeedbackScore": 2940,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -1350,7 +1350,7 @@
           "condition": "Used",
           "seller": "toyfederationshop",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9173,
+          "sellerFeedbackScore": 9295,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -1567,8 +1567,8 @@
           "image": "https://i.ebayimg.com/images/g/VmIAAeSwiSVqs7DD/s-l225.jpg",
           "condition": "New",
           "seller": "elouaidha0",
-          "sellerFeedbackPct": "99.2",
-          "sellerFeedbackScore": 2419,
+          "sellerFeedbackPct": "99.3",
+          "sellerFeedbackScore": 2710,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -1620,7 +1620,7 @@
           "condition": "New",
           "seller": "carproducts",
           "sellerFeedbackPct": "99.7",
-          "sellerFeedbackScore": 2432,
+          "sellerFeedbackScore": 2433,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -1637,7 +1637,7 @@
           "condition": "New",
           "seller": "reedyr59",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 20,
+          "sellerFeedbackScore": 22,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -1670,8 +1670,8 @@
           "image": "https://i.ebayimg.com/images/g/iBQAAeSwdEhrChsb/s-l225.jpg",
           "condition": "New",
           "seller": "mi500337",
-          "sellerFeedbackPct": "95.6",
-          "sellerFeedbackScore": 41,
+          "sellerFeedbackPct": "97.5",
+          "sellerFeedbackScore": 38,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -1742,7 +1742,7 @@
           "condition": "New",
           "seller": "turfandtimbersupply",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 22,
+          "sellerFeedbackScore": 24,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -1891,7 +1891,7 @@
           "condition": "Used",
           "seller": "hath8195",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2,
+          "sellerFeedbackScore": 3,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -1961,7 +1961,7 @@
           "condition": "New",
           "seller": "goodbyeretail",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 161745,
+          "sellerFeedbackScore": 161746,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -2029,7 +2029,7 @@
           "condition": "New",
           "seller": "lemony_gem_toys",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 28475,
+          "sellerFeedbackScore": 28478,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -2352,7 +2352,7 @@
           "condition": "Used",
           "seller": "nescollectivellc",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 7466,
+          "sellerFeedbackScore": 7467,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -2423,7 +2423,7 @@
           "condition": "New",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -2447,27 +2447,10 @@
           ],
           "shippingCost": null,
           "shippingCurrency": null
-        },
-        {
-          "id": "v1|800710349876|0",
-          "title": "Hammond Collection: Jurassic Park Ceratosaurus - HFG71 - New. Sealed.",
-          "price": 349.99,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/800710349876?_skw=Hammond+Collection+Jurassic+Park&hash=itemba6e0e5434:g:wKIAAeSwnNlqtV1m",
-          "image": "https://i.ebayimg.com/images/g/wKIAAeSwnNlqtV1m/s-l225.jpg",
-          "condition": "New",
-          "seller": "centexgifts",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 277,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
         }
       ],
       "minPrice30d": 110.0,
-      "avgPrice30dNovo": 307.02586547619046,
+      "avgPrice30dNovo": 306.61190714285715,
       "avgPrice30dUsado": 196.48591825396824
     },
     {
@@ -2536,7 +2519,7 @@
           "condition": "New",
           "seller": "pokemontcgqld",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 374,
+          "sellerFeedbackScore": 372,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -2612,30 +2595,12 @@
           "condition": "New",
           "seller": "kupula",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 757,
+          "sellerFeedbackScore": 786,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
           "shippingCost": 9.99,
           "shippingCurrency": "USD"
-        },
-        {
-          "id": "v1|940173415710|0",
-          "title": "SDCC Jurassic World Hammond Collection 25th Comic-Style Velociraptor - IN HAND",
-          "price": 28.48,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/940173415710?_skw=Mattel+Hammond+Collection+dinosaur&hash=itemdae6b3d51e:g:QZQAAeSwUqJq-jkt",
-          "image": "https://i.ebayimg.com/images/g/QZQAAeSwUqJq-jkt/s-l225.jpg",
-          "condition": "New",
-          "seller": "mikeytosavings",
-          "sellerFeedbackPct": "99.1",
-          "sellerFeedbackScore": 338,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
         },
         {
           "id": "v1|327470962184|0",
@@ -2751,7 +2716,7 @@
           "condition": "New",
           "seller": "jmyers816",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 494,
+          "sellerFeedbackScore": 495,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -2821,7 +2786,7 @@
           "condition": "New",
           "seller": "lwcd-0",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 30,
+          "sellerFeedbackScore": 31,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -2848,24 +2813,6 @@
           "shippingCurrency": null
         },
         {
-          "id": "v1|188691476629|0",
-          "title": "Jurassic World Hammond Collection 25th Anniversary Comic Style Velociraptor",
-          "price": 35.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/188691476629?_skw=Mattel+Hammond+Collection+dinosaur&hash=item2beee37095:g:iDYAAeSwpx9qY5uA",
-          "image": "https://i.ebayimg.com/images/g/iDYAAeSwpx9qY5uA/s-l225.jpg",
-          "condition": "New",
-          "seller": "thisisjojo",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 323,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
           "id": "v1|920212927837|0",
           "title": "Mattel Creations Jurassic Park III 25th Anniversary Velociraptor Figure New",
           "price": 35.82,
@@ -2875,7 +2822,7 @@
           "condition": "New",
           "seller": "dealsbydesign",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 5518,
+          "sellerFeedbackScore": 5519,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -2902,23 +2849,6 @@
           "shippingCurrency": null
         },
         {
-          "id": "v1|227446207365|0",
-          "title": "SDCC 2026 Jurassic World Hammond Collection 25 Comic-Style Velociraptor PRESALE",
-          "price": 36.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/227446207365?_skw=Mattel+Hammond+Collection+dinosaur&hash=item34f4d9b385:g:axsAAeSwFKNqY8t4",
-          "image": "https://i.ebayimg.com/images/g/axsAAeSwFKNqY8t4/s-l225.jpg",
-          "condition": "New",
-          "seller": "gilleysgadgetsandgifts",
-          "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 4887,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
           "id": "v1|377504134501|0",
           "title": "SDCC Jurassic World Hammond Collection 25th Anniversary Comic-Style Velociraptor",
           "price": 36.5,
@@ -2928,7 +2858,7 @@
           "condition": "New",
           "seller": "graystar_outpost",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 598,
+          "sellerFeedbackScore": 613,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -3032,27 +2962,10 @@
           "condition": "New",
           "seller": "hastytechtronics",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3064,
+          "sellerFeedbackScore": 3097,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
-        },
-        {
-          "id": "v1|168559636575|0",
-          "title": "SDCC 2026 Mattel Jurassic World Hammond Collection 25th Anniversary Velociraptor",
-          "price": 39.95,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/168559636575?_skw=Mattel+Hammond+Collection+dinosaur&hash=item273eeff05f:g:uQAAAeSwT55qY-RC",
-          "image": "https://i.ebayimg.com/images/g/uQAAAeSwT55qY-RC/s-l225.jpg",
-          "condition": "New",
-          "seller": "ek9_k24a1",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3574,
-          "buyingOptions": [
-            "FIXED_PRICE"
           ],
           "shippingCost": 0.0,
           "shippingCurrency": "USD"
@@ -3084,7 +2997,7 @@
           "condition": "New",
           "seller": "tradingessentials",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 2333,
+          "sellerFeedbackScore": 2335,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -3180,24 +3093,6 @@
           "shippingCurrency": null
         },
         {
-          "id": "v1|227445859778|0",
-          "title": "SDCC Jurassic World Hammond Collection 25th Anniversary Comic-Style Velociraptor",
-          "price": 40.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/227445859778?_skw=Mattel+Hammond+Collection+dinosaur&hash=item34f4d465c2:g:V4wAAeSwpx9qY3se",
-          "image": "https://i.ebayimg.com/images/g/V4wAAeSwpx9qY3se/s-l225.jpg",
-          "condition": "New",
-          "seller": "rygdy1016",
-          "sellerFeedbackPct": "99.3",
-          "sellerFeedbackScore": 298,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
-        },
-        {
           "id": "v1|307299653305|0",
           "title": "SDCC Jurassic World Hammond Collection 25th Comic-Style Velociraptor In Hand",
           "price": 40.5,
@@ -3259,7 +3154,7 @@
           "condition": "New",
           "seller": "blau",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 8479,
+          "sellerFeedbackScore": 8480,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -3292,9 +3187,9 @@
           "url": "https://www.ebay.com/itm/178364477906?_skw=Mattel+Hammond+Collection+dinosaur&hash=item298759f1d2:g:F9IAAeSwvA9qbm08",
           "image": "https://i.ebayimg.com/images/g/F9IAAeSwvA9qbm08/s-l225.jpg",
           "condition": "New",
-          "seller": "goodsdepartment",
+          "seller": "goodsncollectibles",
           "sellerFeedbackPct": "98.6",
-          "sellerFeedbackScore": 231,
+          "sellerFeedbackScore": 232,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -3364,8 +3259,8 @@
           "image": "https://i.ebayimg.com/images/g/dlYAAeSwOk1qa5Op/s-l225.jpg",
           "condition": "New",
           "seller": "radixfinds",
-          "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 2260,
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 2239,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -3417,7 +3312,7 @@
           "condition": "New",
           "seller": "ostric32",
           "sellerFeedbackPct": "99.5",
-          "sellerFeedbackScore": 12130,
+          "sellerFeedbackScore": 12132,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -3453,7 +3348,7 @@
           "condition": "New",
           "seller": "the_80s_toybox",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 6589,
+          "sellerFeedbackScore": 6591,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -3560,7 +3455,7 @@
           "condition": "New/Factory Sealed",
           "seller": "abnegation",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 317,
+          "sellerFeedbackScore": 318,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -3595,7 +3490,7 @@
           "condition": "New",
           "seller": "toadlekaz72",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 389,
+          "sellerFeedbackScore": 403,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -3647,7 +3542,7 @@
           "condition": "New",
           "seller": "gardenstategallery",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2684,
+          "sellerFeedbackScore": 2686,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -3665,7 +3560,7 @@
           "condition": "New",
           "seller": "branchlifestyle_sales",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2819,
+          "sellerFeedbackScore": 2821,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -3718,7 +3613,7 @@
           "condition": "New",
           "seller": "jjbthr_31",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1674,
+          "sellerFeedbackScore": 1744,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -3770,7 +3665,7 @@
           "condition": "New",
           "seller": "chal036",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 143,
+          "sellerFeedbackScore": 145,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -3788,24 +3683,6 @@
           "seller": "kamil-2636",
           "sellerFeedbackPct": "100.0",
           "sellerFeedbackScore": 103,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
-          "id": "v1|298529347864|0",
-          "title": "Jurassic World Hammond Collection 25th Anniversary Comic Velociraptor IN HAND",
-          "price": 50.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/298529347864?_skw=Mattel+Hammond+Collection+dinosaur&hash=item4581bc5918:g:J20AAeSwlDZqcrUK",
-          "image": "https://i.ebayimg.com/images/g/J20AAeSwlDZqcrUK/s-l225.jpg",
-          "condition": "New",
-          "seller": "1gooditem",
-          "sellerFeedbackPct": "99.4",
-          "sellerFeedbackScore": 566,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -3840,7 +3717,7 @@
           "condition": "New",
           "seller": "chriwill_4423",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1925,
+          "sellerFeedbackScore": 1926,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -3858,7 +3735,7 @@
           "condition": "New",
           "seller": "bluebenja",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 10881,
+          "sellerFeedbackScore": 10987,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -3883,23 +3760,6 @@
           ],
           "shippingCost": null,
           "shippingCurrency": null
-        },
-        {
-          "id": "v1|257640318023|0",
-          "title": "SDCC 2026 Mattel Jurassic World Hammond Collection 25th Comic-Style Velociraptor",
-          "price": 54.99,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/257640318023?_skw=Mattel+Hammond+Collection+dinosaur&hash=item3bfc8f4447:g:v~kAAeSwYlpqY4Q0",
-          "image": "https://i.ebayimg.com/images/g/v~kAAeSwYlpqY4Q0/s-l225.jpg",
-          "condition": "New",
-          "seller": "kcollectiblessemporium",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3910,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
         },
         {
           "id": "v1|287495750943|0",
@@ -3927,8 +3787,8 @@
           "image": "https://i.ebayimg.com/images/g/g3cAAeSwl85qalGy/s-l225.jpg",
           "condition": "New",
           "seller": "adambaum",
-          "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 2117,
+          "sellerFeedbackPct": "99.8",
+          "sellerFeedbackScore": 2140,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -3981,7 +3841,7 @@
           "condition": "New",
           "seller": "spark_hid",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 21442,
+          "sellerFeedbackScore": 21518,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -4016,7 +3876,7 @@
           "condition": "New",
           "seller": "cartclub",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1353,
+          "sellerFeedbackScore": 1354,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -4051,7 +3911,7 @@
           "condition": "New",
           "seller": "dbinkley06",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 237,
+          "sellerFeedbackScore": 238,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -4131,7 +3991,7 @@
         }
       ],
       "minPrice30d": 23.63,
-      "avgPrice30dNovo": 47.41026958573501,
+      "avgPrice30dNovo": 47.4359490184563,
       "avgPrice30dUsado": null
     },
     {
@@ -4243,6 +4103,24 @@
           "shippingCurrency": "USD"
         },
         {
+          "id": "v1|860071013301|0",
+          "title": "2022 Mattel Hammond Collection Concavenator Action Figure",
+          "price": 75.0,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/860071013301?_skw=Hammond+Collection+Jurassic+Park&hash=itemc8403a2bb5:g:cUMAAeSwEvtq2D2c",
+          "image": "https://i.ebayimg.com/images/g/cUMAAeSwEvtq2D2c/s-l225.jpg",
+          "condition": "Used",
+          "seller": "rob-720951",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 9,
+          "buyingOptions": [
+            "FIXED_PRICE",
+            "BEST_OFFER"
+          ],
+          "shippingCost": 15.0,
+          "shippingCurrency": "USD"
+        },
+        {
           "id": "v1|820218497770|0",
           "title": "Mattel 2022 Jurassic World Hammond Collection Concavenator Action Figure HLP36",
           "price": 79.99,
@@ -4252,7 +4130,7 @@
           "condition": "Used",
           "seller": "toyfederationshop",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9173,
+          "sellerFeedbackScore": 9295,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -4288,24 +4166,6 @@
           "seller": "morkus-0",
           "sellerFeedbackPct": "100.0",
           "sellerFeedbackScore": 14,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
-          "id": "v1|237244672566|0",
-          "title": "Mattel Jurassic World Hammond Collection Concavenator Dinosaur Figure",
-          "price": 90.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/237244672566?_skw=Mattel+Hammond+Collection+dinosaur&hash=item373ce26a36:g:9TAAAeSwFyxrHaDO",
-          "image": "https://i.ebayimg.com/images/g/9TAAAeSwFyxrHaDO/s-l225.jpg",
-          "condition": "New",
-          "seller": "rebeltrooper",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 522,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -4409,8 +4269,8 @@
           "image": "https://i.ebayimg.com/images/g/Bt0AAeSwhZRrEMno/s-l225.jpg",
           "condition": "New",
           "seller": "pikabrick",
-          "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 4289,
+          "sellerFeedbackPct": "99.9",
+          "sellerFeedbackScore": 4171,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -4452,29 +4312,11 @@
           ],
           "shippingCost": null,
           "shippingCurrency": null
-        },
-        {
-          "id": "v1|168908028706|0",
-          "title": "Hammond Collection Concavenator Jurassic World SEALED",
-          "price": 139.99,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/168908028706?_skw=Mattel+Hammond+Collection+dinosaur&hash=item2753b3fb22:g:hQ0AAeSwwv9rFLC1",
-          "image": "https://i.ebayimg.com/images/g/hQ0AAeSwwv9rFLC1/s-l225.jpg",
-          "condition": "New",
-          "seller": "acs7-6259",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
         }
       ],
       "minPrice30d": 30.0,
-      "avgPrice30dNovo": 96.77974833916083,
-      "avgPrice30dUsado": 65.38733894993895
+      "avgPrice30dNovo": 96.71684833916083,
+      "avgPrice30dUsado": 65.49460561660563
     },
     {
       "name": "Corythosaurus",
@@ -4542,7 +4384,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -4674,7 +4516,7 @@
           "condition": "New",
           "seller": "kkelly78",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2368,
+          "sellerFeedbackScore": 2369,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -4762,7 +4604,7 @@
           "condition": "New",
           "seller": "daysifl",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1709,
+          "sellerFeedbackScore": 1705,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -4941,24 +4783,6 @@
           "shippingCurrency": "USD"
         },
         {
-          "id": "v1|227569057971|0",
-          "title": "Mattel Jurassic World Hammond Collection Dilophosaurus Figure Ages 8+",
-          "price": 16.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/227569057971?_skw=Mattel+Hammond+Collection+dinosaur&hash=item34fc2c40b3:g:C94AAeSwdf1q0TRv",
-          "image": "https://i.ebayimg.com/images/g/C94AAeSwdf1q0TRv/s-l225.jpg",
-          "condition": "New",
-          "seller": "upnorthfinds97",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
           "id": "v1|407215000716|0",
           "title": "Jurassic World Hammond Collection DILOPHOSAURUS Dinosaur Mattel Toy Dino New '26",
           "price": 16.0,
@@ -5003,7 +4827,7 @@
           "condition": "New",
           "seller": "cubs219",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1282,
+          "sellerFeedbackScore": 1284,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -5021,7 +4845,7 @@
           "condition": "New",
           "seller": "bldumas84",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 124,
+          "sellerFeedbackScore": 120,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -5180,7 +5004,7 @@
           "condition": "New",
           "seller": "straw_hat_toys",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 1302,
+          "sellerFeedbackScore": 1244,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -5249,7 +5073,7 @@
           "condition": "Used",
           "seller": "maralissa",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 2082,
+          "sellerFeedbackScore": 2049,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -5265,8 +5089,8 @@
           "image": "https://i.ebayimg.com/images/g/2EgAAeSwjjZqxaJa/s-l225.jpg",
           "condition": "New",
           "seller": "jrdcom-15",
-          "sellerFeedbackPct": "0.0",
-          "sellerFeedbackScore": 0,
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 2,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -5283,8 +5107,8 @@
           "image": "https://i.ebayimg.com/images/g/vxkAAeSwmKhqjuis/s-l225.jpg",
           "condition": "New",
           "seller": "planetcomicsdirect",
-          "sellerFeedbackPct": "99.0",
-          "sellerFeedbackScore": 20393,
+          "sellerFeedbackPct": "98.9",
+          "sellerFeedbackScore": 20451,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -5371,7 +5195,7 @@
           "condition": "Used",
           "seller": "mgmatrix",
           "sellerFeedbackPct": "99.2",
-          "sellerFeedbackScore": 394,
+          "sellerFeedbackScore": 395,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -5425,7 +5249,7 @@
           "condition": "New",
           "seller": "gravman17",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 381,
+          "sellerFeedbackScore": 382,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -5533,7 +5357,7 @@
           "condition": "New",
           "seller": "www.bbtoystore.com",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 240755,
+          "sellerFeedbackScore": 240122,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -5568,7 +5392,7 @@
           "condition": "New",
           "seller": "gilleysgadgetsandgifts",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 4887,
+          "sellerFeedbackScore": 4888,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -5638,7 +5462,7 @@
           "condition": "New",
           "seller": "zqueste",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 707,
+          "sellerFeedbackScore": 713,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -5672,8 +5496,8 @@
           "image": "https://i.ebayimg.com/images/g/cDAAAeSwWq1rEH3G/s-l225.jpg",
           "condition": "New",
           "seller": "aemos_65",
-          "sellerFeedbackPct": "99.2",
-          "sellerFeedbackScore": 3520,
+          "sellerFeedbackPct": "99.3",
+          "sellerFeedbackScore": 3405,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -5741,7 +5565,7 @@
           "condition": "New",
           "seller": "ryankellygreen",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1192,
+          "sellerFeedbackScore": 1176,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -5793,7 +5617,7 @@
           "condition": "New",
           "seller": "rjs-clearance-vault",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 634,
+          "sellerFeedbackScore": 654,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -5983,7 +5807,7 @@
           "condition": "New",
           "seller": "toys_n_fun",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 6723,
+          "sellerFeedbackScore": 6724,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -6017,7 +5841,7 @@
           "condition": "New",
           "seller": "antda3048",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 966,
+          "sellerFeedbackScore": 967,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -6034,7 +5858,7 @@
           "condition": "New",
           "seller": "unkiescollectables",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3800,
+          "sellerFeedbackScore": 3803,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -6146,7 +5970,7 @@
         }
       ],
       "minPrice30d": 8.5,
-      "avgPrice30dNovo": 29.836904660666924,
+      "avgPrice30dNovo": 29.847768183959555,
       "avgPrice30dUsado": 31.955000000000002
     },
     {
@@ -6198,7 +6022,7 @@
           "condition": "New",
           "seller": "daysifl",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1709,
+          "sellerFeedbackScore": 1705,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -6319,7 +6143,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -6513,7 +6337,7 @@
           "condition": "Used",
           "seller": "collector_of_all",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1451,
+          "sellerFeedbackScore": 1419,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -6619,7 +6443,7 @@
           "condition": "New",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -6688,7 +6512,7 @@
           "condition": "New",
           "seller": "stormtrooper_1124",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 51186,
+          "sellerFeedbackScore": 51195,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -6766,7 +6590,7 @@
           "condition": "New",
           "seller": "mongobee-80",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1431,
+          "sellerFeedbackScore": 1432,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -6922,7 +6746,7 @@
           "condition": "New",
           "seller": "stormtrooper_1124",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 51186,
+          "sellerFeedbackScore": 51195,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7068,7 +6892,7 @@
           "condition": "Used",
           "seller": "pyroitalia",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 270,
+          "sellerFeedbackScore": 266,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7120,7 +6944,7 @@
           "condition": "New",
           "seller": "westicide92",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 3101,
+          "sellerFeedbackScore": 3174,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -7138,7 +6962,7 @@
           "condition": "New",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7154,24 +6978,6 @@
       "name": "Dr. Ian Malcolm",
       "items": [
         {
-          "id": "v1|227559569199|0",
-          "title": "2021 Jurassic Park Hammond Collection Dr. Ian Malcolm",
-          "price": 5.13,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/227559569199?_skw=Hammond+Collection+Jurassic+Park&hash=item34fb9b772f:g:mC0AAeSw4CRqtG~w",
-          "image": "https://i.ebayimg.com/images/g/mC0AAeSw4CRqtG~w/s-l225.jpg",
-          "condition": "New",
-          "seller": "katesgoodies217",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 101001,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
           "id": "v1|366859486080|0",
           "title": "Jurassic Park Hammond Collection Dr Ian Malcolm SEALED Mattel 3.75 inch 2021",
           "price": 7.99,
@@ -7181,7 +6987,7 @@
           "condition": "New",
           "seller": "moltara.imports",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 16104,
+          "sellerFeedbackScore": 16108,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7198,7 +7004,7 @@
           "condition": "Used",
           "seller": "pyroitalia",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 270,
+          "sellerFeedbackScore": 266,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7267,7 +7073,7 @@
           "condition": "New",
           "seller": "cubs219",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1282,
+          "sellerFeedbackScore": 1284,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -7303,7 +7109,7 @@
           "condition": "New",
           "seller": "danegooddeals",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 166,
+          "sellerFeedbackScore": 193,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -7339,7 +7145,7 @@
           "condition": "New",
           "seller": "actoysnmore",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 412,
+          "sellerFeedbackScore": 397,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7426,25 +7232,8 @@
           "image": "https://i.ebayimg.com/images/g/llAAAeSwyQZrIYyb/s-l225.jpg",
           "condition": "New",
           "seller": "retr0spectives",
-          "sellerFeedbackPct": "96.8",
-          "sellerFeedbackScore": 64,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
-          "id": "v1|188976631637|0",
-          "title": "DR. IAN MALCOLM Jurassic World Park Jeff Goldblum HAMMOND COLLECTION figure NEW",
-          "price": 17.32,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/188976631637?_skw=Hammond+Collection+Jurassic+Park&hash=item2bffe28f55:g:mNUAAeSwi8tqtKS8",
-          "image": "https://i.ebayimg.com/images/g/mNUAAeSwi8tqtKS8/s-l225.jpg",
-          "condition": "New",
-          "seller": "torrecollectibles",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 243,
+          "sellerFeedbackPct": "96.9",
+          "sellerFeedbackScore": 65,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7619,7 +7408,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -7654,7 +7443,7 @@
           "condition": "New",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7671,7 +7460,7 @@
           "condition": "New",
           "seller": "toywiz.com",
           "sellerFeedbackPct": "99.6",
-          "sellerFeedbackScore": 77303,
+          "sellerFeedbackScore": 77317,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7712,10 +7501,27 @@
           ],
           "shippingCost": null,
           "shippingCurrency": null
+        },
+        {
+          "id": "v1|880164036855|0",
+          "title": "NIB! MATTEL CREATIONS JURASSIC PARK CHAOS THEORY IAN MALCOLM 2021",
+          "price": 40.0,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/880164036855?_skw=Mattel+Creations+Jurassic+Park&hash=itemcceddd60f7:g:bu8AAeSw6j1q4tXz",
+          "image": "https://i.ebayimg.com/images/g/bu8AAeSw6j1q4tXz/s-l225.jpg",
+          "condition": "New",
+          "seller": "mr-toyking",
+          "sellerFeedbackPct": "99.0",
+          "sellerFeedbackScore": 309,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 10.0,
+          "shippingCurrency": "USD"
         }
       ],
       "minPrice30d": 5.13,
-      "avgPrice30dNovo": 23.27089499959255,
+      "avgPrice30dNovo": 23.364840156287705,
       "avgPrice30dUsado": 29.69024166666667
     },
     {
@@ -7731,7 +7537,7 @@
           "condition": "Ungraded",
           "seller": "comc_consignment",
           "sellerFeedbackPct": "99.4",
-          "sellerFeedbackScore": 1655504,
+          "sellerFeedbackScore": 1655538,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7748,7 +7554,7 @@
           "condition": "Unspecified",
           "seller": "pinheadss",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3791,
+          "sellerFeedbackScore": 3895,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7907,7 +7713,7 @@
           "condition": "New other (see details)",
           "seller": "thealienpicker",
           "sellerFeedbackPct": "98.5",
-          "sellerFeedbackScore": 5822,
+          "sellerFeedbackScore": 5891,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7942,7 +7748,7 @@
           "condition": "Ungraded",
           "seller": "thedealcellar",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2467,
+          "sellerFeedbackScore": 2527,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -7960,7 +7766,7 @@
           "condition": "Ungraded",
           "seller": "brikr_5010",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 7814,
+          "sellerFeedbackScore": 7815,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -7976,8 +7782,8 @@
           "image": "https://i.ebayimg.com/images/g/wv4AAeSwbRdrI2Az/s-l225.jpg",
           "condition": "Used",
           "seller": "pintacular_vanellope",
-          "sellerFeedbackPct": "97.5",
-          "sellerFeedbackScore": 154,
+          "sellerFeedbackPct": "97.3",
+          "sellerFeedbackScore": 143,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8011,7 +7817,7 @@
           "condition": "New",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8028,7 +7834,7 @@
           "condition": "New",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8079,6 +7885,24 @@
           "shippingCurrency": null
         },
         {
+          "id": "v1|327485577178|0",
+          "title": "Jurassic World Hammond Collection Dryosaurus Figure Green Brand New Sealed",
+          "price": 19.99,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/327485577178?_skw=Mattel+Hammond+Collection+dinosaur&hash=item4c3fa957da:g:lJ8AAeSweIZrDdU5",
+          "image": "https://i.ebayimg.com/images/g/lJ8AAeSweIZrDdU5/s-l225.jpg",
+          "condition": "New",
+          "seller": "strattoncardz",
+          "sellerFeedbackPct": "99.9",
+          "sellerFeedbackScore": 7070,
+          "buyingOptions": [
+            "FIXED_PRICE",
+            "BEST_OFFER"
+          ],
+          "shippingCost": null,
+          "shippingCurrency": null
+        },
+        {
           "id": "v1|227663954739|0",
           "title": "Mattel Jurassic World Hammond Collection Dryosaurus Dinosaur Figure",
           "price": 20.0,
@@ -8106,30 +7930,12 @@
           "condition": "New",
           "seller": "unturned",
           "sellerFeedbackPct": "99.5",
-          "sellerFeedbackScore": 67636,
+          "sellerFeedbackScore": 67642,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
           "shippingCost": 0.0,
           "shippingCurrency": "USD"
-        },
-        {
-          "id": "v1|327485577178|0",
-          "title": "Jurassic World Hammond Collection Dryosaurus Figure Green Brand New Sealed",
-          "price": 24.99,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/327485577178?_skw=Mattel+Hammond+Collection+dinosaur&hash=item4c3fa957da:g:lJ8AAeSweIZrDdU5",
-          "image": "https://i.ebayimg.com/images/g/lJ8AAeSweIZrDdU5/s-l225.jpg",
-          "condition": "New",
-          "seller": "strattoncardz",
-          "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 7070,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
         },
         {
           "id": "v1|198829519634|0",
@@ -8141,12 +7947,29 @@
           "condition": "New",
           "seller": "trashurechest",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3798,
+          "sellerFeedbackScore": 3799,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
           ],
           "shippingCost": 6.0,
+          "shippingCurrency": "USD"
+        },
+        {
+          "id": "v1|137992385455|0",
+          "title": "Mattel Jurassic World Hammond Collection Dryosaurus Dinosaur Figure",
+          "price": 25.25,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/137992385455?_skw=Mattel+Hammond+Collection+dinosaur&hash=item2020fcb3af:g:4lkAAeSw9U9rFyhp",
+          "image": "https://i.ebayimg.com/images/g/4lkAAeSw9U9rFyhp/s-l225.jpg",
+          "condition": "New",
+          "seller": "oakcreektradingcompany",
+          "sellerFeedbackPct": "99.8",
+          "sellerFeedbackScore": 4002,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 0.0,
           "shippingCurrency": "USD"
         },
         {
@@ -8177,7 +8000,7 @@
           "condition": "New",
           "seller": "unkiescollectables",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3800,
+          "sellerFeedbackScore": 3803,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8200,23 +8023,6 @@
           ],
           "shippingCost": null,
           "shippingCurrency": null
-        },
-        {
-          "id": "v1|137992385455|0",
-          "title": "Mattel Jurassic World Hammond Collection Dryosaurus Dinosaur Figure",
-          "price": 33.2,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/137992385455?_skw=Mattel+Hammond+Collection+dinosaur&hash=item2020fcb3af:g:4lkAAeSw9U9rFyhp",
-          "image": "https://i.ebayimg.com/images/g/4lkAAeSw9U9rFyhp/s-l225.jpg",
-          "condition": "New",
-          "seller": "oakcreektradingcompany",
-          "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 4002,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
         },
         {
           "id": "v1|820448523072|0",
@@ -8244,8 +8050,8 @@
           "image": "https://i.ebayimg.com/images/g/eeUAAeSwkphrE2uD/s-l225.jpg",
           "condition": "New",
           "seller": "trxcollectibles",
-          "sellerFeedbackPct": "98.8",
-          "sellerFeedbackScore": 266,
+          "sellerFeedbackPct": "98.9",
+          "sellerFeedbackScore": 271,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8279,7 +8085,7 @@
           "condition": "New",
           "seller": "protoyboy",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 6807,
+          "sellerFeedbackScore": 6808,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8296,7 +8102,7 @@
           "condition": "New",
           "seller": "toys_n_fun",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 6723,
+          "sellerFeedbackScore": 6724,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8330,7 +8136,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -8348,7 +8154,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -8401,7 +8207,7 @@
           "condition": "New",
           "seller": "take1016",
           "sellerFeedbackPct": "99.4",
-          "sellerFeedbackScore": 5648,
+          "sellerFeedbackScore": 5649,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8417,8 +8223,8 @@
           "image": "https://i.ebayimg.com/images/g/WOsAAeSwoLZqs7F1/s-l225.jpg",
           "condition": "New",
           "seller": "elouaidha0",
-          "sellerFeedbackPct": "99.2",
-          "sellerFeedbackScore": 2419,
+          "sellerFeedbackPct": "99.3",
+          "sellerFeedbackScore": 2710,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8479,7 +8285,7 @@
         }
       ],
       "minPrice30d": 17.95,
-      "avgPrice30dNovo": 39.36233702494437,
+      "avgPrice30dNovo": 39.33290520676255,
       "avgPrice30dUsado": 35.362
     },
     {
@@ -8495,7 +8301,7 @@
           "condition": "New",
           "seller": "ocsob77991",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 467,
+          "sellerFeedbackScore": 441,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8537,7 +8343,7 @@
           "condition": "Used",
           "seller": "toyfederationshop",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9173,
+          "sellerFeedbackScore": 9295,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8557,6 +8363,24 @@
           "sellerFeedbackScore": 4153,
           "buyingOptions": [
             "FIXED_PRICE"
+          ],
+          "shippingCost": 0.0,
+          "shippingCurrency": "USD"
+        },
+        {
+          "id": "v1|801064761656|0",
+          "title": "Hammond Collection 2022 Gallimimus Loose",
+          "price": 110.0,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/801064761656?_skw=Mattel+Hammond+Collection+dinosaur&hash=itemba832e3938:g:WDYAAeSwZYxrJ~UF",
+          "image": "https://i.ebayimg.com/images/g/WDYAAeSwZYxrJ~UF/s-l225.jpg",
+          "condition": "Used",
+          "seller": "paleogreen23",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 31,
+          "buyingOptions": [
+            "FIXED_PRICE",
+            "BEST_OFFER"
           ],
           "shippingCost": 0.0,
           "shippingCurrency": "USD"
@@ -8589,7 +8413,7 @@
           "condition": "New",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8634,7 +8458,7 @@
       ],
       "minPrice30d": 89.99,
       "avgPrice30dNovo": 184.43342592592592,
-      "avgPrice30dUsado": 125.05250000000001
+      "avgPrice30dUsado": 124.99012499999999
     },
     {
       "name": "Geosternbergia",
@@ -8720,7 +8544,7 @@
           "condition": "New",
           "seller": "greencheckdeals",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 3998,
+          "sellerFeedbackScore": 4000,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8754,7 +8578,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -8772,7 +8596,7 @@
           "condition": "New",
           "seller": "dinoplanet",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9374,
+          "sellerFeedbackScore": 9375,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8883,7 +8707,7 @@
           "condition": "New",
           "seller": "nrsyokai",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 3367,
+          "sellerFeedbackScore": 3369,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8900,7 +8724,7 @@
           "condition": "New",
           "seller": "boostedstreet",
           "sellerFeedbackPct": "99.3",
-          "sellerFeedbackScore": 22289,
+          "sellerFeedbackScore": 22293,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -8969,16 +8793,33 @@
           "condition": "New",
           "seller": "kennethdeals",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 212,
+          "sellerFeedbackScore": 213,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
           "shippingCost": 0.0,
           "shippingCurrency": "USD"
+        },
+        {
+          "id": "v1|307344553383|0",
+          "title": "Mattel Jurassic World (JURASSIC WORLD) Hammond Collection Atrociraptor (Ghost)",
+          "price": 135.38,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/307344553383?_skw=Mattel+Hammond+Collection+dinosaur&hash=item478f29b5a7:g:Yp0AAeSwlqprJ6MF",
+          "image": "https://i.ebayimg.com/images/g/Yp0AAeSwlqprJ6MF/s-l225.jpg",
+          "condition": "New",
+          "seller": "yama-9582",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 664,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 47.0,
+          "shippingCurrency": "USD"
         }
       ],
       "minPrice30d": 45.0,
-      "avgPrice30dNovo": 96.93342361111111,
+      "avgPrice30dNovo": 97.34087916666667,
       "avgPrice30dUsado": 69.9745
     },
     {
@@ -8993,8 +8834,8 @@
           "image": "https://i.ebayimg.com/images/g/8WMAAeSwgG9rFlPa/s-l225.jpg",
           "condition": "Used",
           "seller": "dabr.us.ayae2erzi",
-          "sellerFeedbackPct": "97.7",
-          "sellerFeedbackScore": 957,
+          "sellerFeedbackPct": "98.4",
+          "sellerFeedbackScore": 944,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -9030,7 +8871,7 @@
           "condition": "Used",
           "seller": "sashu1962",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 79,
+          "sellerFeedbackScore": 74,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -9154,7 +8995,7 @@
           "condition": "New",
           "seller": "westicide92",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 3173,
+          "sellerFeedbackScore": 3174,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -9224,8 +9065,8 @@
           "image": "https://i.ebayimg.com/images/g/oDkAAeSwQ8NrEfdX/s-l225.jpg",
           "condition": "New",
           "seller": "wonta-t-drzqxr",
-          "sellerFeedbackPct": "96.2",
-          "sellerFeedbackScore": 107,
+          "sellerFeedbackPct": "95.7",
+          "sellerFeedbackScore": 104,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -9250,7 +9091,7 @@
           "condition": "New",
           "seller": "pricepoint757",
           "sellerFeedbackPct": "99.5",
-          "sellerFeedbackScore": 454,
+          "sellerFeedbackScore": 444,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -9303,7 +9144,7 @@
           "condition": "New",
           "seller": "cubs219",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1282,
+          "sellerFeedbackScore": 1284,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -9321,7 +9162,7 @@
           "condition": "New",
           "seller": "trashurechest",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3798,
+          "sellerFeedbackScore": 3799,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -9601,8 +9442,8 @@
           "image": "https://i.ebayimg.com/images/g/zq8AAeSwZXNqFJHh/s-l225.jpg",
           "condition": "New",
           "seller": "pikabrick",
-          "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 4171,
+          "sellerFeedbackPct": "99.8",
+          "sellerFeedbackScore": 4289,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -9671,7 +9512,7 @@
           "condition": "New",
           "seller": "www.bbtoystore.com",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 240755,
+          "sellerFeedbackScore": 240764,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -9688,7 +9529,7 @@
           "condition": "New",
           "seller": "rarewaves-usa",
           "sellerFeedbackPct": "99.6",
-          "sellerFeedbackScore": 705009,
+          "sellerFeedbackScore": 705033,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -9722,7 +9563,7 @@
           "condition": "New",
           "seller": "daemonic_malekith",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 13145,
+          "sellerFeedbackScore": 13146,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -9792,7 +9633,7 @@
           "condition": "New",
           "seller": "antda3048",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 966,
+          "sellerFeedbackScore": 967,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -9809,7 +9650,7 @@
           "condition": "New",
           "seller": "kmbcollectables",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 13031,
+          "sellerFeedbackScore": 13033,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -9827,7 +9668,7 @@
           "condition": "New",
           "seller": "toys_n_fun",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 6723,
+          "sellerFeedbackScore": 6724,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -9844,7 +9685,7 @@
           "condition": "New",
           "seller": "lsh-worldwide-toys",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 5002,
+          "sellerFeedbackScore": 5004,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -9930,7 +9771,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -10202,7 +10043,7 @@
           "condition": "New",
           "seller": "ahsokarox",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1132,
+          "sellerFeedbackScore": 1111,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -10447,7 +10288,7 @@
           "condition": "New",
           "seller": "datdamonfoo",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2894,
+          "sellerFeedbackScore": 2895,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -10463,8 +10304,8 @@
           "image": "https://i.ebayimg.com/images/g/oHQAAeSwF4FqNb7T/s-l225.jpg",
           "condition": "New",
           "seller": "rdm6",
-          "sellerFeedbackPct": "98.9",
-          "sellerFeedbackScore": 3264,
+          "sellerFeedbackPct": "98.6",
+          "sellerFeedbackScore": 3211,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -10499,7 +10340,7 @@
           "condition": "New",
           "seller": "lootlodge",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 169552,
+          "sellerFeedbackScore": 172186,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -10568,7 +10409,7 @@
           "condition": "New",
           "seller": "with-love-from-iowa",
           "sellerFeedbackPct": "99.5",
-          "sellerFeedbackScore": 10542,
+          "sellerFeedbackScore": 10543,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -10601,7 +10442,7 @@
           "image": "https://i.ebayimg.com/images/g/iM8AAeSwL8lqf9DV/s-l225.jpg",
           "condition": "New",
           "seller": "34adnan54",
-          "sellerFeedbackPct": "98.9",
+          "sellerFeedbackPct": "98.8",
           "sellerFeedbackScore": 982,
           "buyingOptions": [
             "FIXED_PRICE",
@@ -10919,7 +10760,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -10937,7 +10778,7 @@
           "condition": "New",
           "seller": "pixarforall95",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 239,
+          "sellerFeedbackScore": 265,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -10989,7 +10830,7 @@
           "condition": "New",
           "seller": "sais141",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1194,
+          "sellerFeedbackScore": 1195,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -11006,8 +10847,8 @@
           "image": "https://i.ebayimg.com/images/g/iBgAAeSw-zpqs7DR/s-l225.jpg",
           "condition": "New",
           "seller": "elouaidha0",
-          "sellerFeedbackPct": "99.2",
-          "sellerFeedbackScore": 2419,
+          "sellerFeedbackPct": "99.3",
+          "sellerFeedbackScore": 2710,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -11128,8 +10969,8 @@
           "image": "https://i.ebayimg.com/images/g/1ckAAeSwJ1ZrDOOk/s-l225.jpg",
           "condition": "Used",
           "seller": "acoota4",
-          "sellerFeedbackPct": "99.2",
-          "sellerFeedbackScore": 951,
+          "sellerFeedbackPct": "99.0",
+          "sellerFeedbackScore": 918,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -11310,7 +11151,7 @@
           "condition": "New",
           "seller": "maddysmom100",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1003,
+          "sellerFeedbackScore": 1004,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -11397,7 +11238,7 @@
           "condition": "New",
           "seller": "treasurequest78",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 252,
+          "sellerFeedbackScore": 253,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -11600,7 +11441,7 @@
           "condition": "New",
           "seller": "swe3t23",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 694,
+          "sellerFeedbackScore": 705,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -11635,7 +11476,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -11661,7 +11502,7 @@
           "condition": "Used",
           "seller": "acmeone",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 17196,
+          "sellerFeedbackScore": 17197,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -11695,7 +11536,7 @@
           "condition": "Used",
           "seller": "nescollectivellc",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 7466,
+          "sellerFeedbackScore": 7467,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -11712,7 +11553,7 @@
           "condition": "Used",
           "seller": "thatmediaman",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 8467,
+          "sellerFeedbackScore": 8468,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -11729,7 +11570,7 @@
           "condition": "Used",
           "seller": "sashu1962",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 74,
+          "sellerFeedbackScore": 79,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -12077,7 +11918,7 @@
           "condition": "New",
           "seller": "cubs219",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1282,
+          "sellerFeedbackScore": 1284,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -12218,7 +12059,7 @@
           "condition": "New",
           "seller": "mundieunlimited",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1321,
+          "sellerFeedbackScore": 1288,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -12235,7 +12076,7 @@
           "condition": "New",
           "seller": "trashurechest",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3798,
+          "sellerFeedbackScore": 3799,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -12253,7 +12094,7 @@
           "condition": "New",
           "seller": "brick_emporium",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9884,
+          "sellerFeedbackScore": 9885,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -12356,7 +12197,7 @@
           "condition": "New",
           "seller": "blacktiecollectibles",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 3630,
+          "sellerFeedbackScore": 3632,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -12476,16 +12317,33 @@
           "condition": "New",
           "seller": "antda3048",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 966,
+          "sellerFeedbackScore": 967,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
           "shippingCost": 5.0,
           "shippingCurrency": "USD"
+        },
+        {
+          "id": "v1|267759299136|0",
+          "title": "Jurassic World Hammond Collection True FX Mussaurus + Ornitholestes Dino Figures",
+          "price": 39.0,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/267759299136?_skw=Hammond+Collection+True+FX&hash=item3e57b2aa40:g:d10AAeSwWUhqghFy",
+          "image": "https://i.ebayimg.com/images/g/d10AAeSwWUhqghFy/s-l225.jpg",
+          "condition": "New",
+          "seller": "nofriendz808",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 958,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 12.87,
+          "shippingCurrency": "USD"
         }
       ],
       "minPrice30d": 13.5,
-      "avgPrice30dNovo": 30.03613800404731,
+      "avgPrice30dNovo": 30.075046624736963,
       "avgPrice30dUsado": 22.268549999999998
     },
     {
@@ -12537,7 +12395,7 @@
           "condition": "New",
           "seller": "cubs219",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1282,
+          "sellerFeedbackScore": 1284,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -12641,8 +12499,8 @@
           "image": "https://i.ebayimg.com/images/g/m3wAAeSw98Jq-lZ0/s-l225.jpg",
           "condition": "New",
           "seller": "rawmotors1120",
-          "sellerFeedbackPct": "97.7",
-          "sellerFeedbackScore": 175,
+          "sellerFeedbackPct": "97.8",
+          "sellerFeedbackScore": 176,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -12677,7 +12535,7 @@
           "condition": "New",
           "seller": "collectorattic",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 796,
+          "sellerFeedbackScore": 797,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -12763,7 +12621,7 @@
           "condition": "New",
           "seller": "mrivas207",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 784,
+          "sellerFeedbackScore": 814,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -12798,7 +12656,7 @@
           "condition": "New",
           "seller": "kkelly78",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2368,
+          "sellerFeedbackScore": 2369,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -12937,7 +12795,7 @@
           "condition": "New",
           "seller": "blacktiecollectibles",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 3630,
+          "sellerFeedbackScore": 3632,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -12954,7 +12812,7 @@
           "condition": "New",
           "seller": "zqueste",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 707,
+          "sellerFeedbackScore": 713,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -13093,7 +12951,7 @@
           "condition": "New",
           "seller": "marksmerchandmo",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1619,
+          "sellerFeedbackScore": 1620,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -13196,7 +13054,7 @@
           "condition": "New",
           "seller": "toys_n_fun",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 6723,
+          "sellerFeedbackScore": 6724,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -13319,7 +13177,7 @@
           "condition": "New",
           "seller": "unkiescollectables",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3800,
+          "sellerFeedbackScore": 3803,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -13336,7 +13194,7 @@
           "condition": "New",
           "seller": "whsoxfans",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 407,
+          "sellerFeedbackScore": 411,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -13353,7 +13211,7 @@
           "condition": "New",
           "seller": "soaringhocksales",
           "sellerFeedbackPct": "99.5",
-          "sellerFeedbackScore": 1787,
+          "sellerFeedbackScore": 1788,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -13503,23 +13361,6 @@
           "shippingCurrency": null
         },
         {
-          "id": "v1|800861805950|0",
-          "title": "Jurassic World Hammond Collection Mutadon Dinosaur, Deluxe Design and Articulati",
-          "price": 42.53,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/800861805950?_skw=Jurassic+World+Hammond+Collection&hash=itemba77155d7e:g:Y1UAAeSw4Bpq5tPX",
-          "image": "https://i.ebayimg.com/images/g/Y1UAAeSw4Bpq5tPX/s-l225.jpg",
-          "condition": "New",
-          "seller": "imperial-cosmetics-shop",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 129,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
-        },
-        {
           "id": "v1|860215536509|0",
           "title": "Jurassic World Hammond Collection Mutadon True FX Dinosaur Figure",
           "price": 43.4,
@@ -13538,7 +13379,7 @@
         }
       ],
       "minPrice30d": 12.59,
-      "avgPrice30dNovo": 32.39198979474489,
+      "avgPrice30dNovo": 32.38370485826575,
       "avgPrice30dUsado": 32.90775
     },
     {
@@ -13624,7 +13465,7 @@
           "condition": "New",
           "seller": "trashurechest",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3798,
+          "sellerFeedbackScore": 3799,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -13736,23 +13577,6 @@
           "shippingCurrency": "USD"
         },
         {
-          "id": "v1|206438509701|0",
-          "title": "Jurassic World Hammond Collection Ornitholestes Action Figure NEW",
-          "price": 19.95,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/206438509701?_skw=Mattel+Hammond+Collection+dinosaur&hash=item3010b1ac85:g:ZEAAAeSwYFlpORtC",
-          "image": "https://i.ebayimg.com/images/g/ZEAAAeSwYFlpORtC/s-l225.jpg",
-          "condition": "New",
-          "seller": "hnhtoys",
-          "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 12503,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 7.95,
-          "shippingCurrency": "USD"
-        },
-        {
           "id": "v1|860151145788|0",
           "title": "Mattel Jurassic World Hammond Collection Ornitholestes Dinosaur Action Figure",
           "price": 19.99,
@@ -13814,7 +13638,7 @@
           "condition": "New",
           "seller": "rume1222",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 277,
+          "sellerFeedbackScore": 278,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -13832,7 +13656,7 @@
           "condition": "New",
           "seller": "rume1222",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 277,
+          "sellerFeedbackScore": 278,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -13874,6 +13698,23 @@
           ],
           "shippingCost": null,
           "shippingCurrency": null
+        },
+        {
+          "id": "v1|336896193162|0",
+          "title": "Jurassic World Hammond Collection Omitholestes Figure",
+          "price": 21.98,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/336896193162?_skw=Jurassic+World+Hammond+Collection&hash=item4e7093f28a:g:7mYAAeSwjyhq929a",
+          "image": "https://i.ebayimg.com/images/g/7mYAAeSwjyhq929a/s-l225.jpg",
+          "condition": "New",
+          "seller": "uniqueretailusa",
+          "sellerFeedbackPct": "99.5",
+          "sellerFeedbackScore": 1288,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 0.0,
+          "shippingCurrency": "USD"
         },
         {
           "id": "v1|257258954238|0",
@@ -13972,7 +13813,7 @@
           "condition": "New",
           "seller": "blacktiecollectibles",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 3630,
+          "sellerFeedbackScore": 3632,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -13989,7 +13830,7 @@
           "condition": "New",
           "seller": "kmthriftyfinds",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 924,
+          "sellerFeedbackScore": 917,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -14014,23 +13855,6 @@
           ],
           "shippingCost": null,
           "shippingCurrency": null
-        },
-        {
-          "id": "v1|336896193162|0",
-          "title": "Jurassic World Hammond Collection Omitholestes Figure",
-          "price": 24.52,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/336896193162?_skw=Jurassic+World+Hammond+Collection&hash=item4e7093f28a:g:7mYAAeSwjyhq929a",
-          "image": "https://i.ebayimg.com/images/g/7mYAAeSwjyhq929a/s-l225.jpg",
-          "condition": "New",
-          "seller": "uniqueretailusa",
-          "sellerFeedbackPct": "99.5",
-          "sellerFeedbackScore": 1288,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
         },
         {
           "id": "v1|800855423678|0",
@@ -14059,7 +13883,7 @@
           "condition": "New",
           "seller": "brick_emporium",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9884,
+          "sellerFeedbackScore": 9885,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -14076,7 +13900,7 @@
           "condition": "New",
           "seller": "jamg9011",
           "sellerFeedbackPct": "99.5",
-          "sellerFeedbackScore": 682,
+          "sellerFeedbackScore": 683,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -14111,7 +13935,7 @@
           "condition": "New",
           "seller": "echobasetradingco",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 4311,
+          "sellerFeedbackScore": 4314,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -14129,7 +13953,7 @@
           "condition": "New",
           "seller": "antda3048",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 966,
+          "sellerFeedbackScore": 967,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -14199,7 +14023,7 @@
           "condition": "Used",
           "seller": "platinum_toys_utah",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 178,
+          "sellerFeedbackScore": 179,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -14217,7 +14041,7 @@
           "condition": "New",
           "seller": "youn9128",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1224,
+          "sellerFeedbackScore": 1207,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -14243,7 +14067,7 @@
         }
       ],
       "minPrice30d": 10.0,
-      "avgPrice30dNovo": 24.417983601769528,
+      "avgPrice30dNovo": 24.409688556724483,
       "avgPrice30dUsado": 24.676
     },
     {
@@ -14329,7 +14153,7 @@
           "condition": "New",
           "seller": "the_imperial_castle",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2137,
+          "sellerFeedbackScore": 2141,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -14437,7 +14261,7 @@
           "condition": "New",
           "seller": "marksmerchandmo",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1619,
+          "sellerFeedbackScore": 1620,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -14514,7 +14338,7 @@
           "condition": "New",
           "seller": "nescollectivellc",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 7466,
+          "sellerFeedbackScore": 7467,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -14556,7 +14380,7 @@
           "condition": "Used",
           "seller": "toyfederationshop",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9173,
+          "sellerFeedbackScore": 9295,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -14573,7 +14397,7 @@
           "condition": "Used",
           "seller": "peterp_1577",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 49,
+          "sellerFeedbackScore": 46,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -14609,7 +14433,7 @@
           "condition": "Used",
           "seller": "nerdislandcollectibles",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 302,
+          "sellerFeedbackScore": 303,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -14969,7 +14793,7 @@
           "condition": "New",
           "seller": "hillvalleytoysrecords",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2686,
+          "sellerFeedbackScore": 2717,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -14992,23 +14816,6 @@
             "BEST_OFFER"
           ],
           "shippingCost": 6.84,
-          "shippingCurrency": "USD"
-        },
-        {
-          "id": "v1|168713716427|0",
-          "title": "Jurassic Park Hammond Collection Parasaurolophus The Lost World New Sealed Box",
-          "price": 89.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/168713716427?_skw=Hammond+Collection+Jurassic+Park&hash=item27481f02cb:g:uuUAAeSwRUFqs7lT",
-          "image": "https://i.ebayimg.com/images/g/uuUAAeSwRUFqs7lT/s-l225.jpg",
-          "condition": "New",
-          "seller": "asbdriftking",
-          "sellerFeedbackPct": "99.4",
-          "sellerFeedbackScore": 4909,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 0.0,
           "shippingCurrency": "USD"
         },
         {
@@ -15038,7 +14845,7 @@
           "condition": "New",
           "seller": "dinoplanet",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9374,
+          "sellerFeedbackScore": 9375,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -15090,7 +14897,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -15108,7 +14915,7 @@
           "condition": "New",
           "seller": "great_items_to_buy",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 4153,
+          "sellerFeedbackScore": 4152,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -15142,7 +14949,7 @@
           "condition": "New",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -15151,7 +14958,7 @@
         }
       ],
       "minPrice30d": 24.0,
-      "avgPrice30dNovo": 94.04117705627706,
+      "avgPrice30dNovo": 94.08415054112554,
       "avgPrice30dUsado": 50.206548531750755
     },
     {
@@ -15202,7 +15009,7 @@
           "condition": "Used",
           "seller": "tnsnd_66",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 8,
+          "sellerFeedbackScore": 7,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -15220,7 +15027,7 @@
           "condition": "Used",
           "seller": "tnsnd_66",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 8,
+          "sellerFeedbackScore": 7,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -15280,6 +15087,24 @@
           "shippingCurrency": null
         },
         {
+          "id": "v1|327505015472|0",
+          "title": "Mattel Jurassic World Hammond Collection TIGER Velociraptor Raptor Jurassic Park",
+          "price": 31.2,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/327505015472?_skw=Mattel+Hammond+Collection+dinosaur&hash=item4c40d1f2b0:g:wpIAAeSwX4trHWmE",
+          "image": "https://i.ebayimg.com/images/g/wpIAAeSwX4trHWmE/s-l225.jpg",
+          "condition": "New",
+          "seller": "strattoncardz",
+          "sellerFeedbackPct": "99.9",
+          "sellerFeedbackScore": 7070,
+          "buyingOptions": [
+            "FIXED_PRICE",
+            "BEST_OFFER"
+          ],
+          "shippingCost": null,
+          "shippingCurrency": null
+        },
+        {
           "id": "v1|880068633818|0",
           "title": "Jurassic Park Hammond Collection Velociraptor 1993 Movie Figure Mattel  NEW",
           "price": 34.0,
@@ -15325,23 +15150,6 @@
           "seller": "flipstx",
           "sellerFeedbackPct": "98.5",
           "sellerFeedbackScore": 1015,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
-          "id": "v1|227669301545|0",
-          "title": "Jurassic World Hammond Collection Pyroraptor Figure",
-          "price": 35.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/227669301545?_skw=Mattel+Hammond+Collection+dinosaur&hash=item350225d929:g:1iMAAeSwZYxrJsQT",
-          "image": "https://i.ebayimg.com/images/g/1iMAAeSwZYxrJsQT/s-l225.jpg",
-          "condition": "Used",
-          "seller": "colarc0",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1226,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -15447,7 +15255,7 @@
           "condition": "New",
           "seller": "trashurechest",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3798,
+          "sellerFeedbackScore": 3799,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -15465,7 +15273,7 @@
           "condition": "Used",
           "seller": "magicdishwasher",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1574,
+          "sellerFeedbackScore": 1575,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -15517,7 +15325,7 @@
           "condition": "New",
           "seller": "bldumas84",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 120,
+          "sellerFeedbackScore": 124,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -15553,7 +15361,7 @@
           "condition": "Used",
           "seller": "collector_of_all",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1419,
+          "sellerFeedbackScore": 1451,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -15570,7 +15378,7 @@
           "condition": "Used",
           "seller": "collector_of_all",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1419,
+          "sellerFeedbackScore": 1451,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -15607,24 +15415,6 @@
           "sellerFeedbackScore": 19,
           "buyingOptions": [
             "FIXED_PRICE"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
-          "id": "v1|327505015472|0",
-          "title": "Mattel Jurassic World Hammond Collection TIGER Velociraptor Raptor Jurassic Park",
-          "price": 39.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/327505015472?_skw=Mattel+Hammond+Collection+dinosaur&hash=item4c40d1f2b0:g:wpIAAeSwX4trHWmE",
-          "image": "https://i.ebayimg.com/images/g/wpIAAeSwX4trHWmE/s-l225.jpg",
-          "condition": "New",
-          "seller": "strattoncardz",
-          "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 7070,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
           ],
           "shippingCost": null,
           "shippingCurrency": null
@@ -15728,24 +15518,6 @@
           "seller": "rayr_48",
           "sellerFeedbackPct": "100.0",
           "sellerFeedbackScore": 6,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
-          "id": "v1|377367737487|0",
-          "title": "SDCC 2026 MATTEL Jurassic World Hammond Collection 25th Velociraptor IN HAND NEW",
-          "price": 39.99,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/377367737487?_skw=Mattel+Hammond+Collection+dinosaur&hash=item57dcdeb48f:g:4GEAAeSwizZqY8Fx",
-          "image": "https://i.ebayimg.com/images/g/4GEAAeSwizZqY8Fx/s-l225.jpg",
-          "condition": "New",
-          "seller": "ghotifish",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 37,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -15886,7 +15658,7 @@
           "condition": "New",
           "seller": "ruu_japan",
           "sellerFeedbackPct": "99.4",
-          "sellerFeedbackScore": 35632,
+          "sellerFeedbackScore": 35633,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -15939,7 +15711,7 @@
           "condition": "New",
           "seller": "pinkhillsouth",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 800,
+          "sellerFeedbackScore": 770,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -15957,7 +15729,7 @@
           "condition": "Used",
           "seller": "sabeau8710",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 126,
+          "sellerFeedbackScore": 124,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -16045,7 +15817,7 @@
           "condition": "Brand New",
           "seller": "je8054314",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 12,
+          "sellerFeedbackScore": 11,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -16117,7 +15889,7 @@
           "condition": "New",
           "seller": "eadbmw",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 543,
+          "sellerFeedbackScore": 548,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -16134,7 +15906,7 @@
           "condition": "Used",
           "seller": "justjoel",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 841,
+          "sellerFeedbackScore": 856,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -16170,7 +15942,7 @@
           "condition": "New",
           "seller": "blacktiecollectibles",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 3630,
+          "sellerFeedbackScore": 3632,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -16205,7 +15977,7 @@
           "condition": "New",
           "seller": "daysifl",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1709,
+          "sellerFeedbackScore": 1705,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -16222,7 +15994,7 @@
           "condition": "New",
           "seller": "joeljesol0",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 50,
+          "sellerFeedbackScore": 49,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -16239,7 +16011,7 @@
           "condition": "Used",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -16256,7 +16028,7 @@
           "condition": "Used",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -16273,7 +16045,7 @@
           "condition": "Used",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -16361,7 +16133,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -16432,7 +16204,7 @@
           "condition": "New",
           "seller": "vicdoomyt",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 62,
+          "sellerFeedbackScore": 64,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -16450,7 +16222,7 @@
           "condition": "Used",
           "seller": "nerdislandcollectibles",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 302,
+          "sellerFeedbackScore": 303,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -16537,7 +16309,7 @@
           "condition": "Used",
           "seller": "blowoutsprts",
           "sellerFeedbackPct": "99.5",
-          "sellerFeedbackScore": 2253,
+          "sellerFeedbackScore": 2279,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -16555,7 +16327,7 @@
           "condition": "New",
           "seller": "xnjgirl1",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1588,
+          "sellerFeedbackScore": 1589,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -16598,23 +16370,6 @@
           ],
           "shippingCost": null,
           "shippingCurrency": null
-        },
-        {
-          "id": "v1|236960269622|0",
-          "title": "SDCC 2026 Exclusive Jurassic World Hammond Collection Velociraptor.",
-          "price": 65.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/236960269622?_skw=Mattel+Hammond+Collection+dinosaur&hash=item372beec536:g:E0sAAeSwLuxqY23E",
-          "image": "https://i.ebayimg.com/images/g/E0sAAeSwLuxqY23E/s-l225.jpg",
-          "condition": "New",
-          "seller": "jared1",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 298,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
         },
         {
           "id": "v1|127961230931|0",
@@ -16695,8 +16450,8 @@
           "image": "https://i.ebayimg.com/images/g/tWMAAeSwJUpq-9V8/s-l225.jpg",
           "condition": "New",
           "seller": "buriedfinds",
-          "sellerFeedbackPct": "98.8",
-          "sellerFeedbackScore": 169,
+          "sellerFeedbackPct": "98.9",
+          "sellerFeedbackScore": 170,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -16720,6 +16475,23 @@
           ],
           "shippingCost": null,
           "shippingCurrency": null
+        },
+        {
+          "id": "v1|307344551696|0",
+          "title": "Mattel Jurassic World Hammond Collection Velociraptor Tiger Figure for Kids",
+          "price": 73.97,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/307344551696?_skw=Hammond+Collection+Jurassic+Park&hash=item478f29af10:g:~T4AAeSwdkRrJ6Io",
+          "image": "https://i.ebayimg.com/images/g/~T4AAeSwdkRrJ6Io/s-l225.jpg",
+          "condition": "New",
+          "seller": "yama-9582",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 664,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 47.0,
+          "shippingCurrency": "USD"
         },
         {
           "id": "v1|206739465458|0",
@@ -16774,23 +16546,6 @@
           "shippingCurrency": null
         },
         {
-          "id": "v1|318627998973|0",
-          "title": "VELOCIRAPTOR JURASSIC PARK WORLD HAMMOND COLLECTION 2026 SDCC MATTEL PREORDER ✅",
-          "price": 79.99,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/318627998973?_skw=Mattel+Hammond+Collection+dinosaur&hash=item4a2fb56cfd:g:DrQAAeSw-ABqYvEm",
-          "image": "https://i.ebayimg.com/images/g/DrQAAeSw-ABqYvEm/s-l225.jpg",
-          "condition": "New",
-          "seller": "alvelazque-1",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 822,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
-        },
-        {
           "id": "v1|880214172770|0",
           "title": "Jurassic World Hammond Collection Velociraptor Action Figure",
           "price": 80.0,
@@ -16800,7 +16555,7 @@
           "condition": "New",
           "seller": "junebeegem22",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 571,
+          "sellerFeedbackScore": 569,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -16809,8 +16564,8 @@
         }
       ],
       "minPrice30d": 17.49,
-      "avgPrice30dNovo": 52.58322843752315,
-      "avgPrice30dUsado": 48.10574850340664
+      "avgPrice30dNovo": 52.61317982021717,
+      "avgPrice30dUsado": 48.12240102441504
     },
     {
       "name": "Ray Arnold",
@@ -16825,7 +16580,7 @@
           "condition": "New",
           "seller": "luckycow101",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 337,
+          "sellerFeedbackScore": 344,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -16980,7 +16735,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 81,
+          "sellerFeedbackScore": 85,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -16997,8 +16752,8 @@
           "image": "https://i.ebayimg.com/images/g/2-4AAOSwWwdhcHvF/s-l225.jpg",
           "condition": "New",
           "seller": "jim9760jim",
-          "sellerFeedbackPct": "99.7",
-          "sellerFeedbackScore": 14818,
+          "sellerFeedbackPct": "99.6",
+          "sellerFeedbackScore": 14790,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -17196,7 +16951,7 @@
           "condition": "New",
           "seller": "protoyboy",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 6807,
+          "sellerFeedbackScore": 6808,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -17213,7 +16968,7 @@
           "condition": "New",
           "seller": "magicdishwasher",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1534,
+          "sellerFeedbackScore": 1575,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -17352,7 +17107,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -17388,7 +17143,7 @@
           "condition": "Used",
           "seller": "toyfederationshop",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9173,
+          "sellerFeedbackScore": 9295,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -17448,7 +17203,7 @@
           "condition": "New",
           "seller": "dinodolls",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 296,
+          "sellerFeedbackScore": 287,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -17533,8 +17288,8 @@
           "image": "https://i.ebayimg.com/images/g/DfsAAeSwDK9qo9J-/s-l225.jpg",
           "condition": "New",
           "seller": "kreali71",
-          "sellerFeedbackPct": "93.3",
-          "sellerFeedbackScore": 26,
+          "sellerFeedbackPct": "93.5",
+          "sellerFeedbackScore": 27,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -17569,7 +17324,7 @@
           "condition": "New",
           "seller": "bulld-39",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 174,
+          "sellerFeedbackScore": 177,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -17603,7 +17358,7 @@
           "condition": "New",
           "seller": "billyboogie",
           "sellerFeedbackPct": "99.6",
-          "sellerFeedbackScore": 251,
+          "sellerFeedbackScore": 255,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -17673,7 +17428,7 @@
           "condition": "New",
           "seller": "topper939",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 6859,
+          "sellerFeedbackScore": 6862,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -17691,7 +17446,7 @@
           "condition": "New",
           "seller": "jmyers816",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 494,
+          "sellerFeedbackScore": 495,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -17830,7 +17585,7 @@
           "condition": "New",
           "seller": "lushsales",
           "sellerFeedbackPct": "99.3",
-          "sellerFeedbackScore": 781,
+          "sellerFeedbackScore": 782,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -17901,7 +17656,7 @@
           "condition": "New",
           "seller": "psnwbrdone",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 407,
+          "sellerFeedbackScore": 405,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -17918,7 +17673,7 @@
           "condition": "New",
           "seller": "elitetoybox",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 15635,
+          "sellerFeedbackScore": 15740,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -17936,7 +17691,7 @@
           "condition": "New",
           "seller": "rodbrotherscollectiblez",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 178,
+          "sellerFeedbackScore": 186,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -18076,7 +17831,7 @@
           "condition": "New",
           "seller": "zqueste",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 707,
+          "sellerFeedbackScore": 713,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -18145,7 +17900,7 @@
           "condition": "New",
           "seller": "lsh-worldwide-toys",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 5002,
+          "sellerFeedbackScore": 5004,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -18179,7 +17934,7 @@
           "condition": "New",
           "seller": "mk.sofastsogood.2025",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 27,
+          "sellerFeedbackScore": 28,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -18196,7 +17951,7 @@
           "condition": "New",
           "seller": "mytix",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 6548,
+          "sellerFeedbackScore": 6562,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -18214,7 +17969,7 @@
           "condition": "New",
           "seller": "tum4uefhk",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 274,
+          "sellerFeedbackScore": 300,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -18390,6 +18145,24 @@
           "shippingCurrency": "USD"
         },
         {
+          "id": "v1|327505038974|0",
+          "title": "Mattel Jurassic World Hammond Collection Scutosaurus JDJ08 Brand New Sealed",
+          "price": 24.0,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/327505038974?_skw=Mattel+Hammond+Collection+dinosaur&hash=item4c40d24e7e:g:ocsAAeSwNWprHW~L",
+          "image": "https://i.ebayimg.com/images/g/ocsAAeSwNWprHW~L/s-l225.jpg",
+          "condition": "New",
+          "seller": "strattoncardz",
+          "sellerFeedbackPct": "99.9",
+          "sellerFeedbackScore": 7070,
+          "buyingOptions": [
+            "FIXED_PRICE",
+            "BEST_OFFER"
+          ],
+          "shippingCost": null,
+          "shippingCurrency": null
+        },
+        {
           "id": "v1|227591485970|0",
           "title": "Jurassic World Hammond Collection Scutosaurus ",
           "price": 25.0,
@@ -18422,24 +18195,6 @@
           ],
           "shippingCost": 4.99,
           "shippingCurrency": "USD"
-        },
-        {
-          "id": "v1|327505038974|0",
-          "title": "Mattel Jurassic World Hammond Collection Scutosaurus JDJ08 Brand New Sealed",
-          "price": 30.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/327505038974?_skw=Mattel+Hammond+Collection+dinosaur&hash=item4c40d24e7e:g:ocsAAeSwNWprHW~L",
-          "image": "https://i.ebayimg.com/images/g/ocsAAeSwNWprHW~L/s-l225.jpg",
-          "condition": "New",
-          "seller": "strattoncardz",
-          "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 7070,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
         },
         {
           "id": "v1|137846813659|0",
@@ -18487,7 +18242,7 @@
           "condition": "New",
           "seller": "lemony_gem_toys",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 28475,
+          "sellerFeedbackScore": 28478,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -18557,7 +18312,7 @@
           "condition": "New",
           "seller": "mundieunlimited",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1321,
+          "sellerFeedbackScore": 1288,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -18609,17 +18364,51 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
           ],
           "shippingCost": 6.41,
           "shippingCurrency": "USD"
+        },
+        {
+          "id": "v1|307344551459|0",
+          "title": "Mattel Jurassic World (JURASSIC WORLD) Hammond Collection Scutosaurus Children's",
+          "price": 56.19,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/307344551459?_skw=Mattel+Hammond+Collection+dinosaur&hash=item478f29ae23:g:6aEAAeSw8bNrJ6H2",
+          "image": "https://i.ebayimg.com/images/g/6aEAAeSw8bNrJ6H2/s-l225.jpg",
+          "condition": "New",
+          "seller": "yama-9582",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 664,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 22.0,
+          "shippingCurrency": "USD"
+        },
+        {
+          "id": "v1|267765523726|0",
+          "title": "Mattel Jurassic World Hammond Collection Scutosaurus Dinosaur Figure JDJ08",
+          "price": 59.44,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/267765523726?_skw=Mattel+Hammond+Collection+dinosaur&hash=item3e5811a50e:g:q38AAeSwKVxqi4nB",
+          "image": "https://i.ebayimg.com/images/g/q38AAeSwKVxqi4nB/s-l225.jpg",
+          "condition": "New",
+          "seller": "buyjapon",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 209,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 20.0,
+          "shippingCurrency": "USD"
         }
       ],
       "minPrice30d": 14.99,
-      "avgPrice30dNovo": 41.36151805555556,
+      "avgPrice30dNovo": 41.69956805555556,
       "avgPrice30dUsado": 31.904575
     },
     {
@@ -18671,7 +18460,7 @@
           "condition": "Used",
           "seller": "ctv_distribution",
           "sellerFeedbackPct": "99.5",
-          "sellerFeedbackScore": 2919,
+          "sellerFeedbackScore": 2920,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -18689,7 +18478,7 @@
           "condition": "New",
           "seller": "collectorattic",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 796,
+          "sellerFeedbackScore": 797,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -18775,7 +18564,7 @@
           "condition": "Used",
           "seller": "heroes-zeroes",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 39154,
+          "sellerFeedbackScore": 39155,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -18844,7 +18633,7 @@
           "condition": "New",
           "seller": "lushsales",
           "sellerFeedbackPct": "99.3",
-          "sellerFeedbackScore": 781,
+          "sellerFeedbackScore": 782,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -18930,7 +18719,7 @@
           "condition": "New",
           "seller": "cubs219",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1282,
+          "sellerFeedbackScore": 1284,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -19035,7 +18824,7 @@
           "condition": "New",
           "seller": "kkelly78",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2368,
+          "sellerFeedbackScore": 2369,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -19174,7 +18963,7 @@
           "condition": "New",
           "seller": "thesupremedream",
           "sellerFeedbackPct": "99.5",
-          "sellerFeedbackScore": 857,
+          "sellerFeedbackScore": 874,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -19278,7 +19067,7 @@
           "condition": "New",
           "seller": "echobasetradingco",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 4311,
+          "sellerFeedbackScore": 4314,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -19313,7 +19102,7 @@
           "condition": "New",
           "seller": "gt4u_galleryoftreasures4u",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 6483,
+          "sellerFeedbackScore": 6484,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -19348,7 +19137,7 @@
           "condition": "New",
           "seller": "rarewaves-usa",
           "sellerFeedbackPct": "99.6",
-          "sellerFeedbackScore": 705009,
+          "sellerFeedbackScore": 705033,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -19418,7 +19207,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -19436,7 +19225,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -19488,7 +19277,7 @@
           "condition": "New",
           "seller": "unkiescollectables",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3800,
+          "sellerFeedbackScore": 3803,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -19514,24 +19303,6 @@
           "seller": "prd2711",
           "sellerFeedbackPct": "100.0",
           "sellerFeedbackScore": 21,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
-          "id": "v1|137810432932|0",
-          "title": "Jurassic World Rebirth Hammond Collection Tail Thrasher Spinosaurus",
-          "price": 55.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/137810432932?_skw=Jurassic+World+Hammond+Collection&hash=item20162453a4:g:sQ0AAeSw9n9qzDKZ",
-          "image": "https://i.ebayimg.com/images/g/sQ0AAeSw9n9qzDKZ/s-l225.jpg",
-          "condition": "Used",
-          "seller": "nancysk88",
-          "sellerFeedbackPct": "99.7",
-          "sellerFeedbackScore": 585,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -19585,7 +19356,7 @@
           "condition": "Used",
           "seller": "toyfederationshop",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9173,
+          "sellerFeedbackScore": 9295,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -19742,7 +19513,7 @@
           "condition": "New",
           "seller": "theroyalalbatross",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2815,
+          "sellerFeedbackScore": 2816,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -19764,6 +19535,23 @@
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
+          ],
+          "shippingCost": 0.0,
+          "shippingCurrency": "USD"
+        },
+        {
+          "id": "v1|407445226690|0",
+          "title": "Hammond Collection Spinosaurus - Jurassic Park III Brand New SEALED World Mattel",
+          "price": 154.96,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/407445226690?_skw=Hammond+Collection+Jurassic+Park&hash=item5edda0c4c2:g:ZbMAAeSwM4lrJ20M",
+          "image": "https://i.ebayimg.com/images/g/ZbMAAeSwM4lrJ20M/s-l225.jpg",
+          "condition": "New",
+          "seller": "mundieunlimited",
+          "sellerFeedbackPct": "99.8",
+          "sellerFeedbackScore": 1288,
+          "buyingOptions": [
+            "FIXED_PRICE"
           ],
           "shippingCost": 0.0,
           "shippingCurrency": "USD"
@@ -19821,23 +19609,6 @@
           "shippingCurrency": null
         },
         {
-          "id": "v1|407445226690|0",
-          "title": "Hammond Collection Spinosaurus - Jurassic Park III Brand New SEALED World Mattel",
-          "price": 159.96,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/407445226690?_skw=Hammond+Collection+Jurassic+Park&hash=item5edda0c4c2:g:ZbMAAeSwM4lrJ20M",
-          "image": "https://i.ebayimg.com/images/g/ZbMAAeSwM4lrJ20M/s-l225.jpg",
-          "condition": "New",
-          "seller": "mundieunlimited",
-          "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1321,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
-        },
-        {
           "id": "v1|801062779902|0",
           "title": "NEW IN BOX! Jurassic World Hammond Collection Spinosaurus  Action Figure Mattel",
           "price": 160.0,
@@ -19847,7 +19618,7 @@
           "condition": "New",
           "seller": "sabeau8710",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 126,
+          "sellerFeedbackScore": 124,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -19863,9 +19634,9 @@
           "url": "https://www.ebay.com/itm/407408542309?_skw=Mattel+Hammond+Collection+dinosaur&hash=item5edb710265:g:yRUAAeSwzbdrEbJK",
           "image": "https://i.ebayimg.com/images/g/yRUAAeSwzbdrEbJK/s-l225.jpg",
           "condition": "New",
-          "seller": "geraldtorres1980",
+          "seller": "prequel2e17",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 16,
+          "sellerFeedbackScore": 15,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -20115,7 +19886,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -20133,7 +19904,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -20151,7 +19922,7 @@
           "condition": "New",
           "seller": "dinoplanet",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9374,
+          "sellerFeedbackScore": 9375,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -20293,7 +20064,7 @@
           "condition": "New",
           "seller": "kkelly78",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 2368,
+          "sellerFeedbackScore": 2369,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -20372,8 +20143,8 @@
         }
       ],
       "minPrice30d": 15.0,
-      "avgPrice30dNovo": 189.77785722291057,
-      "avgPrice30dUsado": 138.29771919191919
+      "avgPrice30dNovo": 189.77144696650032,
+      "avgPrice30dUsado": 138.71157474747474
     },
     {
       "name": "Stegosaurus",
@@ -20429,6 +20200,24 @@
           ],
           "shippingCost": 0.0,
           "shippingCurrency": "USD"
+        },
+        {
+          "id": "v1|327506552759|0",
+          "title": "Jurassic World Hammond Collection Stegosaurus The Lost World Mattel JCH08 NEW",
+          "price": 39.2,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/327506552759?_skw=Mattel+Hammond+Collection+dinosaur&hash=item4c40e967b7:g:RpgAAeSwq-lrHruv",
+          "image": "https://i.ebayimg.com/images/g/RpgAAeSwq-lrHruv/s-l225.jpg",
+          "condition": "New",
+          "seller": "strattoncardz",
+          "sellerFeedbackPct": "99.9",
+          "sellerFeedbackScore": 7070,
+          "buyingOptions": [
+            "FIXED_PRICE",
+            "BEST_OFFER"
+          ],
+          "shippingCost": null,
+          "shippingCurrency": null
         },
         {
           "id": "v1|227011020516|0",
@@ -20512,24 +20301,6 @@
           "seller": "katzerbylt",
           "sellerFeedbackPct": "97.0",
           "sellerFeedbackScore": 46,
-          "buyingOptions": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "shippingCost": null,
-          "shippingCurrency": null
-        },
-        {
-          "id": "v1|327506552759|0",
-          "title": "Jurassic World Hammond Collection Stegosaurus The Lost World Mattel JCH08 NEW",
-          "price": 49.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/327506552759?_skw=Mattel+Hammond+Collection+dinosaur&hash=item4c40e967b7:g:RpgAAeSwq-lrHruv",
-          "image": "https://i.ebayimg.com/images/g/RpgAAeSwq-lrHruv/s-l225.jpg",
-          "condition": "New",
-          "seller": "strattoncardz",
-          "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 7070,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -20652,7 +20423,7 @@
           "condition": "New",
           "seller": "cojak-collectables",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 202,
+          "sellerFeedbackScore": 209,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -20705,7 +20476,7 @@
           "condition": "New",
           "seller": "lsh-worldwide-toys",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 5002,
+          "sellerFeedbackScore": 5004,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -20722,7 +20493,7 @@
           "condition": "New",
           "seller": "wiigotit",
           "sellerFeedbackPct": "99.6",
-          "sellerFeedbackScore": 32392,
+          "sellerFeedbackScore": 32393,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -20897,7 +20668,7 @@
           "condition": "New",
           "seller": "thefunkydonkey",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1098,
+          "sellerFeedbackScore": 1099,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -20915,7 +20686,7 @@
           "condition": "New",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -20949,7 +20720,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -20967,7 +20738,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -21045,6 +20816,23 @@
           "shippingCurrency": "USD"
         },
         {
+          "id": "v1|307344549065|0",
+          "title": "Mattel Jurassic World Hammond Collection Stegosaurus Figure for Kids Moving",
+          "price": 75.11,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/307344549065?_skw=Hammond+Collection+Jurassic+Park&hash=item478f29a4c9:g:8WYAAeSwFWxrJ6GO",
+          "image": "https://i.ebayimg.com/images/g/8WYAAeSwFWxrJ6GO/s-l225.jpg",
+          "condition": "New",
+          "seller": "yama-9582",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 664,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 47.0,
+          "shippingCurrency": "USD"
+        },
+        {
           "id": "v1|358025279229|0",
           "title": "Hammond Collection Stegosaurus (NEW, True FX, Boxed)",
           "price": 80.0,
@@ -21089,7 +20877,7 @@
           "condition": "New",
           "seller": "blacktiecollectibles",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 3630,
+          "sellerFeedbackScore": 3632,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -21134,7 +20922,7 @@
         }
       ],
       "minPrice30d": 14.99,
-      "avgPrice30dNovo": 61.89093550875672,
+      "avgPrice30dNovo": 61.96277864601162,
       "avgPrice30dUsado": 55.82636060606061
     },
     {
@@ -21150,7 +20938,7 @@
           "condition": "Used",
           "seller": "pyroitalia",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 270,
+          "sellerFeedbackScore": 266,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -21237,7 +21025,7 @@
           "condition": "New",
           "seller": "nt_collector",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 7484,
+          "sellerFeedbackScore": 7579,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -21272,7 +21060,7 @@
           "condition": "New",
           "seller": "bartertowncollectibles66",
           "sellerFeedbackPct": "99.7",
-          "sellerFeedbackScore": 10468,
+          "sellerFeedbackScore": 10469,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -21404,7 +21192,7 @@
           "condition": "New",
           "seller": "mindykeeler7",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 8694,
+          "sellerFeedbackScore": 8696,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -21492,7 +21280,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -21551,10 +21339,44 @@
           ],
           "shippingCost": 0.0,
           "shippingCurrency": "USD"
+        },
+        {
+          "id": "v1|407174678922|0",
+          "title": "Mattel Jurassic World Hammond Collection Stygimoloch Dinosaur Figure",
+          "price": 61.11,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/407174678922?_skw=Mattel+Hammond+Collection+dinosaur&hash=item5ecd80898a:g:VskAAeSwvW9qkJRo",
+          "image": "https://i.ebayimg.com/images/g/VskAAeSwvW9qkJRo/s-l225.jpg",
+          "condition": "New",
+          "seller": "bringercorp_8351",
+          "sellerFeedbackPct": "96.6",
+          "sellerFeedbackScore": 227,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 0.0,
+          "shippingCurrency": "USD"
+        },
+        {
+          "id": "v1|307344548427|0",
+          "title": "Mattel Jurassic World Hammond Collection Stygimoloch Figure for Kids Moving",
+          "price": 63.67,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/307344548427?_skw=Mattel+Hammond+Collection+dinosaur&hash=item478f29a24b:g:9NYAAeSwHetrJ6F3",
+          "image": "https://i.ebayimg.com/images/g/9NYAAeSwHetrJ6F3/s-l225.jpg",
+          "condition": "New",
+          "seller": "yama-9582",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 664,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 47.0,
+          "shippingCurrency": "USD"
         }
       ],
       "minPrice30d": 24.0,
-      "avgPrice30dNovo": 47.074728534973374,
+      "avgPrice30dNovo": 47.34415930420414,
       "avgPrice30dUsado": 32.03816666666667
     },
     {
@@ -21640,7 +21462,7 @@
           "condition": "Used",
           "seller": "toyfederationshop",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9173,
+          "sellerFeedbackScore": 9295,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -21692,7 +21514,7 @@
           "condition": "Used",
           "seller": "knightfigs",
           "sellerFeedbackPct": "99.2",
-          "sellerFeedbackScore": 117,
+          "sellerFeedbackScore": 118,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -21746,7 +21568,7 @@
           "condition": "Used",
           "seller": "take1016",
           "sellerFeedbackPct": "99.4",
-          "sellerFeedbackScore": 5648,
+          "sellerFeedbackScore": 5649,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -21799,11 +21621,28 @@
           "condition": "Used",
           "seller": "momotairyou",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 330,
+          "sellerFeedbackScore": 323,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
           "shippingCost": 30.0,
+          "shippingCurrency": "USD"
+        },
+        {
+          "id": "v1|227649971379|0",
+          "title": "Mattel Jurassic Park Hammond Collection Tyrannosaurus Rex (T-Rex) Figure",
+          "price": 349.0,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/227649971379?_skw=Mattel+Hammond+Collection+dinosaur&hash=item3500fee4b3:g:hbwAAeSwwFBrFdWO",
+          "image": "https://i.ebayimg.com/images/g/hbwAAeSwwFBrFdWO/s-l225.jpg",
+          "condition": "New",
+          "seller": "mikesany.n.evry",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 96,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 0.0,
           "shippingCurrency": "USD"
         },
         {
@@ -21945,23 +21784,6 @@
           "shippingCurrency": "USD"
         },
         {
-          "id": "v1|227649971379|0",
-          "title": "Mattel Jurassic Park Hammond Collection Tyrannosaurus Rex (T-Rex) Figure",
-          "price": 399.0,
-          "currency": "USD",
-          "url": "https://www.ebay.com/itm/227649971379?_skw=Mattel+Hammond+Collection+dinosaur&hash=item3500fee4b3:g:hbwAAeSwwFBrFdWO",
-          "image": "https://i.ebayimg.com/images/g/hbwAAeSwwFBrFdWO/s-l225.jpg",
-          "condition": "New",
-          "seller": "mikesany.n.evry",
-          "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 96,
-          "buyingOptions": [
-            "FIXED_PRICE"
-          ],
-          "shippingCost": 0.0,
-          "shippingCurrency": "USD"
-        },
-        {
           "id": "v1|318633039905|0",
           "title": "Mattel Jurassic Park Hammond Collection T-Rex",
           "price": 399.99,
@@ -22023,7 +21845,7 @@
           "condition": "New",
           "seller": "stormtrooper_1124",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 51186,
+          "sellerFeedbackScore": 51195,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -22040,7 +21862,7 @@
           "condition": "New",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -22050,7 +21872,7 @@
         }
       ],
       "minPrice30d": 50.0,
-      "avgPrice30dNovo": 356.66147247197244,
+      "avgPrice30dNovo": 356.45313913863913,
       "avgPrice30dUsado": 254.3398220988635
     },
     {
@@ -22279,7 +22101,7 @@
           "condition": "New",
           "seller": "loveee-84",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 566,
+          "sellerFeedbackScore": 567,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -22315,7 +22137,7 @@
           "condition": "New",
           "seller": "zhengnengliang15",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 486,
+          "sellerFeedbackScore": 488,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -22333,7 +22155,7 @@
           "condition": "New",
           "seller": "baoyuna92",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 282,
+          "sellerFeedbackScore": 271,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -22387,7 +22209,7 @@
           "condition": "Used",
           "seller": "trashurechest",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3798,
+          "sellerFeedbackScore": 3799,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -22423,7 +22245,7 @@
           "condition": "New",
           "seller": "begoniav43",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9,
+          "sellerFeedbackScore": 7,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -22458,7 +22280,7 @@
           "condition": "New",
           "seller": "inhabitant_of_cybertron",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 411,
+          "sellerFeedbackScore": 417,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -22519,7 +22341,7 @@
           "condition": "New",
           "seller": "gotuo7",
           "sellerFeedbackPct": "99.0",
-          "sellerFeedbackScore": 8000,
+          "sellerFeedbackScore": 8001,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -22536,7 +22358,7 @@
           "condition": "New",
           "seller": "t09028_93",
           "sellerFeedbackPct": "99.2",
-          "sellerFeedbackScore": 5822,
+          "sellerFeedbackScore": 5823,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -22570,7 +22392,7 @@
           "condition": "New",
           "seller": "ruu_japan",
           "sellerFeedbackPct": "99.4",
-          "sellerFeedbackScore": 35632,
+          "sellerFeedbackScore": 35633,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -22604,7 +22426,7 @@
           "condition": "New",
           "seller": "nescollectivellc",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 7466,
+          "sellerFeedbackScore": 7467,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -22745,7 +22567,7 @@
           "condition": "Used",
           "seller": "akgs-02",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 189,
+          "sellerFeedbackScore": 187,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -22833,7 +22655,7 @@
           "condition": "Used",
           "seller": "trashurechest",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3798,
+          "sellerFeedbackScore": 3799,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -22851,7 +22673,7 @@
           "condition": "Used",
           "seller": "toyfederationshop",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9173,
+          "sellerFeedbackScore": 9295,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -22868,7 +22690,7 @@
           "condition": "Used",
           "seller": "toyfederationshop",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 9173,
+          "sellerFeedbackScore": 9295,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -22921,7 +22743,7 @@
           "condition": "Used",
           "seller": "magicdishwasher",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1534,
+          "sellerFeedbackScore": 1575,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -22938,7 +22760,7 @@
           "condition": "Used",
           "seller": "trashurechest",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 3798,
+          "sellerFeedbackScore": 3799,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -23051,7 +22873,7 @@
           "condition": "New",
           "seller": "ban_die",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1150,
+          "sellerFeedbackScore": 1151,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -23105,7 +22927,7 @@
           "condition": "New",
           "seller": "lotsoftoys.813",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 69352,
+          "sellerFeedbackScore": 69364,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -23140,7 +22962,7 @@
           "condition": "New",
           "seller": "alphasparktoys",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 548,
+          "sellerFeedbackScore": 549,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -23247,7 +23069,7 @@
           "condition": "New",
           "seller": "lsh-worldwide-toys",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 5002,
+          "sellerFeedbackScore": 5004,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -23264,7 +23086,7 @@
           "condition": "New",
           "seller": "gt4u_galleryoftreasures4u",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 6483,
+          "sellerFeedbackScore": 6484,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -23281,7 +23103,7 @@
           "condition": "New",
           "seller": "mundieunlimited",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1321,
+          "sellerFeedbackScore": 1288,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -23418,7 +23240,7 @@
           "condition": "New",
           "seller": "joec_929719",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 14,
+          "sellerFeedbackScore": 18,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -23453,7 +23275,7 @@
           "condition": "New",
           "seller": "nescollectivellc",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 7466,
+          "sellerFeedbackScore": 7467,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -23470,7 +23292,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -23488,7 +23310,7 @@
           "condition": "New",
           "seller": "acs7-6259",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 85,
+          "sellerFeedbackScore": 81,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -23568,7 +23390,7 @@
           "condition": "New",
           "seller": "mundieunlimited",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1321,
+          "sellerFeedbackScore": 1288,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -23834,7 +23656,7 @@
           "condition": "New",
           "seller": "cardcollector6311",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 9674,
+          "sellerFeedbackScore": 9583,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -23922,7 +23744,7 @@
           "condition": "New",
           "seller": "onsitetoys",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 17855,
+          "sellerFeedbackScore": 17856,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -24009,7 +23831,7 @@
           "condition": "New",
           "seller": "axxess123",
           "sellerFeedbackPct": "99.7",
-          "sellerFeedbackScore": 8913,
+          "sellerFeedbackScore": 8844,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -24026,7 +23848,7 @@
           "condition": "New",
           "seller": "jrstoysandcollectibles",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1715,
+          "sellerFeedbackScore": 1718,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -24043,7 +23865,7 @@
           "condition": "New",
           "seller": "ltbammers",
           "sellerFeedbackPct": "99.0",
-          "sellerFeedbackScore": 8073,
+          "sellerFeedbackScore": 8074,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -24061,7 +23883,7 @@
           "condition": "New",
           "seller": "vendere_superfluum",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 66,
+          "sellerFeedbackScore": 63,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -24166,7 +23988,7 @@
           "condition": "New",
           "seller": "miguelstoys85",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 888,
+          "sellerFeedbackScore": 880,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -24201,7 +24023,7 @@
           "condition": "New",
           "seller": "trinketsortreasures",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 106,
+          "sellerFeedbackScore": 104,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -24254,7 +24076,7 @@
           "condition": "New",
           "seller": "ban_die",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1150,
+          "sellerFeedbackScore": 1151,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -24325,7 +24147,7 @@
           "condition": "New",
           "seller": "shanzh_70",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 484,
+          "sellerFeedbackScore": 477,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -24343,7 +24165,7 @@
           "condition": "New",
           "seller": "kdmlvr",
           "sellerFeedbackPct": "99.6",
-          "sellerFeedbackScore": 5061,
+          "sellerFeedbackScore": 5044,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -24447,7 +24269,7 @@
           "condition": "New",
           "seller": "dealsbydesign",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 5518,
+          "sellerFeedbackScore": 5519,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -24464,7 +24286,7 @@
           "condition": "New",
           "seller": "jonache_59",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 467,
+          "sellerFeedbackScore": 469,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -24526,6 +24348,23 @@
           "shippingCurrency": null
         },
         {
+          "id": "v1|206779340317|0",
+          "title": "Mattel Jurassic World Hammond Collection Deluxe 93 Jeep Wrangler Vehicle JPC59",
+          "price": 76.62,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/206779340317?_skw=Hammond+Collection+Jurassic+Park&hash=item302502561d:g:xV4AAeSwMNtrJofA",
+          "image": "https://i.ebayimg.com/images/g/xV4AAeSwMNtrJofA/s-l225.jpg",
+          "condition": "New",
+          "seller": "sharpstoyemporium",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 6173,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": null,
+          "shippingCurrency": null
+        },
+        {
           "id": "v1|287780174340|0",
           "title": "Jurassic World '93 Jeep Wrangler 1:18 Scale Deluxe Hammond Collection",
           "price": 76.62,
@@ -24552,7 +24391,7 @@
           "condition": "Used",
           "seller": "ozonetoyscom",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 56636,
+          "sellerFeedbackScore": 56637,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -24638,7 +24477,7 @@
           "condition": "New",
           "seller": "take1016",
           "sellerFeedbackPct": "99.4",
-          "sellerFeedbackScore": 5648,
+          "sellerFeedbackScore": 5649,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -24679,6 +24518,23 @@
           ],
           "shippingCost": null,
           "shippingCurrency": null
+        },
+        {
+          "id": "v1|307344547905|0",
+          "title": "Mattel Jurassic World Hammond Collection Scorpio Rex Action Figure Approx. 43cm",
+          "price": 89.27,
+          "currency": "USD",
+          "url": "https://www.ebay.com/itm/307344547905?_skw=Mattel+Hammond+Collection+dinosaur&hash=item478f29a041:g:7GwAAeSwqqxrJ6E~",
+          "image": "https://i.ebayimg.com/images/g/7GwAAeSwqqxrJ6E~/s-l225.jpg",
+          "condition": "New",
+          "seller": "yama-9582",
+          "sellerFeedbackPct": "100.0",
+          "sellerFeedbackScore": 664,
+          "buyingOptions": [
+            "FIXED_PRICE"
+          ],
+          "shippingCost": 47.0,
+          "shippingCurrency": "USD"
         },
         {
           "id": "v1|407415396935|0",
@@ -24725,7 +24581,7 @@
           "condition": "New",
           "seller": "lukforse_0",
           "sellerFeedbackPct": "99.1",
-          "sellerFeedbackScore": 4772,
+          "sellerFeedbackScore": 4696,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -24743,7 +24599,7 @@
           "condition": "Used",
           "seller": "tcarmody123",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 4675,
+          "sellerFeedbackScore": 4610,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -24761,7 +24617,7 @@
           "condition": "New",
           "seller": "hexagoods29",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 103,
+          "sellerFeedbackScore": 104,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -24813,7 +24669,7 @@
           "condition": "New",
           "seller": "tiasnj",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 469,
+          "sellerFeedbackScore": 470,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -24895,7 +24751,7 @@
         }
       ],
       "minPrice30d": 8.99,
-      "avgPrice30dNovo": 63.53753973747774,
+      "avgPrice30dNovo": 63.60909147699603,
       "avgPrice30dUsado": 51.07951212121212
     },
     {
@@ -25000,7 +24856,7 @@
           "condition": "New",
           "seller": "collectorattic",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 796,
+          "sellerFeedbackScore": 797,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -25052,8 +24908,8 @@
           "image": "https://i.ebayimg.com/images/g/vnQAAeSwe~pqzyIo/s-l225.jpg",
           "condition": "New",
           "seller": "compugamesqw-us",
-          "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 7262,
+          "sellerFeedbackPct": "99.9",
+          "sellerFeedbackScore": 7327,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -25088,7 +24944,7 @@
           "condition": "Used",
           "seller": "collector_of_all",
           "sellerFeedbackPct": "99.8",
-          "sellerFeedbackScore": 1419,
+          "sellerFeedbackScore": 1451,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -25140,7 +24996,7 @@
           "condition": "New",
           "seller": "bngdist",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 25187,
+          "sellerFeedbackScore": 25188,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -25157,7 +25013,7 @@
           "condition": "New",
           "seller": "bngdist",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 25187,
+          "sellerFeedbackScore": 25188,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -25262,7 +25118,7 @@
           "condition": "Used",
           "seller": "frost911",
           "sellerFeedbackPct": "99.9",
-          "sellerFeedbackScore": 2224,
+          "sellerFeedbackScore": 2225,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -25493,7 +25349,7 @@
           "condition": "New",
           "seller": "dark-wing-robin",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1659,
+          "sellerFeedbackScore": 1660,
           "buyingOptions": [
             "FIXED_PRICE",
             "AUCTION"
@@ -25503,7 +25359,7 @@
         },
         {
           "id": "v1|860248901250|0",
-          "title": "Mattel Hammond Collection Giganotosaurus broken tail used.",
+          "title": "Mattel Jurassic World Hammond Collection Giganotosaurus Dinosaur Figure Boxed",
           "price": 98.99,
           "currency": "USD",
           "url": "https://www.ebay.com/itm/860248901250?_skw=Mattel+Hammond+Collection+dinosaur&hash=itemc84ad48682:g:1cgAAeSw96trJ2Yk",
@@ -25707,7 +25563,7 @@
           "condition": "New",
           "seller": "mandosportcards",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1229,
+          "sellerFeedbackScore": 1230,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -25876,7 +25732,7 @@
         },
         {
           "id": "v1|860248895868|0",
-          "title": "Mattel Jurassic World Hammond Collection Therizinosaurus Dinosaur Figure used.",
+          "title": "Mattel Jurassic World Hammond Collection Therizinosaurus Dinosaur Figure",
           "price": 139.99,
           "currency": "USD",
           "url": "https://www.ebay.com/itm/860248895868?_skw=Mattel+Hammond+Collection+dinosaur&hash=itemc84ad4717c:g:duYAAeSwO3VrJ2Q3",
@@ -25902,7 +25758,7 @@
           "condition": "Used",
           "seller": "collectiblesinc77",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 1171,
+          "sellerFeedbackScore": 1172,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -26009,7 +25865,7 @@
           "condition": "New",
           "seller": "minted_inks",
           "sellerFeedbackPct": "100.0",
-          "sellerFeedbackScore": 697,
+          "sellerFeedbackScore": 731,
           "buyingOptions": [
             "FIXED_PRICE"
           ],
@@ -26062,7 +25918,7 @@
           "condition": "New",
           "seller": "pickermark",
           "sellerFeedbackPct": "99.7",
-          "sellerFeedbackScore": 10063,
+          "sellerFeedbackScore": 10044,
           "buyingOptions": [
             "FIXED_PRICE",
             "BEST_OFFER"
@@ -26143,11 +25999,11 @@
           "shippingCurrency": null
         },
         {
-          "id": "v1|900167735125|0",
+          "id": "v1|900184353973|0",
           "title": "Custom Jurassic Park Hammond Collection Tyrannosaurus Rex Novel Version",
           "price": 450.0,
           "currency": "USD",
-          "url": "https://www.ebay.com/itm/900167735125?_skw=Hammond+Collection+Jurassic+Park&hash=itemd1962d9755:g:JrgAAeSwTtRrHq1I",
+          "url": "https://www.ebay.com/itm/900184353973?_skw=Hammond+Collection+Jurassic+Park&hash=itemd1972b2cb5:g:JrgAAeSwTtRrHq1I",
           "image": "https://i.ebayimg.com/images/g/JrgAAeSwTtRrHq1I/s-l225.jpg",
           "condition": "Used",
           "seller": "kickassfan1211",
