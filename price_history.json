@@ -1,16 +1,5 @@
 {
   "Allosaurus": {
-    "2026-12-02": {
-      "min": 49.95,
-      "novo": {
-        "avgLanded": 87.15622222222223,
-        "count": 45
-      },
-      "usado": {
-        "avgLanded": 79.05666666666667,
-        "count": 15
-      }
-    },
     "2026-12-03": {
       "min": 44.99,
       "novo": {
@@ -340,20 +329,20 @@
         "avgLanded": 70.03133333333334,
         "count": 15
       }
+    },
+    "2027-01-02": {
+      "min": 44.99,
+      "novo": {
+        "avgLanded": 89.55705882352942,
+        "count": 34
+      },
+      "usado": {
+        "avgLanded": 70.03133333333334,
+        "count": 15
+      }
     }
   },
   "Ankylosaurus": {
-    "2026-12-02": {
-      "min": 130.0,
-      "novo": {
-        "avgLanded": 235.0,
-        "count": 2
-      },
-      "usado": {
-        "avgLanded": 270.7733333333333,
-        "count": 9
-      }
-    },
     "2026-12-03": {
       "min": 130.0,
       "novo": {
@@ -683,16 +672,20 @@
         "avgLanded": 229.86,
         "count": 10
       }
+    },
+    "2027-01-02": {
+      "min": 115.0,
+      "novo": {
+        "avgLanded": 323.51666666666665,
+        "count": 3
+      },
+      "usado": {
+        "avgLanded": 229.86,
+        "count": 10
+      }
     }
   },
   "Archaeornithomimus": {
-    "2026-12-02": {
-      "min": 29.99,
-      "novo": {
-        "avgLanded": 39.98,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 29.99,
       "novo": {
@@ -888,20 +881,16 @@
         "avgLanded": 33.985,
         "count": 2
       }
+    },
+    "2027-01-02": {
+      "min": 27.99,
+      "novo": {
+        "avgLanded": 33.985,
+        "count": 2
+      }
     }
   },
   "Baryonyx": {
-    "2026-12-02": {
-      "min": 79.99,
-      "novo": {
-        "avgLanded": 166.39125,
-        "count": 8
-      },
-      "usado": {
-        "avgLanded": 118.834,
-        "count": 10
-      }
-    },
     "2026-12-03": {
       "min": 79.99,
       "novo": {
@@ -1207,20 +1196,20 @@
         "avgLanded": 119.16833333333334,
         "count": 6
       }
+    },
+    "2027-01-02": {
+      "min": 58.07,
+      "novo": {
+        "avgLanded": 159.73,
+        "count": 10
+      },
+      "usado": {
+        "avgLanded": 119.16833333333334,
+        "count": 6
+      }
     }
   },
   "Blue": {
-    "2026-12-02": {
-      "min": 31.99,
-      "novo": {
-        "avgLanded": 80.48727272727272,
-        "count": 11
-      },
-      "usado": {
-        "avgLanded": 49.33,
-        "count": 3
-      }
-    },
     "2026-12-03": {
       "min": 31.99,
       "novo": {
@@ -1550,20 +1539,20 @@
         "avgLanded": 44.995000000000005,
         "count": 2
       }
+    },
+    "2027-01-02": {
+      "min": 39.99,
+      "novo": {
+        "avgLanded": 81.468,
+        "count": 15
+      },
+      "usado": {
+        "avgLanded": 44.995000000000005,
+        "count": 2
+      }
     }
   },
   "Brachiosaurus": {
-    "2026-12-02": {
-      "min": 80.0,
-      "novo": {
-        "avgLanded": 485.19666666666666,
-        "count": 9
-      },
-      "usado": {
-        "avgLanded": 311.9818181818182,
-        "count": 11
-      }
-    },
     "2026-12-03": {
       "min": 80.0,
       "novo": {
@@ -1893,20 +1882,20 @@
         "avgLanded": 245.43777777777777,
         "count": 9
       }
+    },
+    "2027-01-02": {
+      "min": 80.0,
+      "novo": {
+        "avgLanded": 480.764,
+        "count": 10
+      },
+      "usado": {
+        "avgLanded": 245.43777777777777,
+        "count": 9
+      }
     }
   },
   "Buck (T-Rex Convention Crasher)": {
-    "2026-12-02": {
-      "min": 80.0,
-      "novo": {
-        "avgLanded": 402.96999999999997,
-        "count": 5
-      },
-      "usado": {
-        "avgLanded": 250.0,
-        "count": 3
-      }
-    },
     "2026-12-03": {
       "min": 80.0,
       "novo": {
@@ -2236,20 +2225,20 @@
         "avgLanded": 80.0,
         "count": 1
       }
+    },
+    "2027-01-02": {
+      "min": 80.0,
+      "novo": {
+        "avgLanded": 387.0,
+        "count": 4
+      },
+      "usado": {
+        "avgLanded": 80.0,
+        "count": 1
+      }
     }
   },
   "Carnotaurus": {
-    "2026-12-02": {
-      "min": 139.41,
-      "novo": {
-        "avgLanded": 303.66333333333336,
-        "count": 6
-      },
-      "usado": {
-        "avgLanded": 215.1325,
-        "count": 4
-      }
-    },
     "2026-12-03": {
       "min": 139.81,
       "novo": {
@@ -2579,20 +2568,20 @@
         "avgLanded": 222.8657142857143,
         "count": 7
       }
+    },
+    "2027-01-02": {
+      "min": 115.0,
+      "novo": {
+        "avgLanded": 343.99,
+        "count": 2
+      },
+      "usado": {
+        "avgLanded": 213.34333333333333,
+        "count": 6
+      }
     }
   },
   "Ceratosaurus": {
-    "2026-12-02": {
-      "min": 110.0,
-      "novo": {
-        "avgLanded": 305.495,
-        "count": 6
-      },
-      "usado": {
-        "avgLanded": 197.89125,
-        "count": 8
-      }
-    },
     "2026-12-03": {
       "min": 165.0,
       "novo": {
@@ -2914,20 +2903,20 @@
         "avgLanded": 210.55333333333334,
         "count": 6
       }
+    },
+    "2027-01-02": {
+      "min": 134.0,
+      "novo": {
+        "avgLanded": 274.99,
+        "count": 3
+      },
+      "usado": {
+        "avgLanded": 210.55333333333334,
+        "count": 6
+      }
     }
   },
   "Claire Dearing": {
-    "2026-12-02": {
-      "min": 55.0,
-      "novo": {
-        "avgLanded": 111.2975,
-        "count": 4
-      },
-      "usado": {
-        "avgLanded": 55.0,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 55.0,
       "novo": {
@@ -3173,16 +3162,16 @@
         "avgLanded": 117.42666666666666,
         "count": 3
       }
+    },
+    "2027-01-02": {
+      "min": 93.5,
+      "novo": {
+        "avgLanded": 117.42666666666666,
+        "count": 3
+      }
     }
   },
   "Comic-Style Velociraptor (SDCC)": {
-    "2026-12-02": {
-      "min": 24.99,
-      "novo": {
-        "avgLanded": 49.89066666666667,
-        "count": 105
-      }
-    },
     "2026-12-03": {
       "min": 24.99,
       "novo": {
@@ -3392,20 +3381,16 @@
         "avgLanded": 46.97883116883117,
         "count": 77
       }
+    },
+    "2027-01-02": {
+      "min": 23.94,
+      "novo": {
+        "avgLanded": 46.78025641025641,
+        "count": 78
+      }
     }
   },
   "Concavenator": {
-    "2026-12-02": {
-      "min": 30.0,
-      "novo": {
-        "avgLanded": 63.0,
-        "count": 1
-      },
-      "usado": {
-        "avgLanded": 58.04,
-        "count": 14
-      }
-    },
     "2026-12-03": {
       "min": 30.0,
       "novo": {
@@ -3735,16 +3720,20 @@
         "avgLanded": 66.82916666666667,
         "count": 12
       }
+    },
+    "2027-01-02": {
+      "min": 45.0,
+      "novo": {
+        "avgLanded": 110.82875,
+        "count": 8
+      },
+      "usado": {
+        "avgLanded": 66.82916666666667,
+        "count": 12
+      }
     }
   },
   "Corythosaurus": {
-    "2026-12-02": {
-      "min": 89.99,
-      "novo": {
-        "avgLanded": 124.99,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 89.99,
       "novo": {
@@ -3990,20 +3979,20 @@
         "avgLanded": 85.0,
         "count": 2
       }
+    },
+    "2027-01-02": {
+      "min": 85.0,
+      "novo": {
+        "avgLanded": 145.0,
+        "count": 2
+      },
+      "usado": {
+        "avgLanded": 85.0,
+        "count": 2
+      }
     }
   },
   "Delta": {
-    "2026-12-02": {
-      "min": 26.5,
-      "novo": {
-        "avgLanded": 77.99,
-        "count": 3
-      },
-      "usado": {
-        "avgLanded": 52.382222222222225,
-        "count": 9
-      }
-    },
     "2026-12-03": {
       "min": 26.5,
       "novo": {
@@ -4333,20 +4322,20 @@
         "avgLanded": 45.896,
         "count": 5
       }
+    },
+    "2027-01-02": {
+      "min": 26.5,
+      "novo": {
+        "avgLanded": 78.66625,
+        "count": 8
+      },
+      "usado": {
+        "avgLanded": 45.896,
+        "count": 5
+      }
     }
   },
   "Dennis Nedry": {
-    "2026-12-02": {
-      "min": 139.99,
-      "novo": {
-        "avgLanded": 139.99,
-        "count": 1
-      },
-      "usado": {
-        "avgLanded": 158.0,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 139.99,
       "novo": {
@@ -4616,20 +4605,16 @@
         "avgLanded": 124.48200000000001,
         "count": 5
       }
+    },
+    "2027-01-02": {
+      "min": 58.46,
+      "novo": {
+        "avgLanded": 124.48200000000001,
+        "count": 5
+      }
     }
   },
   "Dilophosaurus": {
-    "2026-12-02": {
-      "min": 14.95,
-      "novo": {
-        "avgLanded": 29.576478873239438,
-        "count": 71
-      },
-      "usado": {
-        "avgLanded": 34.095,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 14.95,
       "novo": {
@@ -4959,20 +4944,20 @@
         "avgLanded": 31.060000000000002,
         "count": 3
       }
+    },
+    "2027-01-02": {
+      "min": 15.89,
+      "novo": {
+        "avgLanded": 30.786875,
+        "count": 64
+      },
+      "usado": {
+        "avgLanded": 31.060000000000002,
+        "count": 3
+      }
     }
   },
   "Dimetrodon": {
-    "2026-12-02": {
-      "min": 74.99,
-      "novo": {
-        "avgLanded": 98.996,
-        "count": 5
-      },
-      "usado": {
-        "avgLanded": 80.0,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 74.99,
       "novo": {
@@ -5302,16 +5287,20 @@
         "avgLanded": 71.66,
         "count": 3
       }
+    },
+    "2027-01-02": {
+      "min": 59.99,
+      "novo": {
+        "avgLanded": 86.33,
+        "count": 8
+      },
+      "usado": {
+        "avgLanded": 68.7425,
+        "count": 4
+      }
     }
   },
   "Dolores (Aquilops)": {
-    "2026-12-02": {
-      "min": 109.99,
-      "novo": {
-        "avgLanded": 150.96142857142857,
-        "count": 7
-      }
-    },
     "2026-12-03": {
       "min": 109.99,
       "novo": {
@@ -5521,20 +5510,16 @@
         "avgLanded": 200.96,
         "count": 7
       }
+    },
+    "2027-01-02": {
+      "min": 155.99,
+      "novo": {
+        "avgLanded": 203.67428571428573,
+        "count": 7
+      }
     }
   },
   "Dr. Alan Grant": {
-    "2026-12-02": {
-      "min": 23.0,
-      "novo": {
-        "avgLanded": 99.9375,
-        "count": 12
-      },
-      "usado": {
-        "avgLanded": 23.0,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 23.0,
       "novo": {
@@ -5864,20 +5849,20 @@
         "avgLanded": 74.99,
         "count": 1
       }
+    },
+    "2027-01-02": {
+      "min": 65.0,
+      "novo": {
+        "avgLanded": 101.74272727272728,
+        "count": 11
+      },
+      "usado": {
+        "avgLanded": 74.99,
+        "count": 1
+      }
     }
   },
   "Dr. Ellie Sattler": {
-    "2026-12-02": {
-      "min": 17.49,
-      "novo": {
-        "avgLanded": 27.557499999999997,
-        "count": 8
-      },
-      "usado": {
-        "avgLanded": 17.49,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 17.49,
       "novo": {
@@ -6095,20 +6080,16 @@
         "avgLanded": 26.61941176470588,
         "count": 17
       }
+    },
+    "2027-01-02": {
+      "min": 16.99,
+      "novo": {
+        "avgLanded": 26.61941176470588,
+        "count": 17
+      }
     }
   },
   "Dr. Henry Wu": {
-    "2026-12-02": {
-      "min": 59.99,
-      "novo": {
-        "avgLanded": 102.49,
-        "count": 2
-      },
-      "usado": {
-        "avgLanded": 77.495,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 54.99,
       "novo": {
@@ -6430,20 +6411,20 @@
         "avgLanded": 62.489999999999995,
         "count": 2
       }
+    },
+    "2027-01-02": {
+      "min": 49.99,
+      "novo": {
+        "avgLanded": 102.49,
+        "count": 2
+      },
+      "usado": {
+        "avgLanded": 62.489999999999995,
+        "count": 2
+      }
     }
   },
   "Dr. Ian Malcolm": {
-    "2026-12-02": {
-      "min": 6.29,
-      "novo": {
-        "avgLanded": 24.855384615384615,
-        "count": 26
-      },
-      "usado": {
-        "avgLanded": 34.594,
-        "count": 5
-      }
-    },
     "2026-12-03": {
       "min": 6.29,
       "novo": {
@@ -6773,20 +6754,20 @@
         "avgLanded": 26.422857142857143,
         "count": 7
       }
+    },
+    "2027-01-02": {
+      "min": 7.99,
+      "novo": {
+        "avgLanded": 24.721249999999998,
+        "count": 24
+      },
+      "usado": {
+        "avgLanded": 26.422857142857143,
+        "count": 7
+      }
     }
   },
   "Dr. John Hammond": {
-    "2026-12-02": {
-      "min": 3.99,
-      "novo": {
-        "avgLanded": 28.509999999999998,
-        "count": 5
-      },
-      "usado": {
-        "avgLanded": 21.994666666666667,
-        "count": 15
-      }
-    },
     "2026-12-03": {
       "min": 3.99,
       "novo": {
@@ -7116,20 +7097,20 @@
         "avgLanded": 20.05625,
         "count": 16
       }
+    },
+    "2027-01-02": {
+      "min": 3.13,
+      "novo": {
+        "avgLanded": 28.066,
+        "count": 5
+      },
+      "usado": {
+        "avgLanded": 20.05625,
+        "count": 16
+      }
     }
   },
   "Dryosaurus": {
-    "2026-12-02": {
-      "min": 17.95,
-      "novo": {
-        "avgLanded": 41.297222222222224,
-        "count": 18
-      },
-      "usado": {
-        "avgLanded": 35.505,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 17.95,
       "novo": {
@@ -7459,16 +7440,20 @@
         "avgLanded": 27.826666666666668,
         "count": 3
       }
+    },
+    "2027-01-02": {
+      "min": 13.49,
+      "novo": {
+        "avgLanded": 41.82478260869565,
+        "count": 23
+      },
+      "usado": {
+        "avgLanded": 27.826666666666668,
+        "count": 3
+      }
     }
   },
   "Duncan Kincaid": {
-    "2026-12-02": {
-      "min": 29.99,
-      "novo": {
-        "avgLanded": 39.98,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 29.99,
       "novo": {
@@ -7643,16 +7628,16 @@
         "avgLanded": 39.98,
         "count": 1
       }
+    },
+    "2027-01-02": {
+      "min": 29.99,
+      "novo": {
+        "avgLanded": 39.98,
+        "count": 1
+      }
     }
   },
   "Gallimimus": {
-    "2026-12-02": {
-      "min": 119.99,
-      "usado": {
-        "avgLanded": 119.99,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 119.99,
       "novo": {
@@ -7982,20 +7967,20 @@
         "avgLanded": 102.66,
         "count": 6
       }
-    }
-  },
-  "Geosternbergia": {
-    "2026-12-02": {
-      "min": 46.5,
+    },
+    "2027-01-02": {
+      "min": 80.99,
       "novo": {
-        "avgLanded": 96.66499999999999,
+        "avgLanded": 160.46833333333333,
         "count": 6
       },
       "usado": {
-        "avgLanded": 75.32,
-        "count": 2
+        "avgLanded": 102.66,
+        "count": 6
       }
-    },
+    }
+  },
+  "Geosternbergia": {
     "2026-12-03": {
       "min": 89.95,
       "novo": {
@@ -8325,20 +8310,20 @@
         "avgLanded": 88.7,
         "count": 1
       }
+    },
+    "2027-01-02": {
+      "min": 60.0,
+      "novo": {
+        "avgLanded": 91.4011111111111,
+        "count": 9
+      },
+      "usado": {
+        "avgLanded": 88.7,
+        "count": 1
+      }
     }
   },
   "Ghost (Atrociraptor)": {
-    "2026-12-02": {
-      "min": 71.0,
-      "novo": {
-        "avgLanded": 87.1525,
-        "count": 4
-      },
-      "usado": {
-        "avgLanded": 71.0,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 71.0,
       "novo": {
@@ -8668,20 +8653,20 @@
         "avgLanded": 71.0,
         "count": 1
       }
+    },
+    "2027-01-02": {
+      "min": 71.0,
+      "novo": {
+        "avgLanded": 102.6925,
+        "count": 8
+      },
+      "usado": {
+        "avgLanded": 71.0,
+        "count": 1
+      }
     }
   },
   "Giganotosaurus": {
-    "2026-12-02": {
-      "min": 66.55,
-      "novo": {
-        "avgLanded": 173.53857142857143,
-        "count": 7
-      },
-      "usado": {
-        "avgLanded": 118.59833333333333,
-        "count": 12
-      }
-    },
     "2026-12-03": {
       "min": 99.99,
       "novo": {
@@ -9007,20 +8992,20 @@
         "avgLanded": 143.97545454545454,
         "count": 11
       }
+    },
+    "2027-01-02": {
+      "min": 115.99,
+      "novo": {
+        "avgLanded": 201.96,
+        "count": 5
+      },
+      "usado": {
+        "avgLanded": 143.97545454545454,
+        "count": 11
+      }
     }
   },
   "Hypsilophodon": {
-    "2026-12-02": {
-      "min": 16.55,
-      "novo": {
-        "avgLanded": 30.662926829268294,
-        "count": 41
-      },
-      "usado": {
-        "avgLanded": 68.38499999999999,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 16.6,
       "novo": {
@@ -9330,20 +9315,20 @@
         "avgLanded": 58.59,
         "count": 2
       }
+    },
+    "2027-01-02": {
+      "min": 11.0,
+      "novo": {
+        "avgLanded": 31.073999999999998,
+        "count": 45
+      },
+      "usado": {
+        "avgLanded": 58.59,
+        "count": 2
+      }
     }
   },
   "Indominus Rex": {
-    "2026-12-02": {
-      "min": 45.0,
-      "novo": {
-        "avgLanded": 103.46708333333333,
-        "count": 72
-      },
-      "usado": {
-        "avgLanded": 116.26666666666667,
-        "count": 9
-      }
-    },
     "2026-12-03": {
       "min": 45.0,
       "novo": {
@@ -9673,20 +9658,20 @@
         "avgLanded": 156.77666666666667,
         "count": 6
       }
+    },
+    "2027-01-02": {
+      "min": 69.99,
+      "novo": {
+        "avgLanded": 107.87435483870968,
+        "count": 62
+      },
+      "usado": {
+        "avgLanded": 156.77666666666667,
+        "count": 6
+      }
     }
   },
   "Irritator": {
-    "2026-12-02": {
-      "min": 399.99,
-      "novo": {
-        "avgLanded": 450.0,
-        "count": 1
-      },
-      "usado": {
-        "avgLanded": 449.99,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 399.99,
       "novo": {
@@ -9980,16 +9965,20 @@
         "avgLanded": 470.0,
         "count": 1
       }
+    },
+    "2027-01-02": {
+      "min": 470.0,
+      "novo": {
+        "avgLanded": 684.99,
+        "count": 1
+      },
+      "usado": {
+        "avgLanded": 470.0,
+        "count": 1
+      }
     }
   },
   "Isla Sorna Velociraptor Encounter Pack": {
-    "2026-12-02": {
-      "min": 77.74,
-      "novo": {
-        "avgLanded": 106.348,
-        "count": 5
-      }
-    },
     "2026-12-03": {
       "min": 77.96,
       "novo": {
@@ -10199,20 +10188,16 @@
         "avgLanded": 110.0,
         "count": 3
       }
+    },
+    "2027-01-02": {
+      "min": 90.0,
+      "novo": {
+        "avgLanded": 110.0,
+        "count": 3
+      }
     }
   },
   "Jimmy Buffett ‘Bubbles Up’ (SDCC)": {
-    "2026-12-02": {
-      "min": 39.95,
-      "novo": {
-        "avgLanded": 65.61636363636363,
-        "count": 11
-      },
-      "usado": {
-        "avgLanded": 49.99,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 44.99,
       "novo": {
@@ -10542,20 +10527,20 @@
         "avgLanded": 47.495000000000005,
         "count": 2
       }
+    },
+    "2027-01-02": {
+      "min": 45.0,
+      "novo": {
+        "avgLanded": 72.11529411764705,
+        "count": 17
+      },
+      "usado": {
+        "avgLanded": 47.495000000000005,
+        "count": 2
+      }
     }
   },
   "Juvenile Triceratops": {
-    "2026-12-02": {
-      "min": 30.0,
-      "novo": {
-        "avgLanded": 53.58,
-        "count": 5
-      },
-      "usado": {
-        "avgLanded": 34.25,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 30.0,
       "novo": {
@@ -10885,20 +10870,20 @@
         "avgLanded": 31.833333333333332,
         "count": 3
       }
+    },
+    "2027-01-02": {
+      "min": 27.0,
+      "novo": {
+        "avgLanded": 55.485,
+        "count": 6
+      },
+      "usado": {
+        "avgLanded": 31.833333333333332,
+        "count": 3
+      }
     }
   },
   "Metriacanthosaurus": {
-    "2026-12-02": {
-      "min": 69.99,
-      "novo": {
-        "avgLanded": 140.4875,
-        "count": 4
-      },
-      "usado": {
-        "avgLanded": 92.44888888888889,
-        "count": 9
-      }
-    },
     "2026-12-03": {
       "min": 69.99,
       "novo": {
@@ -11228,6 +11213,17 @@
         "avgLanded": 88.71375,
         "count": 8
       }
+    },
+    "2027-01-02": {
+      "min": 65.0,
+      "novo": {
+        "avgLanded": 135.12,
+        "count": 2
+      },
+      "usado": {
+        "avgLanded": 88.71375,
+        "count": 8
+      }
     }
   },
   "Monolophosaurus": {
@@ -11377,20 +11373,16 @@
         "avgLanded": 37.474999999999994,
         "count": 2
       }
+    },
+    "2027-01-02": {
+      "min": 29.41,
+      "novo": {
+        "avgLanded": 34.78666666666666,
+        "count": 3
+      }
     }
   },
   "Mussaurus": {
-    "2026-12-02": {
-      "min": 16.0,
-      "novo": {
-        "avgLanded": 30.75483870967742,
-        "count": 31
-      },
-      "usado": {
-        "avgLanded": 22.396666666666665,
-        "count": 3
-      }
-    },
     "2026-12-03": {
       "min": 16.0,
       "novo": {
@@ -11720,20 +11712,20 @@
         "avgLanded": 19.169999999999998,
         "count": 4
       }
+    },
+    "2027-01-02": {
+      "min": 15.0,
+      "novo": {
+        "avgLanded": 30.11516129032258,
+        "count": 31
+      },
+      "usado": {
+        "avgLanded": 19.169999999999998,
+        "count": 4
+      }
     }
   },
   "Mutadon": {
-    "2026-12-02": {
-      "min": 12.59,
-      "novo": {
-        "avgLanded": 32.489,
-        "count": 70
-      },
-      "usado": {
-        "avgLanded": 30.0,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 12.59,
       "novo": {
@@ -12063,20 +12055,20 @@
         "avgLanded": 23.994999999999997,
         "count": 2
       }
+    },
+    "2027-01-02": {
+      "min": 17.99,
+      "novo": {
+        "avgLanded": 32.55230769230769,
+        "count": 52
+      },
+      "usado": {
+        "avgLanded": 23.994999999999997,
+        "count": 2
+      }
     }
   },
   "Ornitholestes": {
-    "2026-12-02": {
-      "min": 10.0,
-      "novo": {
-        "avgLanded": 24.070731707317073,
-        "count": 41
-      },
-      "usado": {
-        "avgLanded": 26.494999999999997,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 10.0,
       "novo": {
@@ -12406,20 +12398,20 @@
         "avgLanded": 19.22,
         "count": 4
       }
+    },
+    "2027-01-02": {
+      "min": 8.97,
+      "novo": {
+        "avgLanded": 24.473783783783784,
+        "count": 37
+      },
+      "usado": {
+        "avgLanded": 19.22,
+        "count": 4
+      }
     }
   },
   "Outhouse Chaos Set": {
-    "2026-12-02": {
-      "min": 99.99,
-      "novo": {
-        "avgLanded": 503.84583333333336,
-        "count": 12
-      },
-      "usado": {
-        "avgLanded": 297.485,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 99.99,
       "novo": {
@@ -12749,20 +12741,20 @@
         "avgLanded": 328.31666666666666,
         "count": 3
       }
+    },
+    "2027-01-02": {
+      "min": 99.99,
+      "novo": {
+        "avgLanded": 509.988,
+        "count": 5
+      },
+      "usado": {
+        "avgLanded": 328.31666666666666,
+        "count": 3
+      }
     }
   },
   "Outros": {
-    "2026-12-02": {
-      "min": 8.99,
-      "novo": {
-        "avgLanded": 60.57022222222222,
-        "count": 45
-      },
-      "usado": {
-        "avgLanded": 52.135,
-        "count": 10
-      }
-    },
     "2026-12-03": {
       "min": 8.99,
       "novo": {
@@ -13092,20 +13084,20 @@
         "avgLanded": 55.51538461538461,
         "count": 13
       }
+    },
+    "2027-01-02": {
+      "min": 9.96,
+      "novo": {
+        "avgLanded": 68.2969696969697,
+        "count": 66
+      },
+      "usado": {
+        "avgLanded": 55.51538461538461,
+        "count": 13
+      }
     }
   },
   "Owen Grady": {
-    "2026-12-02": {
-      "min": 39.95,
-      "novo": {
-        "avgLanded": 84.6725,
-        "count": 4
-      },
-      "usado": {
-        "avgLanded": 44.165000000000006,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 39.95,
       "novo": {
@@ -13411,20 +13403,16 @@
         "avgLanded": 117.88199999999999,
         "count": 5
       }
+    },
+    "2027-01-02": {
+      "min": 89.99,
+      "novo": {
+        "avgLanded": 117.88199999999999,
+        "count": 5
+      }
     }
   },
   "Pachycephalosaurus": {
-    "2026-12-02": {
-      "min": 35.0,
-      "novo": {
-        "avgLanded": 72.995,
-        "count": 2
-      },
-      "usado": {
-        "avgLanded": 56.032000000000004,
-        "count": 10
-      }
-    },
     "2026-12-03": {
       "min": 35.0,
       "novo": {
@@ -13754,20 +13742,20 @@
         "avgLanded": 54.815714285714286,
         "count": 7
       }
+    },
+    "2027-01-02": {
+      "min": 35.99,
+      "novo": {
+        "avgLanded": 84.392,
+        "count": 5
+      },
+      "usado": {
+        "avgLanded": 56.45166666666667,
+        "count": 6
+      }
     }
   },
   "Parasaurolophus": {
-    "2026-12-02": {
-      "min": 30.0,
-      "novo": {
-        "avgLanded": 92.845,
-        "count": 14
-      },
-      "usado": {
-        "avgLanded": 51.144,
-        "count": 15
-      }
-    },
     "2026-12-03": {
       "min": 30.0,
       "novo": {
@@ -14097,6 +14085,17 @@
         "avgLanded": 47.93888888888889,
         "count": 9
       }
+    },
+    "2027-01-02": {
+      "min": 40.0,
+      "novo": {
+        "avgLanded": 91.70461538461538,
+        "count": 13
+      },
+      "usado": {
+        "avgLanded": 47.93888888888889,
+        "count": 9
+      }
     }
   },
   "Pteranodon": {
@@ -14129,17 +14128,6 @@
     }
   },
   "Raptor": {
-    "2026-12-02": {
-      "min": 29.69,
-      "novo": {
-        "avgLanded": 53.11034482758621,
-        "count": 58
-      },
-      "usado": {
-        "avgLanded": 50.74740740740741,
-        "count": 27
-      }
-    },
     "2026-12-03": {
       "min": 29.69,
       "novo": {
@@ -14469,20 +14457,20 @@
         "avgLanded": 46.85971428571428,
         "count": 35
       }
+    },
+    "2027-01-02": {
+      "min": 17.99,
+      "novo": {
+        "avgLanded": 55.69032786885246,
+        "count": 61
+      },
+      "usado": {
+        "avgLanded": 46.85971428571428,
+        "count": 35
+      }
     }
   },
   "Ray Arnold": {
-    "2026-12-02": {
-      "min": 14.0,
-      "novo": {
-        "avgLanded": 33.85076923076923,
-        "count": 13
-      },
-      "usado": {
-        "avgLanded": 14.0,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 9.99,
       "novo": {
@@ -14812,20 +14800,20 @@
         "avgLanded": 12.695,
         "count": 2
       }
+    },
+    "2027-01-02": {
+      "min": 9.99,
+      "novo": {
+        "avgLanded": 28.55764705882353,
+        "count": 17
+      },
+      "usado": {
+        "avgLanded": 12.695,
+        "count": 2
+      }
     }
   },
   "Robert Muldoon": {
-    "2026-12-02": {
-      "min": 24.99,
-      "novo": {
-        "avgLanded": 38.47714285714286,
-        "count": 7
-      },
-      "usado": {
-        "avgLanded": 49.99,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 32.99,
       "novo": {
@@ -15155,20 +15143,20 @@
         "avgLanded": 29.7425,
         "count": 4
       }
+    },
+    "2027-01-02": {
+      "min": 8.99,
+      "novo": {
+        "avgLanded": 40.39416666666667,
+        "count": 12
+      },
+      "usado": {
+        "avgLanded": 29.7425,
+        "count": 4
+      }
     }
   },
   "Scorpios Rex": {
-    "2026-12-02": {
-      "min": 34.99,
-      "novo": {
-        "avgLanded": 77.49652173913043,
-        "count": 69
-      },
-      "usado": {
-        "avgLanded": 83.92500000000001,
-        "count": 2
-      }
-    },
     "2026-12-03": {
       "min": 34.99,
       "novo": {
@@ -15498,20 +15486,20 @@
         "avgLanded": 35.99,
         "count": 1
       }
+    },
+    "2027-01-02": {
+      "min": 35.99,
+      "novo": {
+        "avgLanded": 80.68071428571429,
+        "count": 42
+      },
+      "usado": {
+        "avgLanded": 35.99,
+        "count": 1
+      }
     }
   },
   "Scutosaurus": {
-    "2026-12-02": {
-      "min": 21.99,
-      "novo": {
-        "avgLanded": 39.565,
-        "count": 8
-      },
-      "usado": {
-        "avgLanded": 31.198,
-        "count": 5
-      }
-    },
     "2026-12-03": {
       "min": 21.99,
       "novo": {
@@ -15841,20 +15829,20 @@
         "avgLanded": 30.91,
         "count": 5
       }
+    },
+    "2027-01-02": {
+      "min": 24.99,
+      "novo": {
+        "avgLanded": 45.486000000000004,
+        "count": 5
+      },
+      "usado": {
+        "avgLanded": 30.91,
+        "count": 5
+      }
     }
   },
   "Sinoceratops": {
-    "2026-12-02": {
-      "min": 24.5,
-      "novo": {
-        "avgLanded": 41.806222222222225,
-        "count": 45
-      },
-      "usado": {
-        "avgLanded": 35.016,
-        "count": 5
-      }
-    },
     "2026-12-03": {
       "min": 24.5,
       "novo": {
@@ -16184,20 +16172,20 @@
         "avgLanded": 32.644,
         "count": 5
       }
-    }
-  },
-  "Spinosaurus": {
-    "2026-12-02": {
-      "min": 15.0,
+    },
+    "2027-01-02": {
+      "min": 24.5,
       "novo": {
-        "avgLanded": 192.03666666666666,
+        "avgLanded": 42.484102564102564,
         "count": 39
       },
       "usado": {
-        "avgLanded": 151.5025,
-        "count": 12
+        "avgLanded": 32.644,
+        "count": 5
       }
-    },
+    }
+  },
+  "Spinosaurus": {
     "2026-12-03": {
       "min": 15.0,
       "novo": {
@@ -16527,20 +16515,20 @@
         "avgLanded": 167.1357142857143,
         "count": 7
       }
+    },
+    "2027-01-02": {
+      "min": 119.95,
+      "novo": {
+        "avgLanded": 182.7036956521739,
+        "count": 46
+      },
+      "usado": {
+        "avgLanded": 165.70714285714286,
+        "count": 7
+      }
     }
   },
   "Stegosaurus": {
-    "2026-12-02": {
-      "min": 32.99,
-      "novo": {
-        "avgLanded": 59.71411764705882,
-        "count": 34
-      },
-      "usado": {
-        "avgLanded": 56.89272727272727,
-        "count": 11
-      }
-    },
     "2026-12-03": {
       "min": 32.99,
       "novo": {
@@ -16870,16 +16858,20 @@
         "avgLanded": 54.56818181818182,
         "count": 11
       }
+    },
+    "2027-01-02": {
+      "min": 29.99,
+      "novo": {
+        "avgLanded": 65.379,
+        "count": 30
+      },
+      "usado": {
+        "avgLanded": 54.56818181818182,
+        "count": 11
+      }
     }
   },
   "Steven Spielberg": {
-    "2026-12-02": {
-      "min": 100.0,
-      "novo": {
-        "avgLanded": 142.8188888888889,
-        "count": 9
-      }
-    },
     "2026-12-03": {
       "min": 100.0,
       "novo": {
@@ -17137,20 +17129,16 @@
         "avgLanded": 134.98222222222222,
         "count": 9
       }
+    },
+    "2027-01-02": {
+      "min": 97.07,
+      "novo": {
+        "avgLanded": 134.14888888888888,
+        "count": 9
+      }
     }
   },
   "Stygimoloch": {
-    "2026-12-02": {
-      "min": 25.0,
-      "novo": {
-        "avgLanded": 45.65789473684211,
-        "count": 19
-      },
-      "usado": {
-        "avgLanded": 30.0,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 29.0,
       "novo": {
@@ -17480,20 +17468,20 @@
         "avgLanded": 35.0,
         "count": 2
       }
+    },
+    "2027-01-02": {
+      "min": 28.0,
+      "novo": {
+        "avgLanded": 51.3875,
+        "count": 16
+      },
+      "usado": {
+        "avgLanded": 35.0,
+        "count": 2
+      }
     }
   },
   "T-Rex": {
-    "2026-12-02": {
-      "min": 50.0,
-      "novo": {
-        "avgLanded": 323.198,
-        "count": 5
-      },
-      "usado": {
-        "avgLanded": 242.3029411764706,
-        "count": 17
-      }
-    },
     "2026-12-03": {
       "min": 50.0,
       "novo": {
@@ -17823,20 +17811,20 @@
         "avgLanded": 188.959375,
         "count": 16
       }
+    },
+    "2027-01-02": {
+      "min": 50.0,
+      "novo": {
+        "avgLanded": 229.09,
+        "count": 4
+      },
+      "usado": {
+        "avgLanded": 188.02588235294118,
+        "count": 17
+      }
     }
   },
   "Therizinosaurus": {
-    "2026-12-02": {
-      "min": 84.07,
-      "novo": {
-        "avgLanded": 176.63357142857143,
-        "count": 14
-      },
-      "usado": {
-        "avgLanded": 123.40692307692308,
-        "count": 13
-      }
-    },
     "2026-12-03": {
       "min": 85.0,
       "novo": {
@@ -18166,20 +18154,20 @@
         "avgLanded": 102.225,
         "count": 14
       }
+    },
+    "2027-01-02": {
+      "min": 60.0,
+      "novo": {
+        "avgLanded": 164.8763157894737,
+        "count": 19
+      },
+      "usado": {
+        "avgLanded": 102.225,
+        "count": 14
+      }
     }
   },
   "Triceratops": {
-    "2026-12-02": {
-      "min": 34.99,
-      "novo": {
-        "avgLanded": 49.311,
-        "count": 10
-      },
-      "usado": {
-        "avgLanded": 80.1236842105263,
-        "count": 19
-      }
-    },
     "2026-12-03": {
       "min": 34.99,
       "novo": {
@@ -18509,20 +18497,20 @@
         "avgLanded": 80.251875,
         "count": 16
       }
+    },
+    "2027-01-02": {
+      "min": 39.55,
+      "novo": {
+        "avgLanded": 48.51,
+        "count": 6
+      },
+      "usado": {
+        "avgLanded": 80.251875,
+        "count": 16
+      }
     }
   },
   "Troodon": {
-    "2026-12-02": {
-      "min": 19.09,
-      "novo": {
-        "avgLanded": 35.37,
-        "count": 19
-      },
-      "usado": {
-        "avgLanded": 33.46666666666667,
-        "count": 3
-      }
-    },
     "2026-12-03": {
       "min": 19.14,
       "novo": {
@@ -18852,20 +18840,20 @@
         "avgLanded": 28.448333333333334,
         "count": 6
       }
+    },
+    "2027-01-02": {
+      "min": 17.99,
+      "novo": {
+        "avgLanded": 39.11833333333333,
+        "count": 30
+      },
+      "usado": {
+        "avgLanded": 28.448333333333334,
+        "count": 6
+      }
     }
   },
   "Velociraptor The Lost World": {
-    "2026-12-02": {
-      "min": 39.99,
-      "novo": {
-        "avgLanded": 44.995000000000005,
-        "count": 2
-      },
-      "usado": {
-        "avgLanded": 49.99,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 39.99,
       "novo": {
@@ -19195,16 +19183,20 @@
         "avgLanded": 49.99,
         "count": 1
       }
+    },
+    "2027-01-02": {
+      "min": 39.99,
+      "novo": {
+        "avgLanded": 47.495000000000005,
+        "count": 2
+      },
+      "usado": {
+        "avgLanded": 49.99,
+        "count": 1
+      }
     }
   },
   "Young Stegosaurus (The Lost World)": {
-    "2026-12-02": {
-      "min": 149.99,
-      "novo": {
-        "avgLanded": 149.99,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 149.99,
       "novo": {
@@ -19414,20 +19406,16 @@
         "avgLanded": 149.99,
         "count": 1
       }
+    },
+    "2027-01-02": {
+      "min": 149.99,
+      "novo": {
+        "avgLanded": 149.99,
+        "count": 1
+      }
     }
   },
   "Young T-Rex (The Lost World)": {
-    "2026-12-02": {
-      "min": 149.99,
-      "novo": {
-        "avgLanded": 242.63,
-        "count": 3
-      },
-      "usado": {
-        "avgLanded": 220.0,
-        "count": 1
-      }
-    },
     "2026-12-03": {
       "min": 149.99,
       "novo": {
@@ -19632,6 +19620,13 @@
       }
     },
     "2027-01-01": {
+      "min": 249.99,
+      "novo": {
+        "avgLanded": 275.44,
+        "count": 4
+      }
+    },
+    "2027-01-02": {
       "min": 249.99,
       "novo": {
         "avgLanded": 275.44,
